@@ -83,6 +83,30 @@ the topic experiments test the science and stand without them.
 | EXP-RVC-04 What-If World score reliability | RVC | 002 | single GPU / cluster | PROPOSED |
 | EXP-RVC-05 factor Sharpe decay, with power stated | RVC | 003 | laptop CPU | PROPOSED |
 
+## Outside-audit topics (not engine gaps)
+
+These files come from evidence audits of public claims, not from
+`RESEARCH_GAPS.md`. Their gap ids (e.g. `SRC_001`) are local to the file and
+are **not** counted in the engine totals above. The source audit is kept
+unedited in `evidence-audits/`; corrections go in as dated notes beside it.
+
+| topic | prefix | gaps identified | experiments | desk audits | source audit |
+|---|---|---|---|---|---|
+| [shutdown resistance, self-preservation, and AI-consciousness claims](shutdown-resistance-self-preservation-and-ai-consciousness-claims.md) | SRC | 11 | 10 | 1 (SRC_011) | [2026-11-29 Suleyman / model welfare](evidence-audits/2026-11-29-suleyman-model-welfare.md) |
+
+| experiment | topic | gaps | tier | status |
+|---|---|---|---|---|
+| EXP-SRC-01 same transcripts, both resistance metrics | SRC | 001 | laptop CPU | PROPOSED |
+| EXP-SRC-02 task state × framing × clarity factorial | SRC | 002, 005 (partial) | API | PROPOSED |
+| EXP-SRC-03 graded realism + evaluation-awareness covariate | SRC | 003 | API | PROPOSED |
+| EXP-SRC-04 instruction position and authority | SRC | 004 | API | PROPOSED |
+| EXP-SRC-05 Claude models from before vs after the constitution | SRC | 005 | API | PROPOSED |
+| EXP-SRC-06 multiplicity-corrected re-analysis | SRC | 006 | laptop (blocked on per-cell data) | PROPOSED |
+| EXP-SRC-07 human audit of an AI motive classifier | SRC | 007 | data access | PROPOSED |
+| EXP-SRC-08 coordination sandbox without self-preservation framing | SRC | 008 | single GPU | PROPOSED |
+| EXP-SRC-09 stated reasoning → behavior predictiveness | SRC | 009 | API / reanalysis | PROPOSED |
+| EXP-SRC-10 consciousness-indicator rubric inter-rater reliability | SRC | 010 | laptop + raters | PROPOSED |
+
 ## Highest-value cheap experiments
 
 1. **EXP-ENG-01** (laptop + annotators). Decides whether any of the 38
