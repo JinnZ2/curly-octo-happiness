@@ -6,6 +6,8 @@
 
 # curly-octo-happiness — AI Grounding & Claim-Falsification Playgrounds
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24653122.svg)](https://doi.org/10.5281/zenodo.24653122) Archived on Zenodo (concept DOI, resolves to the latest version). Cite with [CITATION.cff](CITATION.cff).
+
 A Python toolkit for **cross-domain systems analysis** and **AI epistemic grounding**:
 agents that make explicit, falsifiable claims, track confidence through dependency
 trees, detect hidden variables from model residuals, and encode multi-physics sensor

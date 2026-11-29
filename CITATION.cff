@@ -4,6 +4,14 @@ title: "curly-octo-happiness: AI Grounding & Claim-Falsification Playgrounds"
 type: software
 authors:
   - name: "JinnZ2"
+doi: "10.5281/zenodo.24653122"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24653122"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24653123"
+    description: "v0.1.0"
 repository-code: "https://github.com/JinnZ2/curly-octo-happiness"
 license: CC0-1.0
 keywords:
