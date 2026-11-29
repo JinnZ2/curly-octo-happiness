@@ -11,6 +11,11 @@ keywords:
   - claim verification
   - falsifiability
   - systems analysis
+  - preregistration
+  - replication
+  - shutdown resistance
+  - corrigibility
+  - AI consciousness indicators
 abstract: >
   Experimental toolkit for AI epistemic grounding: falsifiable-claim agents,
   dependency-confidence propagation, hidden-node detection from residuals,
