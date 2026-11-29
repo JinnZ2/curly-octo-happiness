@@ -7,5 +7,6 @@
   "programmingLanguage": "Python",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "copyrightNotice": "CC0 1.0 applies to owner-authored repository work. Scholarly source records and excerpts retain their source terms; see LICENSE_HISTORY.md.",
+  "identifier": "https://doi.org/10.5281/zenodo.24653122",
   "keywords": ["AI grounding", "claim verification", "falsifiability", "systems analysis", "sensor fusion", "preregistration", "replication", "shutdown resistance", "corrigibility", "AI consciousness indicators"]
 }
