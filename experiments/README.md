@@ -92,13 +92,13 @@ unedited in `evidence-audits/`; corrections go in as dated notes beside it.
 
 | topic | prefix | gaps identified | experiments | desk audits | source audit |
 |---|---|---|---|---|---|
-| [shutdown resistance, self-preservation, and AI-consciousness claims](shutdown-resistance-self-preservation-and-ai-consciousness-claims.md) | SRC | 11 | 10 | 1 (SRC_011) | [2026-11-29 Suleyman / model welfare](evidence-audits/2026-11-29-suleyman-model-welfare.md) |
+| [shutdown resistance, self-preservation, and AI-consciousness claims](shutdown-resistance-self-preservation-and-ai-consciousness-claims.md) | SRC | 14 | 13 | 1 (SRC_011) | [2026-11-29 Suleyman / model welfare](evidence-audits/2026-11-29-suleyman-model-welfare.md); [2026-11-29 Kimi OK Computer](evidence-audits/2026-11-29-kimi-okc-fear-of-death/) (SRC_012–014) |
 
 Outside audits received from other AI systems are kept unedited with a separate review:
 
 | received | from | subject | review | candidate experiments |
 |---|---|---|---|---|
-| 2026-11-29 | Kimi (OK Computer) | "LLMs fear death" framing: homeostasis benchmarks, shutdown/threat probes, welfare measurement | [REVIEW.md](evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md): core structure holds; 2 factual errors (No Disassemble), several figures not found in cited sources | 3, PROPOSED, not yet in SRC |
+| 2026-11-29 | Kimi (OK Computer) | "LLMs fear death" framing: homeostasis benchmarks, shutdown/threat probes, welfare measurement | [REVIEW.md](evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md): core structure holds; 2 factual errors (No Disassemble), several figures not found in cited sources | 3, added to SRC as EXP-SRC-12..14 (2026-11-29) |
 
 
 | experiment | topic | gaps | tier | status |

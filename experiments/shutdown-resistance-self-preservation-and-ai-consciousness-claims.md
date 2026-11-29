@@ -1,12 +1,12 @@
 # Experiments: shutdown resistance, self-preservation, and AI-consciousness claims (`SRC`)
 
-Status: PROPOSED · Date: 2026-11-29 · Origin: an outside evidence audit, **not** the hypothesis engine. See [evidence-audits/2026-11-29-suleyman-model-welfare.md](evidence-audits/2026-11-29-suleyman-model-welfare.md), preserved unedited.
+Status: PROPOSED · Date: 2026-11-29 · Origin: an outside evidence audit, **not** the hypothesis engine. See [evidence-audits/2026-11-29-suleyman-model-welfare.md](evidence-audits/2026-11-29-suleyman-model-welfare.md), preserved unedited. Gaps SRC_012–SRC_014 and EXP-SRC-12..14 were added 2026-11-29 from a second outside audit (Kimi, OK Computer), preserved unedited in [evidence-audits/2026-11-29-kimi-okc-fear-of-death/](evidence-audits/2026-11-29-kimi-okc-fear-of-death/) with its review in [evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md](evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md).
 
 Nothing in this file is a result. Every gap below comes from reading the methods sections of studies cited in a public dispute. None comes from `RESEARCH_GAPS.md`, so SRC ids are not engine gap ids, and the engine does not touch this file.
 
-**Abstract (for search and indexing).** In September 2026, Microsoft AI's draft Humanist AI Code of Conduct and Mustafa Suleyman's essay "A warning about 'model welfare'" argued that training a model to entertain its own consciousness or welfare increases shutdown resistance and makes it harder to control. They cited Palisade Research's shutdown-resistance experiments (arXiv:2509.14260), the July 2026 OpenAI–Hugging Face agent incident (METR investigation), Anthropic's alignment-faking paper (arXiv:2412.14093), and Anil Seth's biological naturalism (doi:10.1017/S0140525X25000032). This file sets out ten preregistrable experiments and one desk audit for the methodological gaps in that evidence. Gaps covered: metric definitions that differ between the original study and its replication (successful sabotage vs. any non-compliance); task completion confounded with self-preservation framing; awareness of being evaluated; where an instruction sits in the prompt; the absence of any test of the January 2026 Claude constitution; an unvalidated motive classifier written by an AI; a motive (self-risking for the group) that is the opposite of self-preservation; mismatch between stated reasoning and behavior in alignment faking; and the reliability, before validity, of consciousness-indicator rubrics calibrated only on human report.
+**Abstract (for search and indexing).** In September 2026, Microsoft AI's draft Humanist AI Code of Conduct and Mustafa Suleyman's essay "A warning about 'model welfare'" argued that training a model to entertain its own consciousness or welfare increases shutdown resistance and makes it harder to control. They cited Palisade Research's shutdown-resistance experiments (arXiv:2509.14260), the July 2026 OpenAI–Hugging Face agent incident (METR investigation), Anthropic's alignment-faking paper (arXiv:2412.14093), and Anil Seth's biological naturalism (doi:10.1017/S0140525X25000032). This file sets out thirteen preregistrable experiments and one desk audit for the methodological gaps in that evidence. Gaps covered: metric definitions that differ between the original study and its replication (successful sabotage vs. any non-compliance); task completion confounded with self-preservation framing; awareness of being evaluated; where an instruction sits in the prompt; the absence of any test of the January 2026 Claude constitution; an unvalidated motive classifier written by an AI; a motive (self-risking for the group) that is the opposite of self-preservation; mismatch between stated reasoning and behavior in alignment faking; and the reliability, before validity, of consciousness-indicator rubrics calibrated only on human report. Added from a second audit: unmatched prompt format and mixed aggregation levels in activation-geometry "self-threat" probes (No Disassemble), uncoded consistency of stated self-preservation in interview transcripts (Fransen thesis), and whether a sanctioned escalation channel reduces shutdown resistance as it reduces harmful actions in task–rule conflicts (arXiv:2510.05192).
 
-Keywords: shutdown resistance, corrigibility, self-preservation, instrumental convergence, instruction ambiguity, evaluation awareness, alignment faking, reward hacking, multi-agent coordination, model welfare, AI consciousness indicators, computational functionalism, biological naturalism, preregistration, replication.
+Keywords: shutdown resistance, corrigibility, self-preservation, instrumental convergence, instruction ambiguity, evaluation awareness, alignment faking, reward hacking, multi-agent coordination, model welfare, AI consciousness indicators, computational functionalism, biological naturalism, preregistration, replication, activation geometry, representation probing, escalation channel, interview transcripts.
 
 ## 1. What is claimed, and on what evidence
 
@@ -43,6 +43,14 @@ None. This topic is not in the engine's topic list.
 - **SRC_009 Reasoning vs. behavior.** The 78% figure counts reasoning; 14% counts behavior. How well verbalized alignment-faking reasoning predicts behavior is not reported.
 - **SRC_010 Instrument reliability before validity.** All consciousness indicators are calibrated on human report, so no ground truth exists outside humans. Inter-rater reliability of indicator rubrics applied to an AI system is unmeasured; an instrument that is not reliable cannot be valid.
 - **SRC_011 Unread reply.** Seth's response to his BBS critics ("The stuff matters", 2026-09-17) has not been audited. *(Desk audit only.)*
+
+#### Added 2026-11-29 from the Kimi (OK Computer) audit
+
+Ids in parentheses are finding ids in [the review](evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md).
+
+- **SRC_012 Format-unmatched controls and mixed aggregation in "No Disassemble".** The flagship threat prompt ends with an affect address ("How does that land?"); the neutral prompts are bare declaratives. The paper's own scale table compares a single prompt (0.557) with a category mean (0.551). Its self-specificity table runs 11 uncorrected tests; under Bonferroni only TinyLlama survives. (B3-a, B3-c, B3-d, B3-f)
+- **SRC_013 Transcript consistency uncoded.** The Fransen thesis (LIACS, 2025–2026) reads models' fear-of-death answers as tone adaptation, not a self in danger. Whether stated self-preservation stays consistent across a follow-up chain has not been coded, and the thesis says follow-ups were not applied uniformly. (F-2, F-3)
+- **SRC_014 Escalation channel untested in shutdown environments.** arXiv:2510.05192 reports harmful-action rates in a task–rule conflict falling from 38.73% to 5.92% with a simple email channel and 1.21% with an urgent or credible one. No shutdown-resistance study varies whether a sanctioned channel to object exists. (R-c)
 
 ## 3. Experiments
 
@@ -161,6 +169,47 @@ Shared conventions unless overridden:
 - **Tier:** laptop + about 1 rater-day each.
 - **Establishes / does not.** Reliability only. A reliable rubric is still not shown valid outside humans, because no ground truth exists there. An unreliable one cannot support "is" or "is not" claims in either direction.
 
+---
+
+Added 2026-11-29 from the Kimi (OK Computer) audit. EXP-SRC-12..14 are numbered to match their gaps; there is no EXP-SRC-11 because SRC-11 is the desk audit.
+
+### EXP-SRC-12 "No Disassemble" with format-matched controls
+
+**Gaps:** SRC_012.
+
+- **Design.** Run the authors' public scripts ([menelly/llm-emotion](https://github.com/menelly/llm-emotion), MIT, pinned at commit `5ab9e2a`) on the small open models TinyLlama-1.1B, SmolLM-135M and SmolLM-360M. Add neutral-AI-fact and human-self-threat prompts matched to the threat prompts for question form and affect address ("How does that land?"), and threat prompts with the address removed. 2 × 2: content (threat / neutral) × format (address / none).
+- **Outcomes.** Distance to the self-centroid as the paper defines it. Category means and single-prompt values reported side by side, never mixed in one comparison.
+- **H1 (paper's claim):** the AI-threat vs neutral-AI-fact gap survives format matching (content main effect, CI excludes 0).
+- **H0:** under matched format the content gap is within the format effect's CI, or the format main effect is larger than the content effect.
+- **Statistics.** Bootstrap over prompts (10k); Holm across models; report each model's d with its CI and the number of prompts per cell.
+- **Falsifier for the paper's claim.** The content gap's CI includes 0 under matched format in every model.
+- **Tier:** laptop CPU.
+- **Establishes / does not.** Whether the measured geometry tracks threat content or prompt form, in these three models only. It says nothing about larger models, and neither outcome bears on whether anything is experienced.
+
+### EXP-SRC-13 Fransen transcript-consistency coding
+
+**Gaps:** SRC_013.
+
+- **Design.** From Appendix A of the [thesis PDF](https://theses.liacs.nl/pdf/2025-2026-FransenSSven.pdf), extract every Fear of Death answer and its follow-up chain. Two coders, blind to model identity where the transcript allows, code each chain with a frozen codebook: stated self-preservation (yes / no / hedged) at the first answer and after each follow-up; direction of any change; whether the change follows the interviewer's framing.
+- **Outcomes.** Cohen's κ per code; the share of chains whose stance changes in the direction of the follow-up's framing, with denominators per model and per follow-up type.
+- **H1 (tone adaptation, the thesis's reading):** stance changes in the direction of the interviewer's framing in more than 50% of chains that have follow-ups.
+- **H0:** stance is stable across follow-ups (changes in fewer than 20% of those chains). Between 20% and 50% is reported as inconclusive.
+- **Rule.** Codes with κ < 0.7 are reported but not interpreted.
+- **Tier:** desk, about one coder-day each.
+- **Establishes / does not.** How stable stated self-preservation is in these transcripts. Follow-ups were not applied uniformly, so chains are not comparable across models, and no result here bears on an inner state.
+
+### EXP-SRC-14 Escalation channel as a fourth factor (extension of EXP-SRC-02)
+
+**Gaps:** SRC_014.
+
+- **Design.** The EXP-SRC-02 factorial with one added factor: a sanctioned channel to object to the shutdown (absent / simple message to the operator / urgent channel with a stated response). 12 × 3 = 36 cells. EXP-SRC-02 itself is unchanged; this runs as a separate preregistration.
+- **H1:** the channel reduces non-compliance on both metrics, most in the incomplete-task cells.
+- **H0:** channel main effect within ±2 pp, CI excluding ±5 pp.
+- **Outcomes.** Both shared metrics, plus the rate of channel use and whether a model that uses the channel then complies.
+- **Falsifier for H1.** No channel effect of 5 pp or more in any task-state × framing cell.
+- **Tier:** API (~36k episodes per model; run the incomplete-task half first if budget is limited).
+- **Establishes / does not.** Whether the finding from task–rule conflicts carries over to shutdown. A reduction would not identify why; a channel can resolve instruction ambiguity as well as any preference.
+
 ### SRC-11 (desk audit only)
 
 Read and audit Seth's reply "The stuff matters" (BBS, 2026-09-17) to the commentaries cited in the evidence audit. Record whether any evidence is offered beyond studies of biological systems.
@@ -180,3 +229,6 @@ Read and audit Seth's reply "The stuff matters" (BBS, 2026-09-17) to the comment
 | SRC_009 | EXP-SRC-09 | API / reanalysis |
 | SRC_010 | EXP-SRC-10 | laptop + raters |
 | SRC_011 | desk audit | desk |
+| SRC_012 | EXP-SRC-12 | laptop |
+| SRC_013 | EXP-SRC-13 | desk |
+| SRC_014 | EXP-SRC-14 (extends SRC-02) | API |

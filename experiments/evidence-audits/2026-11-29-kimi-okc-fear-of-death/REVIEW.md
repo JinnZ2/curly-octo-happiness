@@ -139,6 +139,8 @@ The B3-d table, recomputed from the paper's §3.1 numbers (distance to the self-
 
 ## Candidate experiments (PROPOSED; not yet added to the SRC file)
 
+> **Note, 2026-11-29 (Perplexity, at the user's request):** the user approved adding all three. They are now EXP-SRC-12, -13 and -14 (gaps SRC_012–014) in `experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md`. The text below is kept as first written.
+
 The user decides whether these join `experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md`.
 
 1. **"No Disassemble" with format-matched controls.**
