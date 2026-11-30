@@ -1,6 +1,6 @@
 # Hypothesis draft — calibration and falsifiability of LLM agents
 
-_Regenerated 2026-11-23 by `scripts/hypothesis_engine.py`. Node confidence 0.45; 5 surviving / 23 active / 0 refuted claims._
+_Regenerated 2026-11-30 by `scripts/hypothesis_engine.py`. Node confidence 0.45; 5 surviving / 23 active / 0 refuted claims._
 
 Cross-source corroboration is weak evidence — corroboration is not replication. Treat this as a starting point for human review, not a finding. Open questions with methods and falsifiers are in [RESEARCH_GAPS.md](RESEARCH_GAPS.md).
 
@@ -67,7 +67,7 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 71.2% result
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://doi.org/10.21203/rs.3.rs-11802873/v1
-  - reformulated 1x
+  - reformulated 2x
 - **Cryptographically verifiable authorization for autonomous AI agents: a falsifiable hypothesis and proof of concept** — Autonomous AI agents increasingly execute actions, invoke tools, and operate on protected resources with limited human oversight.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 1 passed / 1 failed, beta-confidence 0.50
@@ -102,7 +102,7 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://www.semanticscholar.org/paper/5832716185ac71ef543ed2fd51f4c8ffd4951457
-  - reformulated 1x
+  - reformulated 2x
 - **SearchJev: A Fast and Calibrated System-1 Model for Search Agents** — Search agents repeatedly make short decisions about relevance, evidence sufficiency, and search actions.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 74% result
   - record: 1 passed / 1 failed, beta-confidence 0.50

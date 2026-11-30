@@ -1,6 +1,6 @@
 # Hypothesis draft — requisite variety and cybernetic regulation
 
-_Regenerated 2026-11-23 by `scripts/hypothesis_engine.py`. Node confidence 0.47; 4 surviving / 5 active / 0 refuted claims._
+_Regenerated 2026-11-30 by `scripts/hypothesis_engine.py`. Node confidence 0.47; 4 surviving / 5 active / 0 refuted claims._
 
 Cross-source corroboration is weak evidence — corroboration is not replication. Treat this as a starting point for human review, not a finding. Open questions with methods and falsifiers are in [RESEARCH_GAPS.md](RESEARCH_GAPS.md).
 
@@ -132,4 +132,6 @@ _none_
 - [off-scope] AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems
   - retrieved by keyword match but carries no phrase from the topic it was filed under
 - [off-scope] Autonomous discovery of new structure-plausibility laws for explainable and rapid crystal diagnosis and screening
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Regulators in the Arithmetic of Function Fields
   - retrieved by keyword match but carries no phrase from the topic it was filed under

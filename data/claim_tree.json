@@ -1906,11 +1906,12 @@
       "meta_flags": [],
       "passed": 0,
       "reference_class": "semantic_scholar records on 'calibration and falsifiability of LLM agents'",
-      "reformulation_count": 1,
+      "reformulation_count": 2,
       "scope": {
         "date": "2026-01-01",
         "restrictions": [
-          "restricted after failure #1"
+          "restricted after failure #1",
+          "restricted after failure #2"
         ],
         "source": "semantic_scholar",
         "topic": "calibration and falsifiability of LLM agents"
@@ -1945,9 +1946,16 @@
         "2390453a55d87e7aa4cc04852e22a83f8f1a43fa815a9fb342d0b3917e4caed2",
         "9a56a1495ed0f3819e8b3f7ee5ddafcf1b9fd2e2eaa0261e2cf0a7c4e3de3ff6",
         "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9",
-        "787762272bf780f8ba4550b514a076b77ec14c1d3a7178b3dce92f804a09d442"
+        "787762272bf780f8ba4550b514a076b77ec14c1d3a7178b3dce92f804a09d442",
+        "9e96584708a50e8dc4fb86442c4b7f988a85817759ea51865a05a516bdf86a52",
+        "7d333b9fd226349be7e2fa6ff2d4974a084ff7dd0447af26145f8f270e155329",
+        "167ca2798bb19bb6538390b569235e875b0e803d29f717ace295eecd789bbc09",
+        "9d47272f6215e922f0b5c1d9d44965949ac4e74a4a25a011b7f40a43f1ac7946",
+        "2963e3d25570eeed9fe736fee4bcf33d7d4815b4495e80d80bfaa8040d8cb67c",
+        "4452aefc6559771b0c16f39effb9f42a027a8d4cd126b2903c0a105300093519",
+        "4ecdef68ed153c063076178d356417c474a84d229706107d5c65c83a96968e61"
       ],
-      "text": "On topic calibration and falsifiability of LLM agents, Safer On-Premise Medical AI: A Hybrid Framework for Hallucination Detection in Local LLMs reports: LLMs (Large Language Models) are increasingly integrated into medical workflows to provide decision-making support, for example as Question Answering (QA) systems. (scope narrowed: restricted after failure #1)"
+      "text": "On topic calibration and falsifiability of LLM agents, Safer On-Premise Medical AI: A Hybrid Framework for Hallucination Detection in Local LLMs reports: LLMs (Large Language Models) are increasingly integrated into medical workflows to provide decision-making support, for example as Question Answering (QA) systems. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
     {
       "beta_confidence": 0.5,
@@ -1958,11 +1966,12 @@
       "meta_flags": [],
       "passed": 0,
       "reference_class": "crossref records on 'calibration and falsifiability of LLM agents'",
-      "reformulation_count": 1,
+      "reformulation_count": 2,
       "scope": {
         "date": "2026-11-20",
         "restrictions": [
-          "restricted after failure #1"
+          "restricted after failure #1",
+          "restricted after failure #2"
         ],
         "source": "crossref",
         "topic": "calibration and falsifiability of LLM agents"
@@ -2005,10 +2014,16 @@
         "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9",
         "7ae293a3cc56112fa9ea42b4a8ba9fc2ab14d019b2bbb71ffb892bc61ebc2a94",
         "ade7d641314c6f0a81a21f392416e42bf441fa9c5c08fdec00277aca2adfa7c7",
-        "b23f2c8fdda6c06eca1b0c52e2210ec058af6ee7f60ccfc765025630c1c502f9"
+        "b23f2c8fdda6c06eca1b0c52e2210ec058af6ee7f60ccfc765025630c1c502f9",
+        "7d333b9fd226349be7e2fa6ff2d4974a084ff7dd0447af26145f8f270e155329",
+        "3cd837c742964e7fa937b11ba9b3de9a0b1c7f42321695dedeba2188b33dd3ae",
+        "9d47272f6215e922f0b5c1d9d44965949ac4e74a4a25a011b7f40a43f1ac7946",
+        "833db41e39c5084cf44373c4165c54585684103328b8c0e22bf1651adb328dc7",
+        "5809ad3e9f8dfcb5aa8b0a4c5ca3b6bf38fea648d88acbe2712f3675052ada18",
+        "4ecdef68ed153c063076178d356417c474a84d229706107d5c65c83a96968e61"
       ],
-      "text": "On topic calibration and falsifiability of LLM agents, Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decision Tasks reports: Abstract Security decision systems increasingly combine machine-learning scores with domain-specific integrity evidence, yet raw confidence values are often used without checking whether they remain reliable under operating variation. (scope narrowed: restricted after failure #1)"
+      "text": "On topic calibration and falsifiability of LLM agents, Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decision Tasks reports: Abstract Security decision systems increasingly combine machine-learning scores with domain-specific integrity evidence, yet raw confidence values are often used without checking whether they remain reliable under operating variation. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     }
   ],
-  "saved_at": "2026-11-23T18:11:39"
+  "saved_at": "2026-11-30T19:16:40"
 }
