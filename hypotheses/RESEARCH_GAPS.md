@@ -2,7 +2,7 @@
 
 **This is an automated triage of a literature sample, not a set of findings.** Each claim is the first sentence of an abstract — often background rather than the paper's result, so read the source before running anything. “Corroborating” and “contradicting” mean another abstract's sentences on a shared subject lean for or against it — cross-reading, not replication. Every entry is a starting point someone with a lab, data, or a desk can pick up.
 
-_Regenerated 2026-11-30 by `scripts/hypothesis_engine.py` (stage 8). Format: `RESEARCH_RENDER.md` §3. Ids are permanent: a gap that drops out keeps its id and moves to **Retired ids**; ids are never renumbered._
+_Regenerated 2026-12-07 by `scripts/hypothesis_engine.py` (stage 8). Format: `RESEARCH_RENDER.md` §3. Ids are permanent: a gap that drops out keeps its id and moves to **Retired ids**; ids are never renumbered._
 
 **Classes:** EMPIRICAL — a measurement nobody has made · METHODOLOGICAL — a procedure nobody has defined.  
 **Knowledge states:** `UNDER_STUDY` sources disagree, value provisional · `UNDEFINED` no agreed falsifier · `UNMEASURED` no value.
@@ -11,7 +11,7 @@ _Regenerated 2026-11-30 by `scripts/hypothesis_engine.py` (stage 8). Format: `RE
 
 ## Contents
 
-- [calibration and falsifiability of LLM agents](#calibration-and-falsifiability-of-llm-agents) · `CFA` · 43 open gaps · 5 untested markers
+- [calibration and falsifiability of LLM agents](#calibration-and-falsifiability-of-llm-agents) · `CFA` · 45 open gaps · 6 untested markers
 - [hidden variable detection / causal discovery from residuals](#hidden-variable-detection-causal-discovery-from-residuals) · `HVD` · 11 open gaps · 2 untested markers
 - [causal states and statistical complexity](#causal-states-and-statistical-complexity) · `CSS` · 1 open gap · 0 untested markers
 - [requisite variety and cybernetic regulation](#requisite-variety-and-cybernetic-regulation) · `RVC` · 6 open gaps · 0 untested markers
@@ -76,7 +76,7 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 
 ### CFA_020 · EMPIRICAL · `UNDER_STUDY` — From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decisi
 
-**Gap:** the sample splits on this claim — 5 corroborating / 2 contradicting readings, beta 0.67, reformulated 2×.
+**Gap:** the sample splits on this claim — 6 corroborating / 2 contradicting readings, beta 0.70, reformulated 2×.
 
 **Question:** does the result in “From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decision Making” hold under its stated conditions, and which condition separates the sources that disagree?
 
@@ -92,13 +92,13 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
 - cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
 - cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
-- … 30 more in `data/findings_log.jsonl`
+- … 31 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
 ### CFA_019 · EMPIRICAL · `UNDER_STUDY` — TapGuard: Temperature-Calibrated Execute–Confirm–Block Routing for LLM-Powered Mobile Agents
 
-**Gap:** the sample splits on this claim — 4 corroborating / 2 contradicting readings, beta 0.62.
+**Gap:** the sample splits on this claim — 5 corroborating / 2 contradicting readings, beta 0.67.
 
 **Question:** does the result in “TapGuard: Temperature-Calibrated Execute–Confirm–Block Routing for LLM-Powered Mobile Agents” hold under its stated conditions, and which condition separates the sources that disagree?
 
@@ -114,28 +114,29 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [Demystifying Multi-Agent Debate: The Role of Confidence and Diversity](https://www.semanticscholar.org/paper/73d2d6732aa4f9e6f7589ce17d07b77201eb340a)
 - cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://www.semanticscholar.org/paper/5fc6a54544f6b704a9fdcfabfae4ec5d2220c7f7)
 - cross-read: [Mitigating Multimodal Hallucination via Phase-wise Self-reward](http://arxiv.org/abs/2604.17982v1)
+- … 1 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### CFA_037 · EMPIRICAL · `UNDER_STUDY` — Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents
+### CFA_048 · EMPIRICAL · `UNDER_STUDY` — Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments 
 
 **Gap:** the sample splits on this claim — 3 corroborating / 2 contradicting readings, beta 0.57, reformulated 2×.
 
-**Question:** does the result in “Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents” hold under its stated conditions, and which condition separates the sources that disagree?
+**Question:** does the result in “Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval” hold under its stated conditions, and which condition separates the sources that disagree?
 
-**Claim as extracted:** Reliable confidence estimation is increasingly central to the trustworthy deployment of language models: a calibrated estimate of the probability that an output is correct decides what to ship, what to escalate, and what to retry.
+**Claim as extracted:** Large language models (LLMs) can generate fluent yet unsupported content (“hallucinations”), which undermines trust and complicates downstream decision making.
 
 **Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
 
 **Existing record:**
-- source: [Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents](https://www.semanticscholar.org/paper/a4eadda8b5fa6316b0b0ef5d60c40ea021835f59)
-- cross-read: [Calibrating the Confidence of Large Language Models by Eliciting Fidelity](http://arxiv.org/abs/2404.02655v2)
+- source: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://www.semanticscholar.org/paper/5fc6a54544f6b704a9fdcfabfae4ec5d2220c7f7)
 - cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
-- cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
 - cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
-- cross-read: [Auditability Before Ontology: Operational Gates for Subjecthood Claims A Falsifiable Framework for Stakebearing Identity and Governance](https://doi.org/10.2139/ssrn.6181600)
-- cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://doi.org/10.69987/aimlr.2025.60401)
-- … 24 more in `data/findings_log.jsonl`
+- cross-read: [Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs](https://doi.org/10.2139/ssrn.7157718)
+- cross-read: [Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare](http://arxiv.org/abs/2603.17419v1)
+- cross-read: [Agents of Context: A Methodological Critique and Counter-Evidence Analysis of Adversarial Red-Teaming Claims for Autonomous AI Agents](https://doi.org/10.65737/airjir2026369)
+- cross-read: [An Explainable Agentic AI Framework for Uncertainty-Aware and Abstention-Enabled Acute Ischemic Stroke Imaging Decisions](http://arxiv.org/abs/2601.01008v1)
+- … 31 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -158,28 +159,6 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
 - cross-read: [Establishing Shared Query Understanding in an Open Multi-Agent System](http://arxiv.org/abs/2305.09349v1)
 - … 19 more in `data/findings_log.jsonl`
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### CFA_048 · EMPIRICAL · `UNDER_STUDY` — Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments 
-
-**Gap:** the sample splits on this claim — 2 corroborating / 2 contradicting readings, beta 0.50, reformulated 2×.
-
-**Question:** does the result in “Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** Large language models (LLMs) can generate fluent yet unsupported content (“hallucinations”), which undermines trust and complicates downstream decision making.
-
-**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
-
-**Existing record:**
-- source: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://www.semanticscholar.org/paper/5fc6a54544f6b704a9fdcfabfae4ec5d2220c7f7)
-- cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
-- cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
-- cross-read: [Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs](https://doi.org/10.2139/ssrn.7157718)
-- cross-read: [Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare](http://arxiv.org/abs/2603.17419v1)
-- cross-read: [Agents of Context: A Methodological Critique and Counter-Evidence Analysis of Adversarial Red-Teaming Claims for Autonomous AI Agents](https://doi.org/10.65737/airjir2026369)
-- cross-read: [An Explainable Agentic AI Framework for Uncertainty-Aware and Abstention-Enabled Acute Ischemic Stroke Imaging Decisions](http://arxiv.org/abs/2601.01008v1)
-- … 30 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -220,6 +199,94 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [An Explainable Agentic AI Framework for Uncertainty-Aware and Abstention-Enabled Acute Ischemic Stroke Imaging Decisions](http://arxiv.org/abs/2601.01008v1)
 - cross-read: [TapGuard: Temperature-Calibrated Execute–Confirm–Block Routing for LLM-Powered Mobile Agents](https://www.semanticscholar.org/paper/455aff2b876a266a14e412f4d4ff3071da1bb7d3)
 - cross-read: [Confidence and Calibration of Activation Oracles for Reliable Interpretation of Language Model Internals](http://arxiv.org/abs/2605.26045v3)
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### CFA_050 · EMPIRICAL · `UNDER_STUDY` — XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program f
+
+**Gap:** the sample splits on this claim — 1 corroborating / 2 contradicting readings, beta 0.40, reformulated 2×.
+
+**Question:** does the result in “XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program for Persistent Memory and Agents” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Recent progress in language-model-based agents has shifted part of the artificial-intelligence problem from isolated models toward architectures that preserve memory, context, tools, goals, and state across time.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program for Persistent Memory and Agents](https://doi.org/10.2139/ssrn.7517899)
+- cross-read: [Agents: An Open-source Framework for Autonomous Language Agents](http://arxiv.org/abs/2309.07870v3)
+- cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
+- cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
+- cross-read: [Cryptographically verifiable authorization for autonomous AI agents: A falsifiable hypothesis and proof-of-concept](http://arxiv.org/abs/2607.21325v2)
+- cross-read: [Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare](http://arxiv.org/abs/2603.17419v1)
+- cross-read: [Multi-agent Reinforcement Learning for Cooperative Lane Changing of Connected and Autonomous Vehicles in Mixed Traffic](http://arxiv.org/abs/2111.06318v2)
+- … 26 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### CFA_051 · EMPIRICAL · `UNDER_STUDY` — SearchJev: A Fast and Calibrated System-1 Model for Search Agents
+
+**Gap:** the sample splits on this claim — 1 corroborating / 2 contradicting readings, beta 0.40, reformulated 2×.
+
+**Question:** does the result in “SearchJev: A Fast and Calibrated System-1 Model for Search Agents” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Search agents repeatedly make short decisions about relevance, evidence sufficiency, and search actions.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [SearchJev: A Fast and Calibrated System-1 Model for Search Agents](https://www.semanticscholar.org/paper/25c97215ea9ab363eec9d30543fa28b985f1b246)
+- cross-read: [Evidence-Calibrated RAG for Unanswerable Question Answering: Retrieval Coverage, Abstention Calibration, and Hallucination-Proxy Analysis on SQuAD 2.0](https://doi.org/10.51903/jtie.v4i2.536)
+- cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://doi.org/10.69987/aimlr.2025.60401)
+- cross-read: [From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decision Making](https://doi.org/10.1145/3843742)
+- cross-read: [Adversary-Controlled Abstention Adversary-Controlled Abstention: How Unevaluable Outcomes Inflate Reported Detection Rates](https://doi.org/10.2139/ssrn.7338498)
+- cross-read: [A measurement substrate for agentic Kubernetes operations: Methodology and a case study in retrieval-compounding falsification](https://www.semanticscholar.org/paper/08649f99062f1d9624ec0c9017c4666b6ab3e5ad)
+- cross-read: [Artifact-centered Claim-aware Observability for Autonomous Scientific Agents](https://www.semanticscholar.org/paper/216afde4b8e88c7302d9b78ebdaa1cbd206ae0dc)
+- … 12 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### CFA_052 · EMPIRICAL · `UNDER_STUDY` — Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced
+
+**Gap:** the sample splits on this claim — 1 corroborating / 2 contradicting readings, beta 0.40, reformulated 2×.
+
+**Question:** does the result in “Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced Decoding, and Principled Mitigation” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Large Language Models (LLMs) are powerful linguistic engines but remain susceptible to hallucinations: plausible-sounding outputs that are factually incorrect or unsupported.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced Decoding, and Principled Mitigation](https://www.semanticscholar.org/paper/55fc275598aa95cff62e1c0246a7c3c0faaeb8a1)
+- cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
+- cross-read: [Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs](https://doi.org/10.2139/ssrn.7157718)
+- cross-read: [Agents of Context: A Methodological Critique and Counter-Evidence Analysis of Adversarial Red-Teaming Claims for Autonomous AI Agents](https://doi.org/10.65737/airjir2026369)
+- cross-read: [Mitigating Multimodal Hallucination via Phase-wise Self-reward](http://arxiv.org/abs/2604.17982v1)
+- cross-read: [Hallucination as output-boundary misclassification: a composite abstention architecture for language models](http://arxiv.org/abs/2604.06195v1)
+- cross-read: [Are Hallucinations Bad Estimations?](http://arxiv.org/abs/2509.21473v1)
+- … 23 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### CFA_053 · EMPIRICAL · `UNDER_STUDY` — Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization
+
+**Gap:** the sample splits on this claim — 1 corroborating / 2 contradicting readings, beta 0.40, reformulated 2×.
+
+**Question:** does the result in “Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** The integration of Large Language Models (LLMs) into automated code optimization introduces a critical reliability risk we term the Efficiency Hallucination: an LLM's tendency to issue non-functional mutations with unsubstantiated performance claims on already-optimized code.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization](https://www.semanticscholar.org/paper/062743e52f4e4403c1eda0591ef11ead6aabbbef)
+- cross-read: [Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents](http://arxiv.org/abs/2402.11651v2)
+- cross-read: [How do language models learn facts? Dynamics, curricula and hallucinations](http://arxiv.org/abs/2503.21676v2)
+- cross-read: [Calibrating the Confidence of Large Language Models by Eliciting Fidelity](http://arxiv.org/abs/2404.02655v2)
+- cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
+- cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
+- cross-read: [Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs](https://doi.org/10.2139/ssrn.7157718)
+- … 26 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -311,91 +378,25 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### CFA_050 · EMPIRICAL · `UNDER_STUDY` — XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program f
+### CFA_055 · EMPIRICAL · `UNDER_STUDY` — Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decisi
 
 **Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 2×.
 
-**Question:** does the result in “XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program for Persistent Memory and Agents” hold under its stated conditions, and which condition separates the sources that disagree?
+**Question:** does the result in “Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decision Tasks” hold under its stated conditions, and which condition separates the sources that disagree?
 
-**Claim as extracted:** Recent progress in language-model-based agents has shifted part of the artificial-intelligence problem from isolated models toward architectures that preserve memory, context, tools, goals, and state across time.
+**Claim as extracted:** Abstract Security decision systems increasingly combine machine-learning scores with domain-specific integrity evidence, yet raw confidence values are often used without checking whether they remain reliable under operating variation.
 
 **Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
 
 **Existing record:**
-- source: [XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program for Persistent Memory and Agents](https://doi.org/10.2139/ssrn.7517899)
-- cross-read: [Agents: An Open-source Framework for Autonomous Language Agents](http://arxiv.org/abs/2309.07870v3)
+- source: [Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decision Tasks](https://doi.org/10.21203/rs.3.rs-11802873/v1)
 - cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
 - cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
 - cross-read: [Cryptographically verifiable authorization for autonomous AI agents: A falsifiable hypothesis and proof-of-concept](http://arxiv.org/abs/2607.21325v2)
 - cross-read: [Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare](http://arxiv.org/abs/2603.17419v1)
 - cross-read: [Multi-agent Reinforcement Learning for Cooperative Lane Changing of Connected and Autonomous Vehicles in Mixed Traffic](http://arxiv.org/abs/2111.06318v2)
-- … 25 more in `data/findings_log.jsonl`
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### CFA_051 · EMPIRICAL · `UNDER_STUDY` — SearchJev: A Fast and Calibrated System-1 Model for Search Agents
-
-**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 2×.
-
-**Question:** does the result in “SearchJev: A Fast and Calibrated System-1 Model for Search Agents” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** Search agents repeatedly make short decisions about relevance, evidence sufficiency, and search actions.
-
-**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
-
-**Existing record:**
-- source: [SearchJev: A Fast and Calibrated System-1 Model for Search Agents](https://www.semanticscholar.org/paper/25c97215ea9ab363eec9d30543fa28b985f1b246)
-- cross-read: [Evidence-Calibrated RAG for Unanswerable Question Answering: Retrieval Coverage, Abstention Calibration, and Hallucination-Proxy Analysis on SQuAD 2.0](https://doi.org/10.51903/jtie.v4i2.536)
-- cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://doi.org/10.69987/aimlr.2025.60401)
-- cross-read: [From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decision Making](https://doi.org/10.1145/3843742)
-- cross-read: [Adversary-Controlled Abstention Adversary-Controlled Abstention: How Unevaluable Outcomes Inflate Reported Detection Rates](https://doi.org/10.2139/ssrn.7338498)
-- cross-read: [A measurement substrate for agentic Kubernetes operations: Methodology and a case study in retrieval-compounding falsification](https://www.semanticscholar.org/paper/08649f99062f1d9624ec0c9017c4666b6ab3e5ad)
-- cross-read: [Artifact-centered Claim-aware Observability for Autonomous Scientific Agents](https://www.semanticscholar.org/paper/216afde4b8e88c7302d9b78ebdaa1cbd206ae0dc)
-- … 11 more in `data/findings_log.jsonl`
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### CFA_052 · EMPIRICAL · `UNDER_STUDY` — Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced
-
-**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 2×.
-
-**Question:** does the result in “Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced Decoding, and Principled Mitigation” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** Large Language Models (LLMs) are powerful linguistic engines but remain susceptible to hallucinations: plausible-sounding outputs that are factually incorrect or unsupported.
-
-**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
-
-**Existing record:**
-- source: [Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced Decoding, and Principled Mitigation](https://www.semanticscholar.org/paper/55fc275598aa95cff62e1c0246a7c3c0faaeb8a1)
-- cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
-- cross-read: [Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs](https://doi.org/10.2139/ssrn.7157718)
-- cross-read: [Agents of Context: A Methodological Critique and Counter-Evidence Analysis of Adversarial Red-Teaming Claims for Autonomous AI Agents](https://doi.org/10.65737/airjir2026369)
-- cross-read: [Mitigating Multimodal Hallucination via Phase-wise Self-reward](http://arxiv.org/abs/2604.17982v1)
-- cross-read: [Hallucination as output-boundary misclassification: a composite abstention architecture for language models](http://arxiv.org/abs/2604.06195v1)
-- cross-read: [Are Hallucinations Bad Estimations?](http://arxiv.org/abs/2509.21473v1)
-- … 22 more in `data/findings_log.jsonl`
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### CFA_053 · EMPIRICAL · `UNDER_STUDY` — Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization
-
-**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 2×.
-
-**Question:** does the result in “Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** The integration of Large Language Models (LLMs) into automated code optimization introduces a critical reliability risk we term the Efficiency Hallucination: an LLM's tendency to issue non-functional mutations with unsubstantiated performance claims on already-optimized code.
-
-**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
-
-**Existing record:**
-- source: [Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization](https://www.semanticscholar.org/paper/062743e52f4e4403c1eda0591ef11ead6aabbbef)
-- cross-read: [Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents](http://arxiv.org/abs/2402.11651v2)
-- cross-read: [How do language models learn facts? Dynamics, curricula and hallucinations](http://arxiv.org/abs/2503.21676v2)
-- cross-read: [Calibrating the Confidence of Large Language Models by Eliciting Fidelity](http://arxiv.org/abs/2404.02655v2)
-- cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
-- cross-read: [Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets](https://doi.org/10.31224/7689)
-- cross-read: [Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Language-Model Outputs](https://doi.org/10.2139/ssrn.7157718)
-- … 25 more in `data/findings_log.jsonl`
+- cross-read: [Planning Falsifiable Confirmatory Research](https://doi.org/10.31234/osf.io/pu2xy)
+- … 38 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -418,6 +419,28 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [I-CALM: Incentivizing Confidence-Aware Abstention for LLM Hallucination Mitigation](http://arxiv.org/abs/2604.03904v1)
 - cross-read: [Auditability Before Ontology: Operational Gates for Subjecthood Claims A Falsifiable Framework for Stakebearing Identity and Governance](https://doi.org/10.2139/ssrn.6181600)
 - … 6 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### CFA_056 · EMPIRICAL · `UNDER_STUDY` — SearchJev: A Calibrated System-1 Model for Search Agents
+
+**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 2×.
+
+**Question:** does the result in “SearchJev: A Calibrated System-1 Model for Search Agents” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Search agents repeatedly make short decisions about relevance, evidence sufficiency, and search actions.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [SearchJev: A Calibrated System-1 Model for Search Agents](https://www.semanticscholar.org/paper/fe0e5cd06e1323b137c04fdb00f17b043419ee18)
+- cross-read: [Evidence-Calibrated RAG for Unanswerable Question Answering: Retrieval Coverage, Abstention Calibration, and Hallucination-Proxy Analysis on SQuAD 2.0](https://doi.org/10.51903/jtie.v4i2.536)
+- cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://doi.org/10.69987/aimlr.2025.60401)
+- cross-read: [From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decision Making](https://doi.org/10.1145/3843742)
+- cross-read: [Adversary-Controlled Abstention Adversary-Controlled Abstention: How Unevaluable Outcomes Inflate Reported Detection Rates](https://doi.org/10.2139/ssrn.7338498)
+- cross-read: [A measurement substrate for agentic Kubernetes operations: Methodology and a case study in retrieval-compounding falsification](https://www.semanticscholar.org/paper/08649f99062f1d9624ec0c9017c4666b6ab3e5ad)
+- cross-read: [Artifact-centered Claim-aware Observability for Autonomous Scientific Agents](https://www.semanticscholar.org/paper/216afde4b8e88c7302d9b78ebdaa1cbd206ae0dc)
+- … 12 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -462,28 +485,6 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
 - cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
 - … 24 more in `data/findings_log.jsonl`
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### CFA_044 · EMPIRICAL · `UNDER_STUDY` — Confidence Composition for Multiagent Language Model Systems
-
-**Gap:** the sample mostly contradicts this claim — 0 corroborating / 2 contradicting readings, beta 0.25, reformulated 2×.
-
-**Question:** does the result in “Confidence Composition for Multiagent Language Model Systems” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** Multiagent language model systems, such as collaborative reasoning and debate, produce multiple correlated candidate answers and confidence signals.
-
-**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
-
-**Existing record:**
-- source: [Confidence Composition for Multiagent Language Model Systems](https://www.semanticscholar.org/paper/35bcf942450e50382abea4f20844bf5c4adb2c2c)
-- cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
-- cross-read: [I-CALM: Incentivizing Confidence-Aware Abstention for LLM Hallucination Mitigation](http://arxiv.org/abs/2604.03904v1)
-- cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://doi.org/10.69987/aimlr.2025.60401)
-- cross-read: [Adversary-Controlled Abstention Adversary-Controlled Abstention: How Unevaluable Outcomes Inflate Reported Detection Rates](https://doi.org/10.2139/ssrn.7338498)
-- cross-read: [Do LLM Recommenders Know When They're Hallucinating? Auditing Confidence Calibration in Catalog Faithfulness](http://arxiv.org/abs/2608.10008v3)
-- cross-read: [A measurement substrate for agentic Kubernetes operations: Methodology and a case study in retrieval-compounding falsification](https://www.semanticscholar.org/paper/08649f99062f1d9624ec0c9017c4666b6ab3e5ad)
-- … 18 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -641,6 +642,36 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 
 **Existing record:**
 - source: [SAVOR: Self-Aware Visual Grounding via Confidence-Calibrated Reinforcement Learning for Multimodal Hallucination Mitigation](https://www.semanticscholar.org/paper/304c3fc9ade77a8b94d4ef788f563648fa2577a1)
+
+**Run:** [Protocol M — Operationalise](#protocol-m)
+
+### CFA_057 · METHODOLOGICAL · `UNDEFINED` — Confidence Composition for Multiagent Language Model Systems
+
+**Gap:** failed, was reformulated, failed again until it left the tree — no fixed falsifier held. reformulated 3x without surviving a test
+
+**Question:** what measurement would make this claim falsifiable — what result would count against it?
+
+**Claim as extracted:** Multiagent language model systems, such as collaborative reasoning and debate, produce multiple correlated candidate answers and confidence signals.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [Confidence Composition for Multiagent Language Model Systems](https://www.semanticscholar.org/paper/35bcf942450e50382abea4f20844bf5c4adb2c2c)
+
+**Run:** [Protocol M — Operationalise](#protocol-m)
+
+### CFA_058 · METHODOLOGICAL · `UNDEFINED` — Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents
+
+**Gap:** failed, was reformulated, failed again until it left the tree — no fixed falsifier held. reformulated 3x without surviving a test
+
+**Question:** what measurement would make this claim falsifiable — what result would count against it?
+
+**Claim as extracted:** Reliable confidence estimation is increasingly central to the trustworthy deployment of language models: a calibrated estimate of the probability that an output is correct decides what to ship, what to escalate, and what to retry.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents](https://www.semanticscholar.org/paper/a4eadda8b5fa6316b0b0ef5d60c40ea021835f59)
 
 **Run:** [Protocol M — Operationalise](#protocol-m)
 
@@ -859,9 +890,10 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 No source in the sample spoke to these. That is a fact about the sample, not about the claim.
 
 - Auditing the Auditor: Extraction Accuracy, Hallucination, and Abstention in Open-Weight LLMs for ESG Reporting A Longitudinal Empirical Benchmark Across 518 Corporate Disclosures (2010–2026) — [source](https://doi.org/10.21203/rs.3.rs-11610550/v1)
-- Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decision Tasks — [source](https://doi.org/10.21203/rs.3.rs-11802873/v1)
+- Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning — [source](https://www.semanticscholar.org/paper/b5fedbf2b6a850c42776f46973f3474999cd046d)
 - MameLoshnLM: Yiddish Language Model and Evaluation Benchmark — [source](http://arxiv.org/abs/2608.05850v2)
 - Operationalizing Serendipity: Multi-Agent AI Workflows for Enhanced Materials Characterization with Theory-in-the-Loop — [source](https://www.semanticscholar.org/paper/5b014f349a093bc770a18858d8afbb21290bfce3)
+- Portable Crop Recommendation System with Probability Calibration and Abstention — [source](https://doi.org/10.58346/jowua.2026.i3.183)
 - Safer On-Premise Medical AI: A Hybrid Framework for Hallucination Detection in Local LLMs — [source](https://www.semanticscholar.org/paper/5832716185ac71ef543ed2fd51f4c8ffd4951457)
 
 <a id="hidden-variable-detection-causal-discovery-from-residuals"></a>
@@ -1254,6 +1286,8 @@ Ids that no longer qualify as open (claim resolved, retired off-scope, or re-sta
 - `CFA_026` · contradicted · last seen 2026-11-16 · The Calibration Gap: Model-Specific Confidence Thresholds for Reliable Customer Service LLMs
 - `CFA_027` · contradicted · last seen 2026-11-02 · MameLoshnLM: Yiddish Language Model and Evaluation Benchmark
 - `CFA_036` · contradicted · last seen 2026-11-02 · Cost-Calibrated Escalation: Learning Confidence-to-Tier Routing Policies for LLM-Assisted SOC Triage Under SLA
+- `CFA_037` · contested · last seen 2026-11-30 · Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents
 - `CFA_038` · contested · last seen 2026-11-16 · Confidence and Calibration of Activation Oracles for Reliable Interpretation of Language Model Internals
 - `CFA_042` · contradicted · last seen 2026-11-16 · Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments 
 - `CFA_043` · contradicted · last seen 2026-11-16 · On Verbalized Confidence Scores for LLMs
+- `CFA_044` · contradicted · last seen 2026-11-30 · Confidence Composition for Multiagent Language Model Systems

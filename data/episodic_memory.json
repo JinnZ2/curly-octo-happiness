@@ -2398,5 +2398,45 @@
     ],
     "url": "http://arxiv.org/abs/2207.03461v5",
     "date": "2022-07-07"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Plausible Wrong Answers: Silent Failure in Regional Consequence Modeling and the Case for Falsifiable End\u2010to\u2010End Claims",
+    "tags": [
+      "finding",
+      "calibration and falsifiability of LLM agents"
+    ],
+    "url": "https://doi.org/10.1111/risa.70444",
+    "date": "2026-12"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning",
+    "tags": [
+      "finding",
+      "calibration and falsifiability of LLM agents"
+    ],
+    "url": "https://www.semanticscholar.org/paper/b5fedbf2b6a850c42776f46973f3474999cd046d",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Portable Crop Recommendation System with Probability Calibration and Abstention",
+    "tags": [
+      "finding",
+      "calibration and falsifiability of LLM agents"
+    ],
+    "url": "https://doi.org/10.58346/jowua.2026.i3.183",
+    "date": "2026-09-30"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Identifying and estimating sparsest representations of linear Gaussian causal models with hidden confounding",
+    "tags": [
+      "finding",
+      "hidden variable detection / causal discovery from residuals"
+    ],
+    "url": "http://arxiv.org/abs/2611.39959v1",
+    "date": "2026-11-29"
   }
 ]

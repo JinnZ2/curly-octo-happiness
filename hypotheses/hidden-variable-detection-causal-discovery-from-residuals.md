@@ -1,6 +1,6 @@
 # Hypothesis draft — hidden variable detection / causal discovery from residuals
 
-_Regenerated 2026-11-30 by `scripts/hypothesis_engine.py`. Node confidence 0.49; 5 surviving / 12 active / 0 refuted claims._
+_Regenerated 2026-12-07 by `scripts/hypothesis_engine.py`. Node confidence 0.50; 6 surviving / 12 active / 0 refuted claims._
 
 Cross-source corroboration is weak evidence — corroboration is not replication. Treat this as a starting point for human review, not a finding. Open questions with methods and falsifiers are in [RESEARCH_GAPS.md](RESEARCH_GAPS.md).
 
@@ -10,6 +10,10 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'hidden variable detection / causal discovery from residuals' reports the opposite effect, or fails to reproduce the stated 2013 result
   - record: 7 passed / 1 failed, beta-confidence 0.80
   - source: http://arxiv.org/abs/2303.14295v1
+- **Identifying and estimating sparsest representations of linear Gaussian causal models with hidden confounding** — We study identification and estimation of linear Gaussian structural equation models with sparse hidden confounding when both the directed structure and the error covariance are unknown.
+  - falsification: An independent source on 'hidden variable detection / causal discovery from residuals' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 3 passed / 0 failed, beta-confidence 0.80
+  - source: http://arxiv.org/abs/2611.39959v1
 - **An Enhanced Autoencoder-Based Anomaly Detection Model for Time Series Data From Wearable Medical Devices** — In today's era of rapidly advancing technologies, such as sensors and the Internet of Things (IoT), and the increasing focus on promoting healthy lifestyles, smart wearable devices play a crucial role in real-time detection and diagnosis of physical health conditions.
   - falsification: An independent source on 'hidden variable detection / causal discovery from residuals' reports the opposite effect, or fails to reproduce the stated 95.37% result
   - record: 2 passed / 0 failed, beta-confidence 0.75
