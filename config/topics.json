@@ -67,6 +67,27 @@
         "control theory",
         "systems engineering"
       ]
+    },
+    {
+      "name": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)",
+      "disciplines": [
+        "metrology",
+        "measurement uncertainty",
+        "engineering standards",
+        "reliability engineering"
+      ],
+      "queries": [
+        "decision rule guard band measurement uncertainty conformity ISO 14253-1",
+        "JCGM 106 conformity assessment decision rules guard band",
+        "threshold selection from measurement noise floor third state indeterminate",
+        "critical slowing down early warning threshold derivation",
+        "inter-rater agreement threshold derivation kappa cut justification"
+      ],
+      "sources": [
+        "arxiv",
+        "semantic_scholar",
+        "crossref"
+      ]
     }
   ]
 }
