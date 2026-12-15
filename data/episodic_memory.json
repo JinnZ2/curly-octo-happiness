@@ -2438,5 +2438,1105 @@
     ],
     "url": "http://arxiv.org/abs/2611.39959v1",
     "date": "2026-11-29"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors",
+    "tags": [
+      "finding",
+      "calibration and falsifiability of LLM agents"
+    ],
+    "url": "http://arxiv.org/abs/2604.02486v3",
+    "date": "2026-04-02"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Universality of the momentum band density of periodic networks",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1304.6028v1",
+    "date": "2013-04-22"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Universality and optimality of band-gaps in laminated media",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1509.05213v1",
+    "date": "2015-09-17"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Complete hierarchical structure of the spectral bands in the Kohmoto model",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2607.06361v1",
+    "date": "2026-07-07"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Extrapolations of BATSE Gamma-Ray Burst Spectra to the Optical-UV Band",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/astro-ph/9607054v1",
+    "date": "1996-07-10"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Comparison of the Gamma-Ray Burst Sensitivity of Different Detectors",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/astro-ph/0212452v2",
+    "date": "2002-12-19"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Managing Uncertainty in Rule Based Cognitive Models",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1304.1083v1",
+    "date": "2013-03-27"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2611.11743v1",
+    "date": "2026-11-09"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] ISO Filters in Precision Engineering and Production Measurement",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1012.0678v2",
+    "date": "2010-12-03"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Local learning rules to attenuate forgetting in neural networks",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1807.05097v1",
+    "date": "2018-07-13"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Understanding galaxy formation with ISO deep surveys",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/astro-ph/0503389v1",
+    "date": "2005-03-17"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Measurement Uncertainty and Information Enabled Decision Making",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e",
+    "date": "2025-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce",
+    "date": "2025-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e",
+    "date": "2025-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Conformance Decision Rules to Support ISO/IEC CD2 17025 Under Revision",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/6d85fb7b320d7cae290b08ad2792314a6ec41133",
+    "date": "2016-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] How uncertain can (geometric) measurements be for a conformity and non-conformity assessment?",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/20dfe96cae243c1cb4d09657dc48026926431bd6",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] The use of measurement uncertainty and precision data in conformity assessment of automotive fuel products",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/442ea8bfc261cd9c61cf1923872a3998416121a8",
+    "date": "2014-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Statements of conformity provided by laboratories",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/471a20ee383db63d47d49af8d1e4120c63422b4d",
+    "date": "2023-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/c196ed6582ad19e827570cab6e4ef411aa68d1a4",
+    "date": "2015-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Usage of the uncertainty of measurement by accredited calibration laboratories when stating compliance",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/3cb2b63d4c850f802c7e7a693c9ab196e6ea90ac",
+    "date": "2008-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Uncertainty Management versus Risk Management in Calibration",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/426a7b79a6b5e824f3ea278ac8ca5d189bad163f",
+    "date": "2010-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Decision rule for estimating conformity with measurement uncertainty taken into account",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1007/s11018-013-0213-2",
+    "date": "2013-07"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] An investigation on using measurement uncertainty as decision rule for statement of conformity",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.11144/javeriana.sc26-2.aiou",
+    "date": "2021-07-12"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Implementation of ISO/IEC 17025 in Industrial Laboratory Systems: Impact of Measurement Uncertainty on Conformity Assessment Decisions \u2014 A Case Study from Jordan",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.6123646",
+    "date": "2026"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.7611596",
+    "date": "2026"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Erratum to the article \u201cDecision Rule for Estimating Conformity with Measurement Uncertainty Taken into Account,\u201d by I. R. Shainyak, Vol. 56, No. 4, pp. 376\u2013381, July, 2013.",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1007/s11018-013-0247-5",
+    "date": "2013-08"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Information technology. Software measurement. Functional size measurement",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/30236642",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Using measurement uncertainty in decision-making and conformity assessment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1088/0026-1394/51/4/s206",
+    "date": "2014-07-11"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Information technology. Software measurement. Functional size measurement",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/02713534u",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Information technology. Software measurement. Functional size measurement",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/02713534",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Optimised Measurement Uncertainty and Decision-Making in Conformity Assessment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1080/19315775.2007.11721376",
+    "date": "2007-06"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Conformity assessment of processes and lots in the framework of JCGM 106:2012",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2409.11912v1",
+    "date": "2024-09-18"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the Proposed European AI Regulation",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2111.05071v1",
+    "date": "2021-11-09"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2205.05897v1",
+    "date": "2022-05-12"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] GUARD: Graph Universal Adversarial Defense",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2204.09803v4",
+    "date": "2022-04-20"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Night-sky brightness monitoring in Hong Kong - a city-wide light pollution assessment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1106.3842v1",
+    "date": "2011-06-20"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Using decision rule in calibration of long gauge block on the conformity assessment scheme",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/5dd5afb538d003ec7b3ea268ba66064a11269ea5",
+    "date": "2019-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Risk analysis in conformity assessment of positive displacement flowmeter",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/f0504493ba3399115048935dfa1a2a29edaf022a",
+    "date": "2023-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf",
+    "date": "2023-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Fundamentals in Measurement: The Role of Measurement Uncertainty in Conformity Assessment: Some Examples",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/6114665d8ba1bd8849a1ad56b4539b76816556e0",
+    "date": "2024-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Risk calculations for conformity assessment in practice",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/6c9185950c9d5c8c1c8243524144dbd023a2400f",
+    "date": "2019-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Evaluation of measurement data \u2013 The role of measurement uncertainty in conformity assessment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.59161/jcgm106-2012",
+    "date": "2012-11-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.20944/preprints202206.0032.v1",
+    "date": "2022-06-02"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] On the Significance of the Measurement Evaluation Method in Decision Making: A Synthesis of Jcgm 101 and Jcgm 106 Applied to Gross Alpha and Gross Beta Measurements Using Lsc",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4717222",
+    "date": "2024"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] DECISION-MAKING RULES AND RISK LEVELS IN CONFORMITY ASSESSMENT",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.24027/2306-7039.3a.2020.218549",
+    "date": "2020-11-30"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Assessment of conformity, decision rules and risk analysis",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1515/teme-2014-1007",
+    "date": "2014-04-28"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] PRACTICAL APPROACH TO CALCULATING PROBABILITY OF FALSE ACCEPT FOR DECISION RULES IN CONFORMITY ASSESSMENT",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.21474/ijar01/22669",
+    "date": "2026-01-31"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] On the significance of the measurement evaluation method in decision making: A synthesis of JCGM 101 and JCGM 106 applied to gross alpha and gross beta measurements using LSC",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1016/j.apradiso.2024.111282",
+    "date": "2024-06"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Geometrical product specifications (GPS). Inspection by measurement of workpieces and measuring equipment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/30280275",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Geometrical product specifications (GPS). Inspection by measurement of workpieces and measuring equipment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/30333695",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] When a positive SIMP density floor is not enough: solver admissibility and guarded floor selection in matrix-free 3D topology optimization",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2607.26382v1",
+    "date": "2026-07-29"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Absorption capacity of separable noise: Bell-mixing thresholds on entanglement and teleportation",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2606.31243v3",
+    "date": "2026-06-30"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] A Comparative Study of Removal Noise from Remote Sensing Image",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1002.1148v1",
+    "date": "2010-02-05"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Noise and Bell's inequality",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1008.0667v2",
+    "date": "2010-08-03"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Machine-Learned Ground State Preparation via Measurement and Feedback under Noise",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2502.06517v3",
+    "date": "2025-02-10"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Quantum and Classical Frontiers of Noise",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1612.03430v1",
+    "date": "2016-12-11"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Visualizing the Number of Existing and Future Gravitational-Wave Detections from Merging Double Compact Objects",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2303.17628v2",
+    "date": "2023-03-30"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] The Direction-Aware, Learnable, Additive Kernels and the Adversarial Network for Deep Floor Plan Recognition",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2001.11194v1",
+    "date": "2020-01-30"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Building Floor Number Estimation from Crowdsourced Street-Level Images: Munich Dataset and Baseline Method",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2505.18021v1",
+    "date": "2025-05-23"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Acoustics. Laboratory measurement of the reduction of transmitted impact noise by floor coverings on a small floor mock-up",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/30239341u",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Acoustics. Laboratory measurement of the reduction of transmitted impact noise by floor coverings on a small floor mock-up",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/30239341",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Acoustics. Laboratory measurement of the reduction of transmitted impact noise by floor coverings on a small floor mock-up",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/bseniso16251",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Noise floor and dynamic range analysis of a microwave attenuation measurement receiver from 50MHz to 26.5GHz",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1016/j.measurement.2011.06.002",
+    "date": "2011-11"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Effect study of spectrum analyzer noise floor on antenna noise temperature measurement",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1109/isape.2012.6408688",
+    "date": "2012-10"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Floor vibration measurement on soft floor coverings like carpets",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3397/nc_2026_0064",
+    "date": "2026-07-20"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] TIME MEASUREMENT BY NOISE: REDUCTION OF FLICKER-FLOOR",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1016/b978-0-444-86992-0.50113-2",
+    "date": "1986"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Measurement of sound insulation in buildings and of building elements",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/00045931",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Measurement of sound insulation in buildings and of building elements",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/00045931u",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Review of floor impact sound insulation performance measurement evaluation methods and timber floor specifications in Japan",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3397/in_2024_4320",
+    "date": "2024-10-04"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2609.33528v1",
+    "date": "2026-09-27"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Critical speeding up as an early warning signal of regime switching",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1901.08084v1",
+    "date": "2019-01-23"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Modeling and Detection of Critical Slowing Down in Epileptic Dynamics",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2411.06808v1",
+    "date": "2024-11-11"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] No evidence for critical slowing down prior to human epileptic seizures",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1908.08973v1",
+    "date": "2019-08-23"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Effect of rate of change of parameter on early warning signals for critical transitions",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2101.11811v1",
+    "date": "2021-01-28"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Critical slowing down in hive temperature does not provide actionable early warnings of honey bee colony collapse",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2611.27766v1",
+    "date": "2026-11-20"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Early warning signals for critical transitions in complex systems",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2107.01210v2",
+    "date": "2021-07-03"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Early warning signals: The charted and uncharted territories",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1305.6700v1",
+    "date": "2013-05-29"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Early warning in egg production curves from commercial hens: A SVM approach",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1904.03987v1",
+    "date": "2019-04-08"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Critical Slowing Down and Defect Formation",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/hep-ph/9902363v1",
+    "date": "1999-02-16"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical slowing down at the neuromuscular junction: an early-warning framework for amyotrophic lateral sclerosis",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.21203/rs.3.rs-10642034/v1",
+    "date": "2026-08-11"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Wealth Thermalization Phase Transition Early-Warning Signals of Critical Slowing Down: Theory, Quantification, and an Actionable Dashboard-An Econophysics Perspective",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.6652299",
+    "date": "2026"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Early Warning for Catastrophic Infrastructure Collapse: Critical Slowing Down Theory for Reliability Phase Transitions",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.48047/jocaaa.2026.35.06.27",
+    "date": "2026-06-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geomagnetic Storms",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.5194/egusphere-2026-1716",
+    "date": "2026-04-23"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical Slowing Down Theory Gives Precursor Signals for Early Warning of Landslides",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.2139/ssrn.4127850",
+    "date": "2022"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical slowing down in momentary affect as early warning signal of impending transitions in depression",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.31234/osf.io/u6vdg",
+    "date": "2022-11-08"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical Slowing\u2010down Framework for Monitoring Early Warning Signs of Surprise and Unforeseen Events",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1002/9781119317906.ch4",
+    "date": "2017-12-22"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.20944/preprints202611.0867.v1",
+    "date": "2026-11-09"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical slowing down as an early warning signal for financial crises?",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1007/s00181-018-1527-3",
+    "date": "2018-08-10"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Critical Slowing Down as a Personalized Early Warning Signal for Depression",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1159/000441458",
+    "date": "2016"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Min-Mid-Max Scaling, Limits of Agreement, and Agreement Score",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2006.12904v5",
+    "date": "2020-06-23"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Measuring agreement among several raters classifying subjects into one or more (hierarchical) categories: A generalization of Fleiss' kappa",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2303.12502v2",
+    "date": "2023-03-22"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Inter-rater Agreement on Sentence Formality",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1109.0069v2",
+    "date": "2011-09-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Inter-Rater Agreement Study on Readability Assessment in Bengali",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1407.1976v1",
+    "date": "2014-07-08"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Implications of Inter-Rater Agreement on a Student Information Retrieval Evaluation",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1010.1824v1",
+    "date": "2010-10-09"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] On the structure of the kappa-ring",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1207.2380v2",
+    "date": "2012-07-10"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Inter-Rater: Software for analysis of inter-rater reliability by permutating pairs of multiple users",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/1809.05731v1",
+    "date": "2018-09-15"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Mixture polarization in inter-rater agreement analysis: a Bayesian nonparametric index",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2309.15076v1",
+    "date": "2023-09-26"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2508.14764v2",
+    "date": "2025-08-20"
+  },
+  {
+    "speaker": "engine",
+    "content": "[arxiv] Applying Inter-rater Reliability and Agreement in Grounded Theory Studies in Software Engineering",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "http://arxiv.org/abs/2107.11449v1",
+    "date": "2021-07-23"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Table 4: Inter-rater agreement using Cohens Kappa with 95% confidence interval.",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.7717/peerj.13548/table-4",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Figure 3: Bland\u2013Altman plots illustrating intra- and inter-rater agreement of pressure pain threshold (PPT) measurements.",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.7717/peerj.19580/fig-3",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Supplemental Information 1: Heatmap of the inter-rater agreement statistic PABAK (prevalence and bias adjusted Cohen\u2019s Kappa) for comparisons between methods at the default settings and the Greengenes database.",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.7717/peerj.3480/supp-1",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Table 5: Inter-rater reliability (Weighted Cohen\u2019s Kappa) across different experimental settings.",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.7717/peerj-cs.3679/table-5",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Beyond Kappa: Estimating Inter-Rater Agreement with Nominal Classifications",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.22237/jmasm/1241136540",
+    "date": "2009-05-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Reliability (Inter-rater Agreement) of the Barthel Index",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1161/blog.20130214.212900",
+    "date": "2013-02-14"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Rater Agreement \u2013 Weighted Kappa",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.1002/9781118445112.stat06162",
+    "date": "2014-09-29"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] rhoR: Rho for Inter Rater Reliability",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.32614/cran.package.rhor",
+    "date": "2016-10-18"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Table 7: Inter-annotator agreement (Cohen\u2019s $\\kappa$) between annotators.",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.7717/peerj-cs.3862/table-7",
+    "date": "None"
   }
 ]

@@ -6,26 +6,53 @@
       "kind": "contested",
       "label": "Causal Discovery in High-Dimensional Time Series with Latent Confounders via Score-Based Diffusion Models",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "hidden variable detection / causal discovery from residuals"
+    },
+    "contested:0cc190d6de2897ca": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_003",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:0e0d469e5c1d3840": {
       "first_seen": "2026-11-09",
       "id": "HVD_010",
       "kind": "contested",
       "label": "Learning Kernelized Hypothesis for Hidden Confounder Detection",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
+    },
+    "contested:0fdc087c0c2f5beb": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_016",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Early warning in egg production curves from commercial hens: A SVM approach",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:102d400e3586e370": {
       "first_seen": "2026-11-09",
       "id": "CFA_040",
       "kind": "contested",
       "label": "Cryptographically verifiable authorization for autonomous AI agents: a falsifiable hypothesis and proof of con",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
+    },
+    "contested:109bcc49ec4f2828": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_001",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Do",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:11a8cdd47d3cb4ba": {
       "first_seen": "2026-12-07",
@@ -33,7 +60,7 @@
       "kind": "contested",
       "label": "Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decisi",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:15d96749ff14b55d": {
@@ -41,7 +68,7 @@
       "id": "CFA_019",
       "kind": "contested",
       "label": "TapGuard: Temperature-Calibrated Execute\u2013Confirm\u2013Block Routing for LLM-Powered Mobile Agents",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -50,7 +77,7 @@
       "id": "RVC_005",
       "kind": "contested",
       "label": "Requisite Variety For Ai Security",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "requisite variety and cybernetic regulation"
     },
@@ -59,7 +86,7 @@
       "id": "HVD_009",
       "kind": "contested",
       "label": "LNML-based Causal Discovery with Latent Confounders: Theory and Experiments",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -68,16 +95,25 @@
       "id": "CFA_039",
       "kind": "contested",
       "label": "MICE for CATs: Model-Internal Confidence Estimation for Calibrating Agents with Tools",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
+    },
+    "contested:30d3492fa7335013": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_004",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Mixture polarization in inter-rater agreement analysis: a Bayesian nonparametric index",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:34fb08afb1924d7a": {
       "first_seen": "2026-11-09",
       "id": "HVD_011",
       "kind": "contested",
       "label": "SeiAttentionNet: An Epilepsy Detection Model Using Attention-based Graph Convolutional Network",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -87,7 +123,7 @@
       "kind": "contested",
       "label": "From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decisi",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:39d539505cb8675b": {
@@ -95,7 +131,7 @@
       "id": "HVD_002",
       "kind": "contested",
       "label": "Causal discovery from time-series discrete data in the presence of latent confounders.",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -113,7 +149,7 @@
       "id": "RVC_004",
       "kind": "contested",
       "label": "Auditing World-Model Explanations in Retail Forecasting: Faithfulness, Accuracy and Causal Validity",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "requisite variety and cybernetic regulation"
     },
@@ -123,8 +159,35 @@
       "kind": "contested",
       "label": "XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program f",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
+    },
+    "contested:5bab1c596485fb84": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_010",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Critical speeding up as an early warning signal of regime switching",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:5e6212d5b3a51c2c": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_005",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Measuring agreement among several raters classifying subjects into one or more (hierarchica",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:62dcc5116607c94e": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_017",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Rater Agreement \u2013 Weighted Kappa",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:6a93697f7e9f702a": {
       "first_seen": "2026-11-23",
@@ -132,7 +195,7 @@
       "kind": "contested",
       "label": "Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments ",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:6b0eaddef58bef43": {
@@ -141,7 +204,7 @@
       "kind": "contested",
       "label": "SearchJev: A Fast and Calibrated System-1 Model for Search Agents",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:6c5efa556196b2d0": {
@@ -150,7 +213,7 @@
       "kind": "contested",
       "label": "The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "requisite variety and cybernetic regulation"
     },
     "contested:6dbdcc7c7502df9f": {
@@ -159,17 +222,71 @@
       "kind": "contested",
       "label": "Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
+    },
+    "contested:7178e5688fef40d9": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_011",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Critical slowing down at the neuromuscular junction: an early-warning framework for amyotro",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:75be7e4c52de6695": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_006",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Statements of conformity provided by laboratories",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:786dde34f817900b": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_012",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Wealth Thermalization Phase Transition Early-Warning Signals of Critical Slowing Down: Theo",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:7b77502b691ca58c": {
       "first_seen": "2026-10-08",
       "id": "RVC_002",
       "kind": "contested",
       "label": "What-If World: A Causal Benchmark for General World Models in Embodied Scenarios",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "requisite variety and cybernetic regulation"
+    },
+    "contested:7c995870919e6765": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_018",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Critical Slowing Down and Defect Formation",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:7cb1fa2e7671a92c": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_007",
+      "kind": "contested",
+      "label": "owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:7e4d2c13103a43a2": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_008",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Conformity assessment of processes and lots in the framework of JCGM 106:2012",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:80354ede1febc056": {
       "first_seen": "2026-11-23",
@@ -177,7 +294,7 @@
       "kind": "contested",
       "label": "Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:8ae7a2b71bc60e04": {
@@ -185,7 +302,7 @@
       "id": "CFA_023",
       "kind": "contested",
       "label": "A measurement substrate for agentic Kubernetes operations: Methodology and a case study in retrieval-compoundi",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -216,12 +333,39 @@
       "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
+    "contested:a15d3b4b0b5d29ef": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_013",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the P",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:a4a6a3fc54bac055": {
+      "first_seen": "2026-12-15",
+      "id": "RVC_007",
+      "kind": "contested",
+      "label": "ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "requisite variety and cybernetic regulation"
+    },
+    "contested:abc85976b1c79645": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_014",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geom",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
     "contested:b01e9b5e336a1aae": {
       "first_seen": "2026-10-08",
       "id": "HVD_004",
       "kind": "contested",
       "label": "Causal Discovery for time series from multiple datasets with latent contexts",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -231,7 +375,7 @@
       "kind": "contested",
       "label": "On Verbalized Confidence Scores for LLMs",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:b42b5c4447dd86ad": {
@@ -239,7 +383,7 @@
       "id": "RVC_003",
       "kind": "contested",
       "label": "From Causal Factor Investing to Causal Factor Discovery: Evolving a Neuro-symbolic World Model of the Market",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "requisite variety and cybernetic regulation"
     },
@@ -248,7 +392,7 @@
       "id": "HVD_005",
       "kind": "contested",
       "label": "Causal discovery for time series with latent confounders",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -257,7 +401,7 @@
       "id": "CSS_001",
       "kind": "contested",
       "label": "Entropy Rate Estimation for English via a Large Cognitive Experiment Using Mechanical Turk",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "causal states and statistical complexity"
     },
@@ -266,9 +410,18 @@
       "id": "CFA_041",
       "kind": "contested",
       "label": "Cryptographically verifiable authorization for autonomous AI agents: a falsifiable hypothesis and proof of con",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
+    },
+    "contested:bd9b204e23fbcac4": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_002",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent cr",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:c341cd349a33f0d8": {
       "first_seen": "2026-12-07",
@@ -276,7 +429,7 @@
       "kind": "contested",
       "label": "SearchJev: A Calibrated System-1 Model for Search Agents",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:c36075e5eb90fe6d": {
@@ -284,7 +437,7 @@
       "id": "RVC_006",
       "kind": "contested",
       "label": "A Capacity-Based Theory of Complexity Control in Megaprojects: Structural Demands, Regulatory Capacity, and As",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "requisite variety and cybernetic regulation"
     },
@@ -294,7 +447,7 @@
       "kind": "contested",
       "label": "The Calibration Gap: Model-Specific Confidence Thresholds for Reliable Customer Service LLMs",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:c7567907ed54e475": {
@@ -311,7 +464,7 @@
       "id": "HVD_006",
       "kind": "contested",
       "label": "Using Domain Knowledge to Overcome Latent Variables in Causal Inference from Time Series",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -320,7 +473,7 @@
       "id": "CFA_054",
       "kind": "contested",
       "label": "Cryptographically verifiable authorization for autonomous AI agents: a falsifiable hypothesis and proof of con",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -329,16 +482,34 @@
       "id": "CFA_021",
       "kind": "contested",
       "label": "Calibrated Per-Carrier Confidence and Certified Pruning for Gaussian-Splat Assets",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
+    },
+    "contested:f3207fd776cda44d": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_009",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Modeling and Detection of Critical Slowing Down in Epileptic Dynamics",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    },
+    "contested:f779edddf3ba8eae": {
+      "first_seen": "2026-12-15",
+      "id": "EGD_015",
+      "kind": "contested",
+      "label": "owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Corre",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
     },
     "contested:fa943ae7d410ca7c": {
       "first_seen": "2026-10-08",
       "id": "HVD_003",
       "kind": "contested",
       "label": "High-recall causal discovery for autocorrelated time series with latent confounders",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -348,7 +519,7 @@
       "kind": "contested",
       "label": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Re",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "contested:fe61b8c8ecf35865": {
@@ -366,7 +537,7 @@
       "kind": "contradicted",
       "label": "Addressing Information Asymmetry: Deep Temporal Causality Discovery for Mixed Time Series",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
     "contradicted:636dfab8ad83e852": {
@@ -374,7 +545,7 @@
       "id": "HVD_008",
       "kind": "contradicted",
       "label": "Causal Discovery with Inverted Self-attention for Multivariate Time Series",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "hidden variable detection / causal discovery from residuals"
     },
@@ -383,7 +554,7 @@
       "id": "CFA_024",
       "kind": "contradicted",
       "label": "Large Language Model Evaluation Via Multi AI Agents: Preliminary results",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -456,7 +627,7 @@
       "kind": "contradicted",
       "label": "Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning",
       "last_seen": "2026-12-07",
-      "standing": true,
+      "standing": false,
       "topic": "calibration and falsifiability of LLM agents"
     },
     "escape:1132e6208ea3578a": {
@@ -464,7 +635,7 @@
       "id": "CFA_006",
       "kind": "escape",
       "label": "I-CALM: Incentivizing Confidence-Aware Abstention for LLM Hallucination Mitigation",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -473,7 +644,25 @@
       "id": "CFA_007",
       "kind": "escape",
       "label": "Deception and Communication in Autonomous Multi-Agent Systems: An Experimental Study with Among Us",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:1b20d1a4f4f04afe": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_059",
+      "kind": "escape",
+      "label": "Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decisi",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:1cc3dbf0ca67ec0c": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_060",
+      "kind": "escape",
+      "label": "Safer On-Premise Medical AI: A Hybrid Framework for Hallucination Detection in Local LLMs",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -482,7 +671,7 @@
       "id": "CFA_029",
       "kind": "escape",
       "label": "DiscoUQ: Structured Disagreement Analysis for Uncertainty Quantification in LLM Agent Ensembles",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -491,7 +680,7 @@
       "id": "CFA_008",
       "kind": "escape",
       "label": "Agents of Context: A Methodological Critique and Counter-Evidence Analysis of Adversarial Red-Teaming Claims f",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -500,7 +689,16 @@
       "id": "CFA_009",
       "kind": "escape",
       "label": "Explicit Abstention Knobs for Predictable Reliability in Video Question Answering",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:25fd2607aedda6df": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_061",
+      "kind": "escape",
+      "label": "XChronos OS as a Temporal-operating Layer: Architecture, Falsifiable Hypotheses, and an Experimental Program f",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -509,7 +707,7 @@
       "id": "CFA_045",
       "kind": "escape",
       "label": "MameLoshnLM: Yiddish Language Model and Evaluation Benchmark",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -518,7 +716,16 @@
       "id": "CFA_030",
       "kind": "escape",
       "label": "Calibrating the Confidence of Large Language Models by Eliciting Fidelity",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:3a5d8bee5774f666": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_062",
+      "kind": "escape",
+      "label": "Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -527,7 +734,7 @@
       "id": "CFA_046",
       "kind": "escape",
       "label": "Cost-Calibrated Escalation: Learning Confidence-to-Tier Routing Policies for LLM-Assisted SOC Triage Under SLA",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -536,7 +743,34 @@
       "id": "CFA_031",
       "kind": "escape",
       "label": "SAVOR: Self-Aware Visual Grounding via Confidence-Calibrated Reinforcement Learning for Multimodal Hallucinati",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:4a61eabe2a150249": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_063",
+      "kind": "escape",
+      "label": "From Calibrated Confidence to Calibrated Reliance: Human-Aware Confidence Communication for AI-Assisted Decisi",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:6752885f600f1ad4": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_064",
+      "kind": "escape",
+      "label": "Operationalizing Serendipity: Multi-Agent AI Workflows for Enhanced Materials Characterization with Theory-in-",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:687a81367a2738a2": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_065",
+      "kind": "escape",
+      "label": "The Calibration Gap: Model-Specific Confidence Thresholds for Reliable Customer Service LLMs",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -545,7 +779,25 @@
       "id": "CFA_057",
       "kind": "escape",
       "label": "Confidence Composition for Multiagent Language Model Systems",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:75e2b7938734d4d1": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_066",
+      "kind": "escape",
+      "label": "On Verbalized Confidence Scores for LLMs",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:8505d638538c7cd5": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_067",
+      "kind": "escape",
+      "label": "Mathematical Analysis of Hallucination Dynamics in Large Language Models: Uncertainty Quantification, Advanced",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -554,7 +806,7 @@
       "id": "CFA_058",
       "kind": "escape",
       "label": "Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -563,7 +815,7 @@
       "id": "CFA_032",
       "kind": "escape",
       "label": "S-AI-ANTI HALLUCINATION: A BIO-INSPIRED AND CONFIDENCE-AWARE SPARSE AI FRAMEWORK FOR RELIABLE GENERATIVE SYSTE",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -572,7 +824,7 @@
       "id": "CFA_010",
       "kind": "escape",
       "label": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -581,7 +833,16 @@
       "id": "CFA_033",
       "kind": "escape",
       "label": "Condence, Calibration, and Abstention in Small Open-Weight Language Models on Psychiatric Knowledge Questions:",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:9e204c8a32ffc441": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_068",
+      "kind": "escape",
+      "label": "SearchJev: A Calibrated System-1 Model for Search Agents",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -590,7 +851,16 @@
       "id": "CFA_011",
       "kind": "escape",
       "label": "Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:a114da0c14e27e14": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_069",
+      "kind": "escape",
+      "label": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Re",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -599,7 +869,7 @@
       "id": "CFA_012",
       "kind": "escape",
       "label": "Semantic Validation Gates: A Computable, Statistically Calibrated Framework for Runtime Verification of Langua",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -608,7 +878,7 @@
       "id": "CFA_013",
       "kind": "escape",
       "label": "Hallucination as output-boundary misclassification: a composite abstention architecture for language models",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -617,7 +887,7 @@
       "id": "CFA_034",
       "kind": "escape",
       "label": "FinPersona-Bench: A Benchmark for Longitudinal Psychometric Stability of Autonomous Financial Agents",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -626,7 +896,7 @@
       "id": "CFA_014",
       "kind": "escape",
       "label": "Demystifying Multi-Agent Debate: The Role of Confidence and Diversity",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -635,7 +905,7 @@
       "id": "CFA_015",
       "kind": "escape",
       "label": "Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments ",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -644,7 +914,16 @@
       "id": "CFA_016",
       "kind": "escape",
       "label": "Cryptographically verifiable authorization for autonomous AI agents: A falsifiable hypothesis and proof-of-con",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:c7f381134f128615": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_070",
+      "kind": "escape",
+      "label": "Auditing the Auditor: Extraction Accuracy, Hallucination, and Abstention in Open-Weight LLMs for ESG Reporting",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -653,7 +932,7 @@
       "id": "CFA_017",
       "kind": "escape",
       "label": "Digital Identity for Agentic Systems: Toward a Portable Authorization Standard for Autonomous Agents",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -662,7 +941,7 @@
       "id": "CFA_035",
       "kind": "escape",
       "label": "Herd Behavior: Investigating Peer Influence in LLM-based Multi-Agent Systems",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -671,7 +950,7 @@
       "id": "CFA_047",
       "kind": "escape",
       "label": "From Sampling to Cognition: Modeling Internal Cognitive Confidence in Language Models for Robust Uncertainty C",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     },
@@ -680,20 +959,31 @@
       "id": "CFA_018",
       "kind": "escape",
       "label": "Calibrated Language Models and How to Find Them with Label Smoothing",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "standing": true,
+      "topic": "calibration and falsifiability of LLM agents"
+    },
+    "escape:fd97c956a067f2c9": {
+      "first_seen": "2026-12-15",
+      "id": "CFA_071",
+      "kind": "escape",
+      "label": "SearchJev: A Fast and Calibrated System-1 Model for Search Agents",
+      "last_seen": "2026-12-15",
       "standing": true,
       "topic": "calibration and falsifiability of LLM agents"
     }
   },
   "next": {
-    "CFA": 59,
+    "CFA": 72,
     "CSS": 2,
+    "EGD": 19,
     "HVD": 12,
-    "RVC": 7
+    "RVC": 8
   },
   "prefixes": {
     "calibration and falsifiability of LLM agents": "CFA",
     "causal states and statistical complexity": "CSS",
+    "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)": "EGD",
     "hidden variable detection / causal discovery from residuals": "HVD",
     "requisite variety and cybernetic regulation": "RVC"
   }
