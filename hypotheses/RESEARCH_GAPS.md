@@ -2,7 +2,7 @@
 
 **This is an automated triage of a literature sample, not a set of findings.** Each claim is the first sentence of an abstract — often background rather than the paper's result, so read the source before running anything. “Corroborating” and “contradicting” mean another abstract's sentences on a shared subject lean for or against it — cross-reading, not replication. Every entry is a starting point someone with a lab, data, or a desk can pick up.
 
-_Regenerated 2026-12-15 by `scripts/hypothesis_engine.py` (stage 8). Format: `RESEARCH_RENDER.md` §3. Ids are permanent: a gap that drops out keeps its id and moves to **Retired ids**; ids are never renumbered._
+_Regenerated 2026-12-21 by `scripts/hypothesis_engine.py` (stage 8). Format: `RESEARCH_RENDER.md` §3. Ids are permanent: a gap that drops out keeps its id and moves to **Retired ids**; ids are never renumbered._
 
 **Classes:** EMPIRICAL — a measurement nobody has made · METHODOLOGICAL — a procedure nobody has defined.  
 **Knowledge states:** `UNDER_STUDY` sources disagree, value provisional · `UNDEFINED` no agreed falsifier · `UNMEASURED` no value.
@@ -11,11 +11,11 @@ _Regenerated 2026-12-15 by `scripts/hypothesis_engine.py` (stage 8). Format: `RE
 
 ## Contents
 
-- [calibration and falsifiability of LLM agents](#calibration-and-falsifiability-of-llm-agents) · `CFA` · 46 open gaps · 6 untested markers
+- [calibration and falsifiability of LLM agents](#calibration-and-falsifiability-of-llm-agents) · `CFA` · 47 open gaps · 5 untested markers
 - [hidden variable detection / causal discovery from residuals](#hidden-variable-detection-causal-discovery-from-residuals) · `HVD` · 9 open gaps · 2 untested markers
 - [causal states and statistical complexity](#causal-states-and-statistical-complexity) · `CSS` · 1 open gap · 0 untested markers
-- [requisite variety and cybernetic regulation](#requisite-variety-and-cybernetic-regulation) · `RVC` · 6 open gaps · 1 untested markers
-- [engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)](#engineering-grade-derivation-of-decision-cuts-binary-sweep-owner-2026-12-08) · `EGD` · 18 open gaps · 18 untested markers
+- [requisite variety and cybernetic regulation](#requisite-variety-and-cybernetic-regulation) · `RVC` · 7 open gaps · 0 untested markers
+- [engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)](#engineering-grade-derivation-of-decision-cuts-binary-sweep-owner-2026-12-08) · `EGD` · 23 open gaps · 7 untested markers
 - [Protocols](#protocols) · [Retired ids](#retired-ids)
 
 ## Protocols
@@ -247,6 +247,28 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 - cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
 - cross-read: [Retrospex: Language Agent Meets Offline Reinforcement Learning Critic](http://arxiv.org/abs/2505.11807v2)
 - … 24 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### CFA_027 · EMPIRICAL · `UNDER_STUDY` — MameLoshnLM: Yiddish Language Model and Evaluation Benchmark
+
+**Gap:** the sample mostly contradicts this claim — 0 corroborating / 2 contradicting readings, beta 0.25, reformulated 2×.
+
+**Question:** does the result in “MameLoshnLM: Yiddish Language Model and Evaluation Benchmark” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** We present MameLoshnLM, the first open-source 8B-parameter language model built specifically for Yiddish.
+
+**Disciplines:** machine learning, statistics (calibration, forecasting), philosophy of science
+
+**Existing record:**
+- source: [MameLoshnLM: Yiddish Language Model and Evaluation Benchmark](http://arxiv.org/abs/2608.05850v2)
+- cross-read: [Agentic Confidence Calibration](http://arxiv.org/abs/2601.15778v1)
+- cross-read: [Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare](http://arxiv.org/abs/2603.17419v1)
+- cross-read: [Multi-agent Reinforcement Learning for Cooperative Lane Changing of Connected and Autonomous Vehicles in Mixed Traffic](http://arxiv.org/abs/2111.06318v2)
+- cross-read: [Agents of Context: A Methodological Critique and Counter-Evidence Analysis of Adversarial Red-Teaming Claims for Autonomous AI Agents](https://doi.org/10.65737/airjir2026369)
+- cross-read: [Hallucination Detection and Confidence Calibration for Large Language Model Outputs: Reproducible Experiments on HaluEval](https://doi.org/10.69987/aimlr.2025.60401)
+- cross-read: [MameLoshnLM: Yiddish Language Model and Evaluation Benchmark](http://arxiv.org/abs/2608.05850v1)
+- … 10 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -825,10 +847,9 @@ Each gap names one. The steps are shared; what differs per gap is the claim, its
 No source in the sample spoke to these. That is a fact about the sample, not about the claim.
 
 - Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning — [source](https://www.semanticscholar.org/paper/42d39b83a9f9f4ee96c62134afffe83cc28699e1)
-- Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning — [source](https://www.semanticscholar.org/paper/b5fedbf2b6a850c42776f46973f3474999cd046d)
 - Confidence and Calibration of Activation Oracles for Reliable Interpretation of Language Model Internals — [source](http://arxiv.org/abs/2605.26045v3)
-- Cross-Modal Attention Calibration for LVLM Hallucination Mitigation — [source](https://www.semanticscholar.org/paper/d58102f6acc7a1bc354cdd0a5c9f7178329ab6f0)
 - Portable Crop Recommendation System with Probability Calibration and Abstention — [source](https://doi.org/10.58346/jowua.2026.i3.183)
+- Uncertainty-Gated Intent Estimation with Calibrated Confidence for Human-Robot Collaboration — [source](https://doi.org/10.68226/hwgs7m46)
 - VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors — [source](http://arxiv.org/abs/2604.02486v3)
 
 <a id="hidden-variable-detection-causal-discovery-from-residuals"></a>
@@ -1173,78 +1194,35 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-#### Markers — untested in this sample
+### RVC_008 · EMPIRICAL · `UNDER_STUDY` — The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World
 
-No source in the sample spoke to these. That is a fact about the sample, not about the claim.
+**Gap:** the sample mostly contradicts this claim — 0 corroborating / 2 contradicting readings, beta 0.25, reformulated 1×.
 
-- The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World — [source](https://doi.org/10.20944/preprints202609.1967.v1)
+**Question:** does the result in “The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** The idea that successful regulation requires an internal world model helps motivate both the generative models of active inference and the modeling engine of Kolmogorov Theory's algorithmic agent.
+
+**Disciplines:** cybernetics, control theory, systems engineering
+
+**Existing record:**
+- source: [The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World](https://doi.org/10.20944/preprints202609.1967.v1)
+- cross-read: [Data-Dependent Goal Modeling for ML-Enabled Law Enforcement Systems](http://arxiv.org/abs/2601.06237v1)
+- cross-read: [Requisite Variety For Ai Security](https://doi.org/10.2139/ssrn.6255362)
+- cross-read: [ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation](http://arxiv.org/abs/2608.20735v1)
+- cross-read: [ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation](http://arxiv.org/abs/2608.20735v2)
+- cross-read: [The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World](https://doi.org/10.3390/e28111182)
+- cross-read: [Autonomous discovery of new structure-plausibility laws for explainable and rapid crystal diagnosis and screening](http://arxiv.org/abs/2609.01209v2)
+- … 3 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
 
 <a id="engineering-grade-derivation-of-decision-cuts-binary-sweep-owner-2026-12-08"></a>
 
 ## engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08) (`EGD`)
 
-### EGD_001 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Do
-
-**Gap:** the sample splits on this claim — 3 corroborating / 2 contradicting readings, beta 0.57.
-
-**Question:** does the result in “owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** For heavy-ball SGD on a quadratic in $R^P$ with minibatches of $B$ random features having independent coordinates in the Hessian eigenbasis, coordinate-dependent fourth moments and a common random scale, we give at finite $P$ and $B$ the mean-square threshold via a rank-one secular equation and the exact convergence ra
-
-**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
-
-**Existing record:**
-- source: [owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down](https://doi.org/10.20944/preprints202611.0867.v1)
-- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
-- cross-read: [When a positive SIMP density floor is not enough: solver admissibility and guarded floor selection in matrix-free 3D topology optimization](http://arxiv.org/abs/2607.26382v1)
-- cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
-- cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
-- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### EGD_002 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent cr
-
-**Gap:** the sample splits on this claim — 3 corroborating / 2 contradicting readings, beta 0.57.
-
-**Question:** does the result in “owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** Critical slowing down (CSD), the slowing of recovery from perturbations as a system approaches a critical transition, is widely used for early warning, but whether such signals appear in environmental transitions subject to rapidly changing external forcing has rarely been tested with observations.
-
-**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
-
-**Existing record:**
-- source: [owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
-- cross-read: [A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle](http://arxiv.org/abs/2611.11743v1)
-- cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
-- cross-read: [Early warning in egg production curves from commercial hens: A SVM approach](http://arxiv.org/abs/1904.03987v1)
-- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
-- cross-read: [Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geomagnetic Storms](https://doi.org/10.5194/egusphere-2026-1716)
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
-### EGD_003 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions
-
-**Gap:** the sample splits on this claim — 3 corroborating / 1 contradicting readings, beta 0.67.
-
-**Question:** does the result in “owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** Many dynamical systems exhibit abrupt transitions or tipping as the control parameter is varied.
-
-**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
-
-**Existing record:**
-- source: [owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions](http://arxiv.org/abs/2101.11811v1)
-- cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
-- cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
-- cross-read: [Early warning in egg production curves from commercial hens: A SVM approach](http://arxiv.org/abs/1904.03987v1)
-- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
 ### EGD_004 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Mixture polarization in inter-rater agreement analysis: a Bayesian nonparametric index
 
-**Gap:** the sample splits on this claim — 3 corroborating / 1 contradicting readings, beta 0.67.
+**Gap:** the sample splits on this claim — 5 corroborating / 2 contradicting readings, beta 0.67.
 
 **Question:** does the result in “owner 2026-12-08), Mixture polarization in inter-rater agreement analysis: a Bayesian nonparametric index” hold under its stated conditions, and which condition separates the sources that disagree?
 
@@ -1258,12 +1236,15 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 - cross-read: [Critical slowing down at the neuromuscular junction: an early-warning framework for amyotrophic lateral sclerosis](https://doi.org/10.21203/rs.3.rs-10642034/v1)
 - cross-read: [Implications of Inter-Rater Agreement on a Student Information Retrieval Evaluation](http://arxiv.org/abs/1010.1824v1)
 - cross-read: [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](http://arxiv.org/abs/2508.14764v2)
+- cross-read: [Early warning in egg production curves from commercial hens: A SVM approach](http://arxiv.org/abs/1904.03987v1)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
+- … 1 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
 ### EGD_005 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Measuring agreement among several raters classifying subjects into one or more (hierarchica
 
-**Gap:** the sample splits on this claim — 3 corroborating / 1 contradicting readings, beta 0.67.
+**Gap:** the sample splits on this claim — 4 corroborating / 2 contradicting readings, beta 0.62.
 
 **Question:** does the result in “owner 2026-12-08), Measuring agreement among several raters classifying subjects into one or more (hierarchical) categories: A generalization of Fleiss' kappa” hold under its stated conditions, and which condition separates the sources that disagree?
 
@@ -1277,6 +1258,28 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 - cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
 - cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
 - cross-read: [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](http://arxiv.org/abs/2508.14764v2)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
+- cross-read: [Q-SDL Technical Report 2026-01: A shot-noise normalizer near zero at sparsity s ≥ 2: tail blow-up of a normalized reconstruction proxy, and a Hadamard-test normalizer that kept the tails bounded](https://www.semanticscholar.org/paper/172d700ab0a3202b186358ec6b4fff28fa2916cc)
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_010 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Critical speeding up as an early warning signal of regime switching
+
+**Gap:** the sample splits on this claim — 3 corroborating / 2 contradicting readings, beta 0.57.
+
+**Question:** does the result in “owner 2026-12-08), Critical speeding up as an early warning signal of regime switching” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** The use of critical slowing down as an early warning indicator for regime switching in observations from stochastic environments and noisy dynamical models has been widely studied and implemented in recent years.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), Critical speeding up as an early warning signal of regime switching](http://arxiv.org/abs/1901.08084v1)
+- cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
+- cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
+- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
+- cross-read: [Q-SDL Technical Report 2026-01: A shot-noise normalizer near zero at sparsity s ≥ 2: tail blow-up of a normalized reconstruction proxy, and a Hadamard-test normalizer that kept the tails bounded](https://www.semanticscholar.org/paper/172d700ab0a3202b186358ec6b4fff28fa2916cc)
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -1299,22 +1302,22 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### EGD_007 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures
+### EGD_018 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Critical Slowing Down and Defect Formation
 
 **Gap:** the sample splits on this claim — 3 corroborating / 1 contradicting readings, beta 0.67.
 
-**Question:** does the result in “owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures” hold under its stated conditions, and which condition separates the sources that disagree?
+**Question:** does the result in “owner 2026-12-08), Critical Slowing Down and Defect Formation” hold under its stated conditions, and which condition separates the sources that disagree?
 
-**Claim as extracted:** There is a ongoing debate whether generic early warning signals for critical transitions exist that can be applied across diverse systems.
+**Claim as extracted:** The formation of topological defects in a second order phase transition in the early universe is an out-of-equilibrium process.
 
 **Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
 
 **Existing record:**
-- source: [owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures](http://arxiv.org/abs/1908.08973v1)
+- source: [owner 2026-12-08), Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
 - cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
 - cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
-- cross-read: [Early warning in egg production curves from commercial hens: A SVM approach](http://arxiv.org/abs/1904.03987v1)
-- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
+- cross-read: [Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge Defects in Gas-Insulated Switchgear](https://www.semanticscholar.org/paper/4d9d8ccff0e85608c06ad52b6d704dfa9c8b7d50)
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -1356,21 +1359,102 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### EGD_010 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Critical speeding up as an early warning signal of regime switching
+### EGD_015 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Corre
 
-**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60.
+**Gap:** the sample splits on this claim — 3 corroborating / 1 contradicting readings, beta 0.67.
 
-**Question:** does the result in “owner 2026-12-08), Critical speeding up as an early warning signal of regime switching” hold under its stated conditions, and which condition separates the sources that disagree?
+**Question:** does the result in “owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values” hold under its stated conditions, and which condition separates the sources that disagree?
 
-**Claim as extracted:** The use of critical slowing down as an early warning indicator for regime switching in observations from stochastic environments and noisy dynamical models has been widely studied and implemented in recent years.
+**Claim as extracted:** The quality, efficacy, and safety of medicines are usually verified by analytical results.
 
 **Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
 
 **Existing record:**
-- source: [owner 2026-12-08), Critical speeding up as an early warning signal of regime switching](http://arxiv.org/abs/1901.08084v1)
-- cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
-- cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
-- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
+- source: [owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values](https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives](https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_019 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifec
+
+**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60.
+
+**Question:** does the result in “owner 2026-12-08), A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Measurement systems generate uncertain information that downstream manufacturing decisions often consume as if fixed.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle](http://arxiv.org/abs/2611.11743v1)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_020 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), The importance of measurement uncertainty during gauge block calibration in determining com
+
+**Gap:** the sample splits on this claim — 1 corroborating / 2 contradicting readings, beta 0.40, reformulated 1×.
+
+**Question:** does the result in “owner 2026-12-08), The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** This article deals with selected problems related to the calibration of gauge blocks.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications](https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
+- cross-read: [Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values](https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf)
+- cross-read: [PRACTICAL APPROACH TO CALCULATING PROBABILITY OF FALSE ACCEPT FOR DECISION RULES IN CONFORMITY ASSESSMENT](https://doi.org/10.21474/ijar01/22669)
+- … 3 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_021 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carl
+
+**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60, reformulated 1×.
+
+**Question:** does the result in “owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Building Information Modeling (BIM) can connect construction components, responsibilities, inspection criteria, and quality records, but augmented and mixed reality overlays introduce spatial uncertainty that may alter conformity decisions.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
+- cross-read: [Managing Uncertainty in Rule Based Cognitive Models](http://arxiv.org/abs/1304.1083v1)
+- cross-read: [A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle](http://arxiv.org/abs/2611.11743v1)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values](https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf)
+- … 5 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_017 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Rater Agreement – Weighted Kappa
+
+**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60.
+
+**Question:** does the result in “owner 2026-12-08), Rater Agreement – Weighted Kappa” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Abstract One of the characteristics of Cohen's kappa (κ) is that any discrepancy between raters is equally weighted as zero.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), Rater Agreement – Weighted Kappa](https://doi.org/10.1002/9781118445112.stat06162)
+- cross-read: [Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geomagnetic Storms](https://doi.org/10.5194/egusphere-2026-1716)
+- cross-read: [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](http://arxiv.org/abs/2508.14764v2)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -1410,6 +1494,28 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
+### EGD_022 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Insp
+
+**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60, reformulated 1×.
+
+**Question:** does the result in “owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** The ISO 2859 and ISO 3951 series provide acceptance sampling procedures for lot inspection, allowing both sample size and acceptance rule to be determined, starting from a specific value either for the consumer or producer risk.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items](https://doi.org/10.20944/preprints202206.0032.v1)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications](https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Conformity assessment of processes and lots in the framework of JCGM 106:2012](http://arxiv.org/abs/2409.11912v1)
+- cross-read: [Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
+- … 8 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
 ### EGD_013 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the P
 
 **Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60.
@@ -1425,6 +1531,28 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 - cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
 - cross-read: [Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
 - cross-read: [AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives](https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1)
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_023 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three St
+
+**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60, reformulated 1×.
+
+**Question:** does the result in “owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Decision rules define how measurement uncertainty is used (in conjunction with measured values and specification zones) to make acceptance or rejection decisions of products.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME](https://www.semanticscholar.org/paper/c196ed6582ad19e827570cab6e4ef411aa68d1a4)
+- cross-read: [A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle](http://arxiv.org/abs/2611.11743v1)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications](https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values](https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf)
+- … 7 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -1446,24 +1574,6 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### EGD_015 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Corre
-
-**Gap:** the sample splits on this claim — 2 corroborating / 1 contradicting readings, beta 0.60.
-
-**Question:** does the result in “owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values” hold under its stated conditions, and which condition separates the sources that disagree?
-
-**Claim as extracted:** The quality, efficacy, and safety of medicines are usually verified by analytical results.
-
-**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
-
-**Existing record:**
-- source: [owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values](https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf)
-- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
-- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
-- cross-read: [AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives](https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1)
-
-**Run:** [Protocol R — Replication split](#protocol-r)
-
 ### EGD_016 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Early warning in egg production curves from commercial hens: A SVM approach
 
 **Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50.
@@ -1481,37 +1591,86 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### EGD_017 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Rater Agreement – Weighted Kappa
+### EGD_024 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge De
 
 **Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50.
 
-**Question:** does the result in “owner 2026-12-08), Rater Agreement – Weighted Kappa” hold under its stated conditions, and which condition separates the sources that disagree?
+**Question:** does the result in “owner 2026-12-08), Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge Defects in Gas-Insulated Switchgear” hold under its stated conditions, and which condition separates the sources that disagree?
 
-**Claim as extracted:** Abstract One of the characteristics of Cohen's kappa (κ) is that any discrepancy between raters is equally weighted as zero.
+**Claim as extracted:** Phase-resolved partial discharge (PRPD) analysis is widely used to diagnose insulation defects in gas-insulated switchgear (GIS).
 
 **Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
 
 **Existing record:**
-- source: [owner 2026-12-08), Rater Agreement – Weighted Kappa](https://doi.org/10.1002/9781118445112.stat06162)
-- cross-read: [Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geomagnetic Storms](https://doi.org/10.5194/egusphere-2026-1716)
-- cross-read: [Investigation of the Inter-Rater Reliability between Large Language Models and Human Raters in Qualitative Analysis](http://arxiv.org/abs/2508.14764v2)
+- source: [owner 2026-12-08), Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge Defects in Gas-Insulated Switchgear](https://www.semanticscholar.org/paper/4d9d8ccff0e85608c06ad52b6d704dfa9c8b7d50)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation](https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41)
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
-### EGD_018 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Critical Slowing Down and Defect Formation
+### EGD_025 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), Critical slowing down in hive temperature does not provide actionable early warnings of hon
 
-**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50.
+**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 1×.
 
-**Question:** does the result in “owner 2026-12-08), Critical Slowing Down and Defect Formation” hold under its stated conditions, and which condition separates the sources that disagree?
+**Question:** does the result in “owner 2026-12-08), Critical slowing down in hive temperature does not provide actionable early warnings of honey bee colony collapse” hold under its stated conditions, and which condition separates the sources that disagree?
 
-**Claim as extracted:** The formation of topological defects in a second order phase transition in the early universe is an out-of-equilibrium process.
+**Claim as extracted:** Early warning signals (EWS) based on critical slowing down (CSD) have been proposed as model-independent indicators of approaching ecological regime shifts and may help anticipate honeybee colony collapse.
 
 **Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
 
 **Existing record:**
-- source: [owner 2026-12-08), Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
+- source: [owner 2026-12-08), Critical slowing down in hive temperature does not provide actionable early warnings of honey bee colony collapse](http://arxiv.org/abs/2611.27766v1)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
 - cross-read: [Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down](http://arxiv.org/abs/2609.33528v1)
 - cross-read: [Early warning signals: The charted and uncharted territories](http://arxiv.org/abs/1305.6700v1)
+- cross-read: [Early warning in egg production curves from commercial hens: A SVM approach](http://arxiv.org/abs/1904.03987v1)
+- cross-read: [Critical Slowing Down and Defect Formation](http://arxiv.org/abs/hep-ph/9902363v1)
+- cross-read: [Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geomagnetic Storms](https://doi.org/10.5194/egusphere-2026-1716)
+- … 3 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_026 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), An automated differential-pressure tester for medical face masks: measurement model, uncert
+
+**Gap:** the sample splits on this claim — 1 corroborating / 1 contradicting readings, beta 0.50, reformulated 1×.
+
+**Question:** does the result in “owner 2026-12-08), An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Breathability, the differential pressure across a defined test area at a controlled air flow, is a mandatory characteristic of medical face masks in EN 14683 and TIS 2424-2562, and the 2025 revision imposes explicit accuracy requirements on its instrumentation for the first time.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications](https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
+- cross-read: [Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values](https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf)
+- cross-read: [AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives](https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1)
+- … 4 more in `data/findings_log.jsonl`
+
+**Run:** [Protocol R — Replication split](#protocol-r)
+
+### EGD_027 · EMPIRICAL · `UNDER_STUDY` — owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessmen
+
+**Gap:** the sample mostly contradicts this claim — 0 corroborating / 2 contradicting readings, beta 0.25, reformulated 1×.
+
+**Question:** does the result in “owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessment?” hold under its stated conditions, and which condition separates the sources that disagree?
+
+**Claim as extracted:** Abstract The document JCGM 106:2012 outlines two probability-based approaches for evaluate the conformity or non-conformity of a measured value with a specification in Chapters 7 and 8.
+
+**Disciplines:** metrology, measurement uncertainty, engineering standards, reliability engineering
+
+**Existing record:**
+- source: [owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessment?](https://www.semanticscholar.org/paper/20dfe96cae243c1cb4d09657dc48026926431bd6)
+- cross-read: [A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle](http://arxiv.org/abs/2611.11743v1)
+- cross-read: [Measurement Uncertainty and Information Enabled Decision Making](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- cross-read: [The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications](https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce)
+- cross-read: [Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- cross-read: [An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules](https://doi.org/10.2139/ssrn.7611596)
+- cross-read: [Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
+- … 6 more in `data/findings_log.jsonl`
 
 **Run:** [Protocol R — Replication split](#protocol-r)
 
@@ -1519,24 +1678,13 @@ No source in the sample spoke to these. That is a fact about the sample, not abo
 
 No source in the sample spoke to these. That is a fact about the sample, not about the claim.
 
-- owner 2026-12-08), AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives — [source](https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1)
-- owner 2026-12-08), An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules — [source](https://doi.org/10.2139/ssrn.7611596)
 - owner 2026-12-08), An investigation on using measurement uncertainty as decision rule for statement of conformity — [source](https://doi.org/10.11144/javeriana.sc26-2.aiou)
-- owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items — [source](https://doi.org/10.20944/preprints202206.0032.v1)
 - owner 2026-12-08), Assessment of conformity, decision rules and risk analysis — [source](https://doi.org/10.1515/teme-2014-1007)
-- owner 2026-12-08), Conformance Decision Rules to Support ISO/IEC CD2 17025 Under Revision — [source](https://www.semanticscholar.org/paper/6d85fb7b320d7cae290b08ad2792314a6ec41133)
-- owner 2026-12-08), Critical slowing down in hive temperature does not provide actionable early warnings of honey bee colony collapse — [source](http://arxiv.org/abs/2611.27766v1)
-- owner 2026-12-08), Fundamentals in Measurement: The Role of Measurement Uncertainty in Conformity Assessment: Some Examples — [source](https://www.semanticscholar.org/paper/6114665d8ba1bd8849a1ad56b4539b76816556e0)
-- owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessment? — [source](https://www.semanticscholar.org/paper/20dfe96cae243c1cb4d09657dc48026926431bd6)
-- owner 2026-12-08), Local learning rules to attenuate forgetting in neural networks — [source](http://arxiv.org/abs/1807.05097v1)
-- owner 2026-12-08), Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture — [source](https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e)
+- owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down — [source](http://arxiv.org/abs/2609.33528v1)
+- owner 2026-12-08), Measurement Uncertainty and Information Enabled Decision Making — [source](https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e)
+- owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down — [source](https://doi.org/10.20944/preprints202611.0867.v1)
 - owner 2026-12-08), PRACTICAL APPROACH TO CALCULATING PROBABILITY OF FALSE ACCEPT FOR DECISION RULES IN CONFORMITY ASSESSMENT — [source](https://doi.org/10.21474/ijar01/22669)
 - owner 2026-12-08), Risk analysis in conformity assessment of positive displacement flowmeter — [source](https://www.semanticscholar.org/paper/f0504493ba3399115048935dfa1a2a29edaf022a)
-- owner 2026-12-08), Risk calculations for conformity assessment in practice — [source](https://www.semanticscholar.org/paper/6c9185950c9d5c8c1c8243524144dbd023a2400f)
-- owner 2026-12-08), The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications — [source](https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce)
-- owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment — [source](https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875)
-- owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME — [source](https://www.semanticscholar.org/paper/c196ed6582ad19e827570cab6e4ef411aa68d1a4)
-- owner 2026-12-08), Using decision rule in calibration of long gauge block on the conformity assessment scheme — [source](https://www.semanticscholar.org/paper/5dd5afb538d003ec7b3ea268ba66064a11269ea5)
 
 <a id="retired-ids"></a>
 
@@ -1553,7 +1701,6 @@ Ids that no longer qualify as open (claim resolved, retired off-scope, or re-sta
 - `CFA_022` · contested · last seen 2026-12-07 · APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Re
 - `CFA_025` · contradicted · last seen 2026-11-02 · From Sampling to Cognition: Modeling Internal Cognitive Confidence in Language Models for Robust Uncertainty C
 - `CFA_026` · contradicted · last seen 2026-11-16 · The Calibration Gap: Model-Specific Confidence Thresholds for Reliable Customer Service LLMs
-- `CFA_027` · contradicted · last seen 2026-11-02 · MameLoshnLM: Yiddish Language Model and Evaluation Benchmark
 - `CFA_028` · contradicted · last seen 2026-12-07 · Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning
 - `CFA_036` · contradicted · last seen 2026-11-02 · Cost-Calibrated Escalation: Learning Confidence-to-Tier Routing Policies for LLM-Assisted SOC Triage Under SLA
 - `CFA_037` · contested · last seen 2026-11-30 · Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents
@@ -1569,6 +1716,10 @@ Ids that no longer qualify as open (claim resolved, retired off-scope, or re-sta
 - `CFA_053` · contested · last seen 2026-12-07 · Efficiency Hallucination: Formalizing and Measuring Behavioral Calibration in LLM-Based Code Optimization
 - `CFA_055` · contested · last seen 2026-12-07 · Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decisi
 - `CFA_056` · contested · last seen 2026-12-07 · SearchJev: A Calibrated System-1 Model for Search Agents
+- `EGD_001` · contested · last seen 2026-12-15 · owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Do
+- `EGD_002` · contested · last seen 2026-12-15 · owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent cr
+- `EGD_003` · contested · last seen 2026-12-15 · owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions
+- `EGD_007` · contested · last seen 2026-12-15 · owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures
 - `HVD_001` · contested · last seen 2026-12-07 · Causal Discovery in High-Dimensional Time Series with Latent Confounders via Score-Based Diffusion Models
 - `HVD_007` · contradicted · last seen 2026-12-07 · Addressing Information Asymmetry: Deep Temporal Causality Discovery for Mixed Time Series
 - `RVC_001` · contested · last seen 2026-12-07 · The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World

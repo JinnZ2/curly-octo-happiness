@@ -3538,5 +3538,135 @@
     ],
     "url": "https://doi.org/10.7717/peerj-cs.3862/table-7",
     "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Process Supervision of Confidence Margin for Calibrated LLM Reasoning",
+    "tags": [
+      "finding",
+      "calibration and falsifiability of LLM agents"
+    ],
+    "url": "https://doi.org/10.52202/087202-0377",
+    "date": "2026"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Uncertainty-Gated Intent Estimation with Calibrated Confidence for Human-Robot Collaboration",
+    "tags": [
+      "finding",
+      "calibration and falsifiability of LLM agents"
+    ],
+    "url": "https://doi.org/10.68226/hwgs7m46",
+    "date": "2026-12-15"
+  },
+  {
+    "speaker": "engine",
+    "content": "[crossref] Geometrical product specifications (GPS). Inspection by measurement of workpieces and measuring equipment",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://doi.org/10.3403/01722655u",
+    "date": "None"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Q-SDL Technical Report 2026-01: A shot-noise normalizer near zero at sparsity s \u2265 2: tail blow-up of a normalized reconstruction proxy, and a Hadamard-test normalizer that kept the tails bounded",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/172d700ab0a3202b186358ec6b4fff28fa2916cc",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge Defects in Gas-Insulated Switchgear",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/4d9d8ccff0e85608c06ad52b6d704dfa9c8b7d50",
+    "date": "2026-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] TAS Strategies for Incremental Cognitive MIMO Relaying: New Results and Accurate Comparison",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/13a4aaf66a1338a38edcb5adaf40f8136e9f1bba",
+    "date": "2018-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] The Influence of the Detection Paradigm in Recording Auditory Steady-State Responses",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/7968453c5767555afb48ae327573f1bbaae2f00d",
+    "date": "2008-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Signal Selection in Microarray Data Analysis",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/8d4519b39f614d0154c3f0a39f5f1217f39121ee",
+    "date": "2000-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Abstract Selection",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/7e4efbc1dc7dcadea10a7a71bff682a8e77331ae",
+    "date": "1990-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Selection",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/1663c90c49e7ec3c98132ee6b99f3fade8b0fc0f",
+    "date": "1964-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Jul 10, 2020 Sound pressure distribution in a long, narrow hallway: Measurements versus results from a computer model with scattering from surface",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/f7de33274dbdc8f152f96e81aa883550e3b05efd",
+    "date": "2005-01-01"
+  },
+  {
+    "speaker": "engine",
+    "content": "[semantic_scholar] Multijet Measurements with the D\u00d8 Detector",
+    "tags": [
+      "finding",
+      "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+    ],
+    "url": "https://www.semanticscholar.org/paper/ca00a41943495d9eccbcfc8560b08bb535f686f6",
+    "date": "2011-01-01"
   }
 ]

@@ -1,6 +1,6 @@
 # Hypothesis draft — requisite variety and cybernetic regulation
 
-_Regenerated 2026-12-15 by `scripts/hypothesis_engine.py`. Node confidence 0.47; 3 surviving / 6 active / 0 refuted claims._
+_Regenerated 2026-12-21 by `scripts/hypothesis_engine.py`. Node confidence 0.45; 3 surviving / 6 active / 0 refuted claims._
 
 Cross-source corroboration is weak evidence — corroboration is not replication. Treat this as a starting point for human review, not a finding. Open questions with methods and falsifiers are in [RESEARCH_GAPS.md](RESEARCH_GAPS.md).
 
@@ -35,11 +35,6 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - record: 2 passed / 2 failed, beta-confidence 0.50
   - source: https://doi.org/10.2139/ssrn.7216139
   - reformulated 1x
-- **The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World** — The idea that successful regulation requires an internal world model helps motivate both the generative models of active inference and the modeling engine of Kolmogorov Theory's algorithmic agent.
-  - falsification: An independent source on 'requisite variety and cybernetic regulation' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://doi.org/10.20944/preprints202609.1967.v1
-  - reformulated 1x
 - **What-If World: A Causal Benchmark for General World Models in Embodied Scenarios** — Video generation models are increasingly used as world simulators for tasks like driving and robotic manipulation.
   - falsification: An independent source on 'requisite variety and cybernetic regulation' reports the opposite effect, or fails to reproduce the stated 319 result
   - record: 2 passed / 2 failed, beta-confidence 0.50
@@ -49,6 +44,11 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'requisite variety and cybernetic regulation' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 1 failed, beta-confidence 0.33
   - source: https://doi.org/10.3390/e28111182
+- **The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World** — The idea that successful regulation requires an internal world model helps motivate both the generative models of active inference and the modeling engine of Kolmogorov Theory's algorithmic agent.
+  - falsification: An independent source on 'requisite variety and cybernetic regulation' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 0 passed / 2 failed, beta-confidence 0.25
+  - source: https://doi.org/10.20944/preprints202609.1967.v1
+  - reformulated 1x
 
 ## Contradicted/refuted claims
 

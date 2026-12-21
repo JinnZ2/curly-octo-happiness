@@ -1,15 +1,15 @@
-# Hypothesis engine report — 2026-12-15
+# Hypothesis engine report — 2026-12-21
 
-- findings seen: 259 (110 new, 149 already logged)
-- claims staked: 48 (62 routed to the unknown journal: 34 off-scope, 28 unfalsifiable)
-- tests: 196 corroborated / 169 contradicted / 8712 no signal
-- reformulations: 39 (14 escape-hatched out of the tree)
-- claims carrying evidence after reformulation: 64/91
+- findings seen: 259 (13 new, 246 already logged)
+- claims staked: 3 (10 routed to the unknown journal: 10 off-scope, 0 unfalsifiable)
+- tests: 38 corroborated / 46 contradicted / 8271 no signal
+- reformulations: 6 (0 escape-hatched out of the tree)
+- claims carrying evidence after reformulation: 80/94
 - hidden-variable suggestions: 0
 - topics whose clock derives (so a null scan means something): 4/5
 - hypothesis drafts written: 5
-- research gaps open: 80 (32 new ids, 28 retired) → `hypotheses/RESEARCH_GAPS.md`
-- new gap ids: CFA_059, CFA_060, CFA_061, CFA_062, CFA_063, CFA_064, CFA_065, CFA_066, CFA_067, CFA_068, CFA_069, CFA_070, CFA_071, EGD_001, EGD_002, EGD_003, EGD_004, EGD_005, EGD_006, EGD_007, EGD_008, EGD_009, EGD_010, EGD_011, EGD_012, EGD_013, EGD_014, EGD_015, EGD_016, EGD_017, EGD_018, RVC_007
+- research gaps open: 87 (10 new ids, 31 retired) → `hypotheses/RESEARCH_GAPS.md`
+- new gap ids: EGD_019, EGD_020, EGD_021, EGD_022, EGD_023, EGD_024, EGD_025, EGD_026, EGD_027, RVC_008
 
 Topics not searchable this run (no driver can be ruled in *or* out on them):
 - causal states and statistical complexity -- UNDERIVABLE: 2 claims cannot support an elasticity; need 4

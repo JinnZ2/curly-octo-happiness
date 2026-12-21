@@ -1,19 +1,29 @@
 # Hypothesis draft — engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)
 
-_Regenerated 2026-12-15 by `scripts/hypothesis_engine.py`. Node confidence 0.52; 11 surviving / 36 active / 0 refuted claims._
+_Regenerated 2026-12-21 by `scripts/hypothesis_engine.py`. Node confidence 0.51; 11 surviving / 38 active / 0 refuted claims._
 
 Cross-source corroboration is weak evidence — corroboration is not replication. Treat this as a starting point for human review, not a finding. Open questions with methods and falsifiers are in [RESEARCH_GAPS.md](RESEARCH_GAPS.md).
 
 ## Supporting claims
 
-- **owner 2026-12-08), A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle** — Measurement systems generate uncertain information that downstream manufacturing decisions often consume as if fixed.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 2 passed / 0 failed, beta-confidence 0.75
-  - source: http://arxiv.org/abs/2611.11743v1
 - **owner 2026-12-08), Critical slowing down in momentary affect as early warning signal of impending transitions in depression** — Based on dynamical systems theory, the current study aimed to investigate if recurrence of depression is systematically preceded by within-person early warning signals (EWS) in positive and negative affect.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 32.9% result
-  - record: 5 passed / 1 failed, beta-confidence 0.75
+  - record: 6 passed / 1 failed, beta-confidence 0.78
   - source: https://doi.org/10.31234/osf.io/u6vdg
+- **owner 2026-12-08), AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives** — This study aimed to develop and validate an Analytical Quality by Design (AQbD)-based HPLC method for the simultaneous determination of estradiol valerate (EV) and norethisterone enanthate (NE) in injectable contraceptives, integrating LC–MS/MS characterization of degradation products, measurement uncertainty, and biva
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 3.0% result
+  - record: 2 passed / 0 failed, beta-confidence 0.75
+  - source: https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1
+  - reformulated 1x
+- **owner 2026-12-08), Conformance Decision Rules to Support ISO/IEC CD2 17025 Under Revision** — The current draft of ISO/IEC CD 17025 contains a clause to document the decision rule for conformity along with the risk and statistical assumptions in the test method or procedure (7.1.1d).
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 2 passed / 0 failed, beta-confidence 0.75
+  - source: https://www.semanticscholar.org/paper/6d85fb7b320d7cae290b08ad2792314a6ec41133
+  - reformulated 1x
+- **owner 2026-12-08), Early warning signals for critical transitions in complex systems** — In this topical review, we present a brief overview of the different methods and measures to detect the occurrence of critical transitions in complex systems.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 5 passed / 1 failed, beta-confidence 0.75
+  - source: http://arxiv.org/abs/2107.01210v2
 - **owner 2026-12-08), Early warning signals: The charted and uncharted territories** — The realization that complex systems such as ecological communities can collapse or shift regimes suddenly and without rapid external forcing poses a serious challenge to our understanding and management of the natural world.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 2 passed / 0 failed, beta-confidence 0.75
@@ -22,14 +32,14 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated > result
   - record: 2 passed / 0 failed, beta-confidence 0.75
   - source: http://arxiv.org/abs/2508.14764v2
-- **owner 2026-12-08), Measurement Uncertainty and Information Enabled Decision Making** — It is widely accepted that in many industrial and commercial applications, as well as in the areas of health, safety, environmental protection, and forensics, decisions are mostly based on measurement results that are compared with one or more threshold values to state whether the measured quantity conforms to toleranc
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 8 passed / 2 failed, beta-confidence 0.75
-  - source: https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e
-- **owner 2026-12-08), Early warning signals for critical transitions in complex systems** — In this topical review, we present a brief overview of the different methods and measures to detect the occurrence of critical transitions in complex systems.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+- **owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions** — Many dynamical systems exhibit abrupt transitions or tipping as the control parameter is varied.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
   - record: 4 passed / 1 failed, beta-confidence 0.71
-  - source: http://arxiv.org/abs/2107.01210v2
+  - source: http://arxiv.org/abs/2101.11811v1
+- **owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures** — There is a ongoing debate whether generic early warning signals for critical transitions exist that can be applied across diverse systems.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
+  - record: 4 passed / 1 failed, beta-confidence 0.71
+  - source: http://arxiv.org/abs/1908.08973v1
 - **owner 2026-12-08), Applying Inter-rater Reliability and Agreement in Grounded Theory Studies in Software Engineering** — In recent years, the qualitative research on empirical software engineering that applies Grounded Theory is increasing.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 1 passed / 0 failed, beta-confidence 0.67
@@ -38,10 +48,15 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 3 passed / 1 failed, beta-confidence 0.67
   - source: http://arxiv.org/abs/2409.11912v1
-- **owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions** — Many dynamical systems exhibit abrupt transitions or tipping as the control parameter is varied.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
+- **owner 2026-12-08), Critical Slowing Down and Defect Formation** — The formation of topological defects in a second order phase transition in the early universe is an out-of-equilibrium process.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 3 passed / 1 failed, beta-confidence 0.67
-  - source: http://arxiv.org/abs/2101.11811v1
+  - source: http://arxiv.org/abs/hep-ph/9902363v1
+- **owner 2026-12-08), Fundamentals in Measurement: The Role of Measurement Uncertainty in Conformity Assessment: Some Examples** — The statements of conformity are widely spread in testing, inspection, and calibration fields and are essential to ensure that products, materials, services, and systems comply with established standards, regulations, and legal requirements.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 1 passed / 0 failed, beta-confidence 0.67
+  - source: https://www.semanticscholar.org/paper/6114665d8ba1bd8849a1ad56b4539b76816556e0
+  - reformulated 1x
 - **owner 2026-12-08), Implications of Inter-Rater Agreement on a Student Information Retrieval Evaluation** — This paper is about an information retrieval evaluation on three different retrieval-supporting services.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
   - record: 1 passed / 0 failed, beta-confidence 0.67
@@ -58,22 +73,41 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 1 passed / 0 failed, beta-confidence 0.67
   - source: http://arxiv.org/abs/1109.0069v2
-- **owner 2026-12-08), Measuring agreement among several raters classifying subjects into one or more (hierarchical) categories: A generalization of Fleiss' kappa** — Cohen's and Fleiss' kappa are well-known measures of inter-rater agreement, but they restrict each rater to selecting only one category per subject.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 3 passed / 1 failed, beta-confidence 0.67
-  - source: http://arxiv.org/abs/2303.12502v2
+- **owner 2026-12-08), Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture** — The reliability of natural gas moisture measurements is crucial in preventing corrosion in pipelines and equipment, ensuring burning efficiency and mitigating operational risks, and is often mandated by standards and regulations.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1% result
+  - record: 1 passed / 0 failed, beta-confidence 0.67
+  - source: https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e
+  - reformulated 1x
 - **owner 2026-12-08), Mixture polarization in inter-rater agreement analysis: a Bayesian nonparametric index** — In several observational contexts where different raters evaluate a set of items, it is common to assume that all raters draw their scores from the same underlying distribution.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 3 passed / 1 failed, beta-confidence 0.67
+  - record: 5 passed / 2 failed, beta-confidence 0.67
   - source: http://arxiv.org/abs/2309.15076v1
 - **owner 2026-12-08), Modeling and Detection of Critical Slowing Down in Epileptic Dynamics** — Epilepsy is a common neurological disorder characterized by abrupt seizures.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 3 passed / 1 failed, beta-confidence 0.67
   - source: http://arxiv.org/abs/2411.06808v1
-- **owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures** — There is a ongoing debate whether generic early warning signals for critical transitions exist that can be applied across diverse systems.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
+- **owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values** — The quality, efficacy, and safety of medicines are usually verified by analytical results.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 3 passed / 1 failed, beta-confidence 0.67
-  - source: http://arxiv.org/abs/1908.08973v1
+  - source: https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf
+- **owner 2026-12-08), Risk calculations for conformity assessment in practice** — In 2012, the Joint Committee for Guides in Metrology (JCGM) published novel guidance on the consideration of measurement uncertainty for decision-making in conformity assessment (JCGM 106:2012).
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 1 passed / 0 failed, beta-confidence 0.67
+  - source: https://www.semanticscholar.org/paper/6c9185950c9d5c8c1c8243524144dbd023a2400f
+  - reformulated 1x
+- **owner 2026-12-08), Measuring agreement among several raters classifying subjects into one or more (hierarchical) categories: A generalization of Fleiss' kappa** — Cohen's and Fleiss' kappa are well-known measures of inter-rater agreement, but they restrict each rater to selecting only one category per subject.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 4 passed / 2 failed, beta-confidence 0.62
+  - source: http://arxiv.org/abs/2303.12502v2
+- **owner 2026-12-08), A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle** — Measurement systems generate uncertain information that downstream manufacturing decisions often consume as if fixed.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 2 passed / 1 failed, beta-confidence 0.60
+  - source: http://arxiv.org/abs/2611.11743v1
+- **owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items** — The ISO 2859 and ISO 3951 series provide acceptance sampling procedures for lot inspection, allowing both sample size and acceptance rule to be determined, starting from a specific value either for the consumer or producer risk.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 2 passed / 1 failed, beta-confidence 0.60
+  - source: https://doi.org/10.20944/preprints202206.0032.v1
+  - reformulated 1x
 - **owner 2026-12-08), Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the Proposed European AI Regulation** — The proposed European Artificial Intelligence Act (AIA) is the first attempt to elaborate a general legal framework for AI carried out by any major global economy.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 2 passed / 1 failed, beta-confidence 0.60
@@ -86,34 +120,31 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 4.7 result
   - record: 2 passed / 1 failed, beta-confidence 0.60
   - source: https://doi.org/10.21203/rs.3.rs-10642034/v1
-- **owner 2026-12-08), Critical speeding up as an early warning signal of regime switching** — The use of critical slowing down as an early warning indicator for regime switching in observations from stochastic environments and noisy dynamical models has been widely studied and implemented in recent years.
+- **owner 2026-12-08), Rater Agreement – Weighted Kappa** — Abstract One of the characteristics of Cohen's kappa (κ) is that any discrepancy between raters is equally weighted as zero.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 2 passed / 1 failed, beta-confidence 0.60
-  - source: http://arxiv.org/abs/1901.08084v1
-- **owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values** — The quality, efficacy, and safety of medicines are usually verified by analytical results.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - source: https://doi.org/10.1002/9781118445112.stat06162
+- **owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment** — Building Information Modeling (BIM) can connect construction components, responsibilities, inspection criteria, and quality records, but augmented and mixed reality overlays introduce spatial uncertainty that may alter conformity decisions.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 30.92% result
   - record: 2 passed / 1 failed, beta-confidence 0.60
-  - source: https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf
+  - source: https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875
+  - reformulated 1x
+- **owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME** — Decision rules define how measurement uncertainty is used (in conjunction with measured values and specification zones) to make acceptance or rejection decisions of products.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 100 % result
+  - record: 2 passed / 1 failed, beta-confidence 0.60
+  - source: https://www.semanticscholar.org/paper/c196ed6582ad19e827570cab6e4ef411aa68d1a4
+  - reformulated 1x
 - **owner 2026-12-08), Wealth Thermalization Phase Transition Early-Warning Signals of Critical Slowing Down: Theory, Quantification, and an Actionable Dashboard-An Econophysics Perspective** — The extreme inequality of wealth distribution has become a core manifestation of global systemic risk.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 2 passed / 1 failed, beta-confidence 0.60
   - source: https://doi.org/10.2139/ssrn.6652299
-- **owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down** — Critical slowing down (CSD), the slowing of recovery from perturbations as a system approaches a critical transition, is widely used for early warning, but whether such signals appear in environmental transitions subject to rapidly changing external forcing has rarely been tested with observations.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 67% result
+- **owner 2026-12-08), Critical speeding up as an early warning signal of regime switching** — The use of critical slowing down as an early warning indicator for regime switching in observations from stochastic environments and noisy dynamical models has been widely studied and implemented in recent years.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 3 passed / 2 failed, beta-confidence 0.57
-  - source: http://arxiv.org/abs/2609.33528v1
-- **owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down** — For heavy-ball SGD on a quadratic in $R^P$ with minibatches of $B$ random features having independent coordinates in the Hessian eigenbasis, coordinate-dependent fourth moments and a common random scale, we give at finite $P$ and $B$ the mean-square threshold via a rank-one secular equation and the exact convergence ra
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
-  - record: 3 passed / 2 failed, beta-confidence 0.57
-  - source: https://doi.org/10.20944/preprints202611.0867.v1
-- **owner 2026-12-08), AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives** — This study aimed to develop and validate an Analytical Quality by Design (AQbD)-based HPLC method for the simultaneous determination of estradiol valerate (EV) and norethisterone enanthate (NE) in injectable contraceptives, integrating LC–MS/MS characterization of degradation products, measurement uncertainty, and biva
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 3.0% result
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/98ccba99ecba5f1f85cb44626e8944f66de8b4b1
-  - reformulated 1x
+  - source: http://arxiv.org/abs/1901.08084v1
 - **owner 2026-12-08), An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules** — Breathability, the differential pressure across a defined test area at a controlled air flow, is a mandatory characteristic of medical face masks in EN 14683 and TIS 2424-2562, and the 2025 revision imposes explicit accuracy requirements on its instrumentation for the first time.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 2.7 % result
-  - record: 0 passed / 0 failed, beta-confidence 0.50
+  - record: 1 passed / 1 failed, beta-confidence 0.50
   - source: https://doi.org/10.2139/ssrn.7611596
   - reformulated 1x
 - **owner 2026-12-08), An investigation on using measurement uncertainty as decision rule for statement of conformity** — This research article refers to the application of the evaluated measurement uncertainty for deciding the statement of conformity.
@@ -121,95 +152,75 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://doi.org/10.11144/javeriana.sc26-2.aiou
   - reformulated 1x
-- **owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items** — The ISO 2859 and ISO 3951 series provide acceptance sampling procedures for lot inspection, allowing both sample size and acceptance rule to be determined, starting from a specific value either for the consumer or producer risk.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://doi.org/10.20944/preprints202206.0032.v1
-  - reformulated 1x
 - **owner 2026-12-08), Assessment of conformity, decision rules and risk analysis** — Abstract Measurement uncertainty has important economic consequences for calibration and inspection activities.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://doi.org/10.1515/teme-2014-1007
   - reformulated 1x
-- **owner 2026-12-08), Conformance Decision Rules to Support ISO/IEC CD2 17025 Under Revision** — The current draft of ISO/IEC CD 17025 contains a clause to document the decision rule for conformity along with the risk and statistical assumptions in the test method or procedure (7.1.1d).
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/6d85fb7b320d7cae290b08ad2792314a6ec41133
-  - reformulated 1x
-- **owner 2026-12-08), Critical Slowing Down and Defect Formation** — The formation of topological defects in a second order phase transition in the early universe is an out-of-equilibrium process.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 1 passed / 1 failed, beta-confidence 0.50
-  - source: http://arxiv.org/abs/hep-ph/9902363v1
 - **owner 2026-12-08), Critical slowing down in hive temperature does not provide actionable early warnings of honey bee colony collapse** — Early warning signals (EWS) based on critical slowing down (CSD) have been proposed as model-independent indicators of approaching ecological regime shifts and may help anticipate honeybee colony collapse.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
+  - record: 1 passed / 1 failed, beta-confidence 0.50
   - source: http://arxiv.org/abs/2611.27766v1
   - reformulated 1x
 - **owner 2026-12-08), Early warning in egg production curves from commercial hens: A SVM approach** — Artificial Intelligence allows the improvement of our daily life, for instance, speech and handwritten text recognition, real time translation and weather forecasting are common used applications.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 919 result
   - record: 1 passed / 1 failed, beta-confidence 0.50
   - source: http://arxiv.org/abs/1904.03987v1
-- **owner 2026-12-08), Fundamentals in Measurement: The Role of Measurement Uncertainty in Conformity Assessment: Some Examples** — The statements of conformity are widely spread in testing, inspection, and calibration fields and are essential to ensure that products, materials, services, and systems comply with established standards, regulations, and legal requirements.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+- **owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down** — Critical slowing down (CSD), the slowing of recovery from perturbations as a system approaches a critical transition, is widely used for early warning, but whether such signals appear in environmental transitions subject to rapidly changing external forcing has rarely been tested with observations.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 67% result
   - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/6114665d8ba1bd8849a1ad56b4539b76816556e0
+  - source: http://arxiv.org/abs/2609.33528v1
   - reformulated 1x
-- **owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessment?** — Abstract The document JCGM 106:2012 outlines two probability-based approaches for evaluate the conformity or non-conformity of a measured value with a specification in Chapters 7 and 8.
+- **owner 2026-12-08), Measurement Uncertainty and Information Enabled Decision Making** — It is widely accepted that in many industrial and commercial applications, as well as in the areas of health, safety, environmental protection, and forensics, decisions are mostly based on measurement results that are compared with one or more threshold values to state whether the measured quantity conforms to toleranc
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/20dfe96cae243c1cb4d09657dc48026926431bd6
+  - source: https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e
   - reformulated 1x
-- **owner 2026-12-08), Local learning rules to attenuate forgetting in neural networks** — Hebbian synaptic plasticity inevitably leads to interference and forgetting when different, overlapping memory patterns are sequentially stored in the same network.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+- **owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down** — For heavy-ball SGD on a quadratic in $R^P$ with minibatches of $B$ random features having independent coordinates in the Hessian eigenbasis, coordinate-dependent fourth moments and a common random scale, we give at finite $P$ and $B$ the mean-square threshold via a rank-one secular equation and the exact convergence ra
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result
   - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: http://arxiv.org/abs/1807.05097v1
-- **owner 2026-12-08), Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture** — The reliability of natural gas moisture measurements is crucial in preventing corrosion in pipelines and equipment, ensuring burning efficiency and mitigating operational risks, and is often mandated by standards and regulations.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1% result
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/e0607bdf59a68f84543167d05101e4af6eec309e
+  - source: https://doi.org/10.20944/preprints202611.0867.v1
   - reformulated 1x
 - **owner 2026-12-08), PRACTICAL APPROACH TO CALCULATING PROBABILITY OF FALSE ACCEPT FOR DECISION RULES IN CONFORMITY ASSESSMENT** — The decision rule, as defined in the ISO/IEC 17025 standard, is a rule that describes how measurement uncertainty is taken into account when stating conformity with a specified requirement (1).
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://doi.org/10.21474/ijar01/22669
   - reformulated 1x
-- **owner 2026-12-08), Rater Agreement – Weighted Kappa** — Abstract One of the characteristics of Cohen's kappa (κ) is that any discrepancy between raters is equally weighted as zero.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 1 passed / 1 failed, beta-confidence 0.50
-  - source: https://doi.org/10.1002/9781118445112.stat06162
 - **owner 2026-12-08), Risk analysis in conformity assessment of positive displacement flowmeter** — Volume measurement of manufactured liquids and liquid raw materials carried out by road tankers (RT) is usual and has economic relevance, justifying the need to ensure metrological reliability.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 0.2% result
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://www.semanticscholar.org/paper/f0504493ba3399115048935dfa1a2a29edaf022a
   - reformulated 1x
-- **owner 2026-12-08), Risk calculations for conformity assessment in practice** — In 2012, the Joint Committee for Guides in Metrology (JCGM) published novel guidance on the consideration of measurement uncertainty for decision-making in conformity assessment (JCGM 106:2012).
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/6c9185950c9d5c8c1c8243524144dbd023a2400f
-  - reformulated 1x
+- **owner 2026-12-08), Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge Defects in Gas-Insulated Switchgear** — Phase-resolved partial discharge (PRPD) analysis is widely used to diagnose insulation defects in gas-insulated switchgear (GIS).
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 806 result
+  - record: 1 passed / 1 failed, beta-confidence 0.50
+  - source: https://www.semanticscholar.org/paper/4d9d8ccff0e85608c06ad52b6d704dfa9c8b7d50
 - **owner 2026-12-08), Statements of conformity provided by laboratories** — When required to provide a statement of conformity, the laboratory shall agree with its customer on the specification and decision rule to be applied.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 2 passed / 2 failed, beta-confidence 0.50
   - source: https://www.semanticscholar.org/paper/471a20ee383db63d47d49af8d1e4120c63422b4d
 - **owner 2026-12-08), The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications** — This article deals with selected problems related to the calibration of gauge blocks.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
+  - record: 1 passed / 2 failed, beta-confidence 0.40
   - source: https://www.semanticscholar.org/paper/ceeef58e7fdfa4789c3f733fc01062e1ed1e24ce
   - reformulated 1x
-- **owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment** — Building Information Modeling (BIM) can connect construction components, responsibilities, inspection criteria, and quality records, but augmented and mixed reality overlays introduce spatial uncertainty that may alter conformity decisions.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 30.92% result
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/38c6495e3dca24fd6f377ea1116034948d121875
-  - reformulated 1x
-- **owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME** — Decision rules define how measurement uncertainty is used (in conjunction with measured values and specification zones) to make acceptance or rejection decisions of products.
-  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 100 % result
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/c196ed6582ad19e827570cab6e4ef411aa68d1a4
-  - reformulated 1x
+- **owner 2026-12-08), Local learning rules to attenuate forgetting in neural networks** — Hebbian synaptic plasticity inevitably leads to interference and forgetting when different, overlapping memory patterns are sequentially stored in the same network.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 0 passed / 1 failed, beta-confidence 0.33
+  - source: http://arxiv.org/abs/1807.05097v1
+- **owner 2026-12-08), Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation** — Per-token counterfactual credit estimation asks which token in a language-model rollout caused the final answer to be right or wrong: cut the transcript at a pivot, substitute an alternative token, replay continuations, and compare outcomes.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 23% result
+  - record: 0 passed / 1 failed, beta-confidence 0.33
+  - source: https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41
 - **owner 2026-12-08), Using decision rule in calibration of long gauge block on the conformity assessment scheme** — Conformity assessment is a process commonly used in calibration activities to ensure the validity of the results of measurements or calibrations which is compared with specific requirements or standards.
   - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
+  - record: 0 passed / 1 failed, beta-confidence 0.33
   - source: https://www.semanticscholar.org/paper/5dd5afb538d003ec7b3ea268ba66064a11269ea5
+  - reformulated 1x
+- **owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessment?** — Abstract The document JCGM 106:2012 outlines two probability-based approaches for evaluate the conformity or non-conformity of a measured value with a specification in Chapters 7 and 8.
+  - falsification: An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 0 passed / 2 failed, beta-confidence 0.25
+  - source: https://www.semanticscholar.org/paper/20dfe96cae243c1cb4d09657dc48026926431bd6
   - reformulated 1x
 
 ## Contradicted/refuted claims
@@ -345,4 +356,22 @@ _none_
 - [unfalsifiable] On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), rhoR: Rho for Inter Rater Reliability reports: no abstract available
   - no measurable falsification condition in the abstract
 - [off-scope] Table 7: Inter-annotator agreement (Cohen’s $\kappa$) between annotators.
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Geometrical product specifications (GPS). Inspection by measurement of workpieces and measuring equipment
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Q-SDL Technical Report 2026-01: A shot-noise normalizer near zero at sparsity s ≥ 2: tail blow-up of a normalized reconstruction proxy, and a Hadamard-test normalizer that kept the tails bounded
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] TAS Strategies for Incremental Cognitive MIMO Relaying: New Results and Accurate Comparison
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] The Influence of the Detection Paradigm in Recording Auditory Steady-State Responses
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Signal Selection in Microarray Data Analysis
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Abstract Selection
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Selection
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Jul 10, 2020 Sound pressure distribution in a long, narrow hallway: Measurements versus results from a computer model with scattering from surface
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
+- [off-scope] Multijet Measurements with the DØ Detector
   - retrieved by keyword match but carries no phrase from the topic it was filed under

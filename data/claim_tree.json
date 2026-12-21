@@ -853,9 +853,9 @@
       "text": "On topic calibration and falsifiability of LLM agents, Cryptographically verifiable authorization for autonomous AI agents: a falsifiable hypothesis and proof of concept reports: Autonomous AI agents increasingly execute actions, invoke tools, and operate on protected resources with limited human oversight. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.3333,
+      "confidence": 0.3,
+      "failed": 1,
       "falsification": "An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "1397903f1f203157",
       "meta_flags": [],
@@ -889,14 +889,15 @@
         "3cd837c742964e7fa937b11ba9b3de9a0b1c7f42321695dedeba2188b33dd3ae",
         "9a56a1495ed0f3819e8b3f7ee5ddafcf1b9fd2e2eaa0261e2cf0a7c4e3de3ff6",
         "5809ad3e9f8dfcb5aa8b0a4c5ca3b6bf38fea648d88acbe2712f3675052ada18",
-        "727802b3ed1f836332f88dd592e3b28d5175a3912decb87e87fb0993e94b4027"
+        "727802b3ed1f836332f88dd592e3b28d5175a3912decb87e87fb0993e94b4027",
+        "04c1fb13164f214d0e996c8cbd2a802ce6f43fd233f0f9f08437674afc1de7db"
       ],
       "text": "On topic calibration and falsifiability of LLM agents, Cross-Modal Attention Calibration for LVLM Hallucination Mitigation reports: Large vision-language models (LVLMs) have shown remarkable capabilities in visual-language understanding. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.25,
+      "confidence": 0.09999999999999998,
+      "failed": 2,
       "falsification": "An independent source on 'requisite variety and cybernetic regulation' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "6c5efa556196b2d0",
       "meta_flags": [],
@@ -920,14 +921,16 @@
         "2654a97b3f1246ef02fcf0d35a082928cd0f0f9460b38fcd4d4537fe760aab44",
         "502d83da9143f6af4a5cbcc43ab4f32b869aa772d8c1e9ede0fe84b1a4fb597b",
         "12050825d384ce9e3b77eac660b04344fcb20293d19f202874baa38c609353d8",
-        "96e7255cdb91a9caed81b1e21fa3df451736dfad8b34981214cec01a0b0ed608"
+        "96e7255cdb91a9caed81b1e21fa3df451736dfad8b34981214cec01a0b0ed608",
+        "ad445f8c226eb71c037e179743d1feded4c8f12a08f2762febaf4c70b2f8ee2e",
+        "996fb9c2a10549f94be2b8d70bcd7ed426825dd31e8e748ccafab334852cdbf9"
       ],
       "text": "On topic requisite variety and cybernetic regulation, The Good Algorithmic Regulator Theorem: Model It, Transmit It, or Leave It in the World reports: The idea that successful regulation requires an internal world model helps motivate both the generative models of active inference and the modeling engine of Kolmogorov Theory's algorithmic agent. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.3333,
-      "confidence": 0.3,
-      "failed": 1,
+      "beta_confidence": 0.25,
+      "confidence": 0.09999999999999998,
+      "failed": 2,
       "falsification": "An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "e2314f87f23d9603",
       "meta_flags": [],
@@ -960,7 +963,8 @@
         "167ca2798bb19bb6538390b569235e875b0e803d29f717ace295eecd789bbc09",
         "a7b3504690fe666e11e80ebba8cd3fb5ae9630314d188ceafbe9afe68b3ad33b",
         "ade7d641314c6f0a81a21f392416e42bf441fa9c5c08fdec00277aca2adfa7c7",
-        "7d333b9fd226349be7e2fa6ff2d4974a084ff7dd0447af26145f8f270e155329"
+        "7d333b9fd226349be7e2fa6ff2d4974a084ff7dd0447af26145f8f270e155329",
+        "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9"
       ],
       "text": "On topic calibration and falsifiability of LLM agents, MameLoshnLM: Yiddish Language Model and Evaluation Benchmark reports: We present MameLoshnLM, the first open-source 8B-parameter language model built specifically for Yiddish. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
@@ -1116,11 +1120,12 @@
       "meta_flags": [],
       "passed": 0,
       "reference_class": "arxiv records on 'calibration and falsifiability of LLM agents'",
-      "reformulation_count": 1,
+      "reformulation_count": 2,
       "scope": {
         "date": "2026-05-25",
         "restrictions": [
-          "restricted after failure #1"
+          "restricted after failure #1",
+          "restricted after failure #2"
         ],
         "source": "arxiv",
         "topic": "calibration and falsifiability of LLM agents"
@@ -1135,9 +1140,21 @@
         "b23f2c8fdda6c06eca1b0c52e2210ec058af6ee7f60ccfc765025630c1c502f9",
         "bb31105cf0c74fb4948bd4a520372c6c7ab19fdf9233ca20231894a60fb44d4e",
         "2390453a55d87e7aa4cc04852e22a83f8f1a43fa815a9fb342d0b3917e4caed2",
-        "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9"
+        "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9",
+        "9e96584708a50e8dc4fb86442c4b7f988a85817759ea51865a05a516bdf86a52",
+        "550beede8210a4bfb08450141c4fa3e4fe54797cd9aa5528b6e5697d9c3f51b2",
+        "7d333b9fd226349be7e2fa6ff2d4974a084ff7dd0447af26145f8f270e155329",
+        "186d8913a8de942cc13a171e42db7d368510d022792ef973671b7397347645fa",
+        "3cd837c742964e7fa937b11ba9b3de9a0b1c7f42321695dedeba2188b33dd3ae",
+        "167ca2798bb19bb6538390b569235e875b0e803d29f717ace295eecd789bbc09",
+        "9d47272f6215e922f0b5c1d9d44965949ac4e74a4a25a011b7f40a43f1ac7946",
+        "2963e3d25570eeed9fe736fee4bcf33d7d4815b4495e80d80bfaa8040d8cb67c",
+        "9a56a1495ed0f3819e8b3f7ee5ddafcf1b9fd2e2eaa0261e2cf0a7c4e3de3ff6",
+        "5809ad3e9f8dfcb5aa8b0a4c5ca3b6bf38fea648d88acbe2712f3675052ada18",
+        "4ecdef68ed153c063076178d356417c474a84d229706107d5c65c83a96968e61",
+        "727802b3ed1f836332f88dd592e3b28d5175a3912decb87e87fb0993e94b4027"
       ],
-      "text": "On topic calibration and falsifiability of LLM agents, Confidence and Calibration of Activation Oracles for Reliable Interpretation of Language Model Internals reports: An activation oracle is a language model trained to convert the activations of another model into natural language. (scope narrowed: restricted after failure #1)"
+      "text": "On topic calibration and falsifiability of LLM agents, Confidence and Calibration of Activation Oracles for Reliable Interpretation of Language Model Internals reports: An activation oracle is a language model trained to convert the activations of another model into natural language. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
     {
       "beta_confidence": 0.6,
@@ -1262,9 +1279,9 @@
       "text": "On topic hidden variable detection / causal discovery from residuals, LNML-based Causal Discovery with Latent Confounders: Theory and Experiments reports: Causal discovery with nonlinear mechanisms and latent confounders remains challenging."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.3333,
+      "confidence": 0.3,
+      "failed": 1,
       "falsification": "An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 31% result",
       "id": "8a3a9044a73c4a3e",
       "meta_flags": [],
@@ -1319,7 +1336,8 @@
         "9d47272f6215e922f0b5c1d9d44965949ac4e74a4a25a011b7f40a43f1ac7946",
         "5809ad3e9f8dfcb5aa8b0a4c5ca3b6bf38fea648d88acbe2712f3675052ada18",
         "4ecdef68ed153c063076178d356417c474a84d229706107d5c65c83a96968e61",
-        "727802b3ed1f836332f88dd592e3b28d5175a3912decb87e87fb0993e94b4027"
+        "727802b3ed1f836332f88dd592e3b28d5175a3912decb87e87fb0993e94b4027",
+        "e9e4e5521b0d53ac803e1fcaa83ad420739de20ab78c9bf8b7817b7334f60188"
       ],
       "text": "On topic calibration and falsifiability of LLM agents, Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning reports: Hallucinations in large language models (LLMs) remain a critical challenge for deploying these systems in high-stakes domains. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
@@ -1416,11 +1434,12 @@
       "meta_flags": [],
       "passed": 0,
       "reference_class": "arxiv records on 'calibration and falsifiability of LLM agents'",
-      "reformulation_count": 1,
+      "reformulation_count": 2,
       "scope": {
         "date": "2026-04-02",
         "restrictions": [
-          "restricted after failure #1"
+          "restricted after failure #1",
+          "restricted after failure #2"
         ],
         "source": "arxiv",
         "topic": "calibration and falsifiability of LLM agents"
@@ -1442,14 +1461,20 @@
         "2390453a55d87e7aa4cc04852e22a83f8f1a43fa815a9fb342d0b3917e4caed2",
         "d44357e2bffd855b53be8fd2edf2102a0aa2cff6aa5573282b5359557f0f022b",
         "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9",
-        "7ae293a3cc56112fa9ea42b4a8ba9fc2ab14d019b2bbb71ffb892bc61ebc2a94"
+        "7ae293a3cc56112fa9ea42b4a8ba9fc2ab14d019b2bbb71ffb892bc61ebc2a94",
+        "9e96584708a50e8dc4fb86442c4b7f988a85817759ea51865a05a516bdf86a52",
+        "550beede8210a4bfb08450141c4fa3e4fe54797cd9aa5528b6e5697d9c3f51b2",
+        "3cd837c742964e7fa937b11ba9b3de9a0b1c7f42321695dedeba2188b33dd3ae",
+        "9d47272f6215e922f0b5c1d9d44965949ac4e74a4a25a011b7f40a43f1ac7946",
+        "4452aefc6559771b0c16f39effb9f42a027a8d4cd126b2903c0a105300093519",
+        "5809ad3e9f8dfcb5aa8b0a4c5ca3b6bf38fea648d88acbe2712f3675052ada18"
       ],
-      "text": "On topic calibration and falsifiability of LLM agents, VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors reports: Vision-language models (VLMs) have achieved impressive performance across a wide range of multimodal tasks. (scope narrowed: restricted after failure #1)"
+      "text": "On topic calibration and falsifiability of LLM agents, VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors reports: Vision-language models (VLMs) have achieved impressive performance across a wide range of multimodal tasks. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2)"
     },
     {
-      "beta_confidence": 0.75,
-      "confidence": 0.7,
-      "failed": 0,
+      "beta_confidence": 0.6,
+      "confidence": 0.49999999999999994,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "13b1ffba199f0862",
       "meta_flags": [],
@@ -1465,14 +1490,15 @@
       "status": "active",
       "tested_against": [
         "4049c8378f0d12a789944b8ac34047d4ee0574c8d80aa309ac84a141deb6bf0e",
-        "9d42805c3ecb994eb8d43bf9194dd76028b2fa84423acf9a7c3cc47a9640255b"
+        "9d42805c3ecb994eb8d43bf9194dd76028b2fa84423acf9a7c3cc47a9640255b",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), A Review of Measurement System Uncertainty Handoffs Across the Manufacturing Decision Lifecycle reports: Measurement systems generate uncertain information that downstream manufacturing decisions often consume as if fixed."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.3333,
+      "confidence": 0.3,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "71671468363b38c4",
       "meta_flags": [],
@@ -1486,26 +1512,31 @@
       },
       "source_url": "http://arxiv.org/abs/1807.05097v1",
       "status": "active",
-      "tested_against": [],
+      "tested_against": [
+        "97462d326af3e33186e61130bb9ed8066f6287e383492bf1214016acb5f476f2"
+      ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Local learning rules to attenuate forgetting in neural networks reports: Hebbian synaptic plasticity inevitably leads to interference and forgetting when different, overlapping memory patterns are sequentially stored in the same network."
     },
     {
-      "beta_confidence": 0.75,
-      "confidence": 0.8999999999999998,
-      "failed": 2,
+      "beta_confidence": 0.5,
+      "confidence": 0.5,
+      "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "29081257f50caa07",
       "meta_flags": [],
-      "passed": 8,
+      "passed": 0,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
-      "reformulation_count": 0,
+      "reformulation_count": 1,
       "scope": {
         "date": "2025-01-01",
+        "restrictions": [
+          "restricted after failure #1"
+        ],
         "source": "semantic_scholar",
         "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
       },
       "source_url": "https://www.semanticscholar.org/paper/bbcf06f78e79dee15739bdb8bdfd9d1cf309878e",
-      "status": "survived",
+      "status": "active",
       "tested_against": [
         "b2b1236f09629fb4d74cd4e48075c7bcd22e7305cecaa6e37690c17c6c00175e",
         "4a0be7e684198e691ea3fbe2cb29dd6b703dff414493f4430e533079c8b6833b",
@@ -1516,18 +1547,21 @@
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235",
+        "97462d326af3e33186e61130bb9ed8066f6287e383492bf1214016acb5f476f2"
       ],
-      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Measurement Uncertainty and Information Enabled Decision Making reports: It is widely accepted that in many industrial and commercial applications, as well as in the areas of health, safety, environmental protection, and forensics, decisions are mostly based on measurement results that are compared with one or more threshold values to state whether the measured quantity conforms to toleranc"
+      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Measurement Uncertainty and Information Enabled Decision Making reports: It is widely accepted that in many industrial and commercial applications, as well as in the areas of health, safety, environmental protection, and forensics, decisions are mostly based on measurement results that are compared with one or more threshold values to state whether the measured quantity conforms to toleranc (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.4,
+      "confidence": 0.2,
+      "failed": 2,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "20ed171c6be1aa0e",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 1,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1546,18 +1580,21 @@
         "4049c8378f0d12a789944b8ac34047d4ee0574c8d80aa309ac84a141deb6bf0e",
         "9d42805c3ecb994eb8d43bf9194dd76028b2fa84423acf9a7c3cc47a9640255b",
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
-        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901"
+        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
+        "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "97462d326af3e33186e61130bb9ed8066f6287e383492bf1214016acb5f476f2"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), The importance of measurement uncertainty during gauge block calibration in determining compliance with specifications reports: This article deals with selected problems related to the calibration of gauge blocks. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
+      "beta_confidence": 0.6667,
+      "confidence": 0.6,
       "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1% result",
       "id": "f73812b3cac0103f",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 1,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1578,18 +1615,19 @@
         "9d42805c3ecb994eb8d43bf9194dd76028b2fa84423acf9a7c3cc47a9640255b",
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
-        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901"
+        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
+        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Measurement Uncertainty and Compliance Evaluation Applied to Natural Gas Moisture reports: The reliability of natural gas moisture measurements is crucial in preventing corrosion in pipelines and equipment, ensuring burning efficiency and mitigating operational risks, and is often mandated by standards and regulations. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
+      "beta_confidence": 0.75,
+      "confidence": 0.7,
       "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "a7be97b3076d5139",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 2,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1612,14 +1650,16 @@
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Conformance Decision Rules to Support ISO/IEC CD2 17025 Under Revision reports: The current draft of ISO/IEC CD 17025 contains a clause to document the decision rule for conformity along with the risk and statistical assumptions in the test method or procedure (7.1.1d). (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.25,
+      "confidence": 0.09999999999999998,
+      "failed": 2,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "f7ea16a033282c0e",
       "meta_flags": [],
@@ -1646,7 +1686,9 @@
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), How uncertain can (geometric) measurements be for a conformity and non-conformity assessment? reports: Abstract The document JCGM 106:2012 outlines two probability-based approaches for evaluate the conformity or non-conformity of a measured value with a specification in Chapters 7 and 8. (scope narrowed: restricted after failure #1)"
     },
@@ -1676,13 +1718,13 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Statements of conformity provided by laboratories reports: When required to provide a statement of conformity, the laboratory shall agree with its customer on the specification and decision rule to be applied."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.6,
+      "confidence": 0.49999999999999994,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 100 % result",
       "id": "aa13a47d6656b9c0",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 2,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1705,7 +1747,10 @@
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
         "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "38409bf05d368a3cf8e4637ceeef4faec909cdfe495ad62474dd9b39c3ba6db3",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Understanding the Ramifications of Important Proposed Changes to Decision Rules in Three Standrads within ISO and ASME reports: Decision rules define how measurement uncertainty is used (in conjunction with measured values and specification zones) to make acceptance or rejection decisions of products. (scope narrowed: restricted after failure #1)"
     },
@@ -1744,12 +1789,12 @@
     },
     {
       "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "confidence": 0.4,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 2.7 % result",
       "id": "bd06e0f761434b72",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 1,
       "reference_class": "crossref records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1770,7 +1815,9 @@
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), An automated differential-pressure tester for medical face masks: measurement model, uncertainty budget and conformity decision rules reports: Breathability, the differential pressure across a defined test area at a controlled air flow, is a mandatory characteristic of medical face masks in EN 14683 and TIS 2424-2562, and the 2025 revision imposes explicit accuracy requirements on its instrumentation for the first time. (scope narrowed: restricted after failure #1)"
     },
@@ -1824,9 +1871,9 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the Proposed European AI Regulation reports: The proposed European Artificial Intelligence Act (AIA) is the first attempt to elaborate a general legal framework for AI carried out by any major global economy."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "beta_confidence": 0.3333,
+      "confidence": 0.3,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "8c0834d7c93f421a",
       "meta_flags": [],
@@ -1853,18 +1900,19 @@
         "9d42805c3ecb994eb8d43bf9194dd76028b2fa84423acf9a7c3cc47a9640255b",
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
-        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901"
+        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
+        "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Using decision rule in calibration of long gauge block on the conformity assessment scheme reports: Conformity assessment is a process commonly used in calibration activities to ensure the validity of the results of measurements or calibrations which is compared with specific requirements or standards. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6,
       "confidence": 0.5,
-      "failed": 0,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 30.92% result",
       "id": "55b80b59ef0acd2e",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 2,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1885,7 +1933,10 @@
         "4049c8378f0d12a789944b8ac34047d4ee0574c8d80aa309ac84a141deb6bf0e",
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
-        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901"
+        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
+        "38409bf05d368a3cf8e4637ceeef4faec909cdfe495ad62474dd9b39c3ba6db3",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235",
+        "2d17b254ed056a9f3c3982c62f08a5f335fb35740423a5066a7bce413b9c3c39"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Uncertainty aware BIM and extended reality construction quality inspection using Monte Carlo conformity assessment reports: Building Information Modeling (BIM) can connect construction components, responsibilities, inspection criteria, and quality records, but augmented and mixed reality overlays introduce spatial uncertainty that may alter conformity decisions. (scope narrowed: restricted after failure #1)"
     },
@@ -1923,13 +1974,13 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Risk analysis in conformity assessment of positive displacement flowmeter reports: Volume measurement of manufactured liquids and liquid raw materials carried out by road tankers (RT) is usual and has economic relevance, justifying the need to ensure metrological reliability. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.6,
-      "confidence": 0.5,
+      "beta_confidence": 0.6667,
+      "confidence": 0.6,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "f779edddf3ba8eae",
       "meta_flags": [],
-      "passed": 2,
+      "passed": 3,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -1938,22 +1989,23 @@
         "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
       },
       "source_url": "https://www.semanticscholar.org/paper/b3f7dd26c0a052cff026bbb5670f66fb8ac45cdf",
-      "status": "active",
+      "status": "survived",
       "tested_against": [
         "3f831430d141201ad170e6655fb56aabbd1465cde623a3524fabab43fd8ab4af",
         "c4c72f639eb85572b2cc1aad4a6a1ef0155208212b347526799a28f61ea1b334",
-        "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b"
+        "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Multivariate Guard-Bands and Total Risk Assessment on Multiparameter Evaluations with Correlated and Uncorrelated Measured Values reports: The quality, efficacy, and safety of medicines are usually verified by analytical results."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
+      "beta_confidence": 0.6667,
+      "confidence": 0.6,
       "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "6c3c7f89d298e15e",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 1,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -1974,18 +2026,19 @@
         "4049c8378f0d12a789944b8ac34047d4ee0574c8d80aa309ac84a141deb6bf0e",
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
-        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901"
+        "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
+        "38409bf05d368a3cf8e4637ceeef4faec909cdfe495ad62474dd9b39c3ba6db3"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Fundamentals in Measurement: The Role of Measurement Uncertainty in Conformity Assessment: Some Examples reports: The statements of conformity are widely spread in testing, inspection, and calibration fields and are essential to ensure that products, materials, services, and systems comply with established standards, regulations, and legal requirements. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
+      "beta_confidence": 0.75,
+      "confidence": 0.7,
       "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 3.0% result",
       "id": "9d328fbd9feb666e",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 2,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -2006,18 +2059,20 @@
         "9d42805c3ecb994eb8d43bf9194dd76028b2fa84423acf9a7c3cc47a9640255b",
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "bf0585cfe7fafcfbbc0fa18fea61443d49db2387016c7a26e89d9c37b94dc1ce",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), AQbD-Based HPLC Method Development, LC-MS/MS Characterization, and Bivariate Conformity Assessment for Estradiol Valerate and Norethisterone Enanthate in Injectable Contraceptives reports: This study aimed to develop and validate an Analytical Quality by Design (AQbD)-based HPLC method for the simultaneous determination of estradiol valerate (EV) and norethisterone enanthate (NE) in injectable contraceptives, integrating LC\u2013MS/MS characterization of degradation products, measurement uncertainty, and biva (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.5,
+      "beta_confidence": 0.6667,
+      "confidence": 0.6,
       "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "8586560e911ce16f",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 1,
       "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -2039,18 +2094,19 @@
         "ce3d2fe622bdbde52c9f2a3a6efe51f71bcd56ad89917b39f1f645575004a8f2",
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Risk calculations for conformity assessment in practice reports: In 2012, the Joint Committee for Guides in Metrology (JCGM) published novel guidance on the consideration of measurement uncertainty for decision-making in conformity assessment (JCGM 106:2012). (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5,
+      "beta_confidence": 0.6,
       "confidence": 0.5,
-      "failed": 0,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "7fe172fd74686cec",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 2,
       "reference_class": "crossref records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -2074,7 +2130,10 @@
         "fa43fb1b4c5e30192332ee68eb45ba56de1751286d13073d51f37658050e357b",
         "a06c8a1186d420ea83a2ed2cdfb40669459a4dbe0a46a9ca7c5fc54f43d61901",
         "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a",
-        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff"
+        "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235",
+        "97462d326af3e33186e61130bb9ed8066f6287e383492bf1214016acb5f476f2",
+        "2d17b254ed056a9f3c3982c62f08a5f335fb35740423a5066a7bce413b9c3c39"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Application of the Bayesian Conformity Assessment Framework from JCGM 106:2012 for Lot Inspection on the Basis of Single Items reports: The ISO 2859 and ISO 3951 series provide acceptance sampling procedures for lot inspection, allowing both sample size and acceptance rule to be determined, starting from a specific value either for the consumer or producer risk. (scope narrowed: restricted after failure #1)"
     },
@@ -2145,39 +2204,44 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), PRACTICAL APPROACH TO CALCULATING PROBABILITY OF FALSE ACCEPT FOR DECISION RULES IN CONFORMITY ASSESSMENT reports: The decision rule, as defined in the ISO/IEC 17025 standard, is a rule that describes how measurement uncertainty is taken into account when stating conformity with a specified requirement (1). (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.5714,
-      "confidence": 0.39999999999999997,
-      "failed": 2,
+      "beta_confidence": 0.5,
+      "confidence": 0.5,
+      "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 67% result",
       "id": "bd9b204e23fbcac4",
       "meta_flags": [],
-      "passed": 3,
+      "passed": 0,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
-      "reformulation_count": 0,
+      "reformulation_count": 1,
       "scope": {
         "date": "2026-09-27",
+        "restrictions": [
+          "restricted after failure #1"
+        ],
         "source": "arxiv",
         "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
       },
       "source_url": "http://arxiv.org/abs/2609.33528v1",
-      "status": "survived",
+      "status": "active",
       "tested_against": [
         "b2b1236f09629fb4d74cd4e48075c7bcd22e7305cecaa6e37690c17c6c00175e",
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
         "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
-        "c8877a494ce86dcc6786467c2930ada468f5081b56fc7d2301d0978b22f631c4"
+        "c8877a494ce86dcc6786467c2930ada468f5081b56fc7d2301d0978b22f631c4",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
-      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down reports: Critical slowing down (CSD), the slowing of recovery from perturbations as a system approaches a critical transition, is widely used for early warning, but whether such signals appear in environmental transitions subject to rapidly changing external forcing has rarely been tested with observations."
+      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Early warning of road icing from antecedent meteorological conditions without consistent critical slowing down reports: Critical slowing down (CSD), the slowing of recovery from perturbations as a system approaches a critical transition, is widely used for early warning, but whether such signals appear in environmental transitions subject to rapidly changing external forcing has rarely been tested with observations. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.6,
-      "confidence": 0.5,
-      "failed": 1,
+      "beta_confidence": 0.5714,
+      "confidence": 0.39999999999999997,
+      "failed": 2,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "5bab1c596485fb84",
       "meta_flags": [],
-      "passed": 2,
+      "passed": 3,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2186,11 +2250,13 @@
         "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
       },
       "source_url": "http://arxiv.org/abs/1901.08084v1",
-      "status": "active",
+      "status": "survived",
       "tested_against": [
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
-        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29"
+        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Critical speeding up as an early warning signal of regime switching reports: The use of critical slowing down as an early warning indicator for regime switching in observations from stochastic environments and noisy dynamical models has been widely studied and implemented in recent years."
     },
@@ -2220,13 +2286,13 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Modeling and Detection of Critical Slowing Down in Epileptic Dynamics reports: Epilepsy is a common neurological disorder characterized by abrupt seizures."
     },
     {
-      "beta_confidence": 0.6667,
-      "confidence": 0.6,
+      "beta_confidence": 0.7143,
+      "confidence": 0.7,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result",
       "id": "7cb1fa2e7671a92c",
       "meta_flags": [],
-      "passed": 3,
+      "passed": 4,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2240,18 +2306,19 @@
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
-        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29"
+        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), No evidence for critical slowing down prior to human epileptic seizures reports: There is a ongoing debate whether generic early warning signals for critical transitions exist that can be applied across diverse systems."
     },
     {
-      "beta_confidence": 0.6667,
-      "confidence": 0.6,
+      "beta_confidence": 0.7143,
+      "confidence": 0.7,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result",
       "id": "0cc190d6de2897ca",
       "meta_flags": [],
-      "passed": 3,
+      "passed": 4,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2265,18 +2332,19 @@
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
-        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29"
+        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Effect of rate of change of parameter on early warning signals for critical transitions reports: Many dynamical systems exhibit abrupt transitions or tipping as the control parameter is varied."
     },
     {
       "beta_confidence": 0.5,
-      "confidence": 0.5,
-      "failed": 0,
+      "confidence": 0.39999999999999997,
+      "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "8a927a786812e180",
       "meta_flags": [],
-      "passed": 0,
+      "passed": 1,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 1,
       "scope": {
@@ -2296,18 +2364,20 @@
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
         "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
         "c8877a494ce86dcc6786467c2930ada468f5081b56fc7d2301d0978b22f631c4",
-        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515"
+        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Critical slowing down in hive temperature does not provide actionable early warnings of honey bee colony collapse reports: Early warning signals (EWS) based on critical slowing down (CSD) have been proposed as model-independent indicators of approaching ecological regime shifts and may help anticipate honeybee colony collapse. (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.7143,
-      "confidence": 0.7,
+      "beta_confidence": 0.75,
+      "confidence": 0.7999999999999999,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "8ccbf5506e94d2a7",
       "meta_flags": [],
-      "passed": 4,
+      "passed": 5,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2322,7 +2392,8 @@
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
         "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
-        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515"
+        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Early warning signals for critical transitions in complex systems reports: In this topical review, we present a brief overview of the different methods and measures to detect the occurrence of critical transitions in complex systems."
     },
@@ -2373,13 +2444,13 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Early warning in egg production curves from commercial hens: A SVM approach reports: Artificial Intelligence allows the improvement of our daily life, for instance, speech and handwritten text recognition, real time translation and weather forecasting are common used applications."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.39999999999999997,
+      "beta_confidence": 0.6667,
+      "confidence": 0.6,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "7c995870919e6765",
       "meta_flags": [],
-      "passed": 1,
+      "passed": 3,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2388,10 +2459,12 @@
         "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
       },
       "source_url": "http://arxiv.org/abs/hep-ph/9902363v1",
-      "status": "active",
+      "status": "survived",
       "tested_against": [
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
-        "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433"
+        "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "97462d326af3e33186e61130bb9ed8066f6287e383492bf1214016acb5f476f2"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Critical Slowing Down and Defect Formation reports: The formation of topological defects in a second order phase transition in the early universe is an out-of-equilibrium process."
     },
@@ -2468,13 +2541,13 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Critical Slowing Down in the Geomagnetic Ap Index as an Early Warning Signal for Major Geomagnetic Storms reports: Abstract."
     },
     {
-      "beta_confidence": 0.75,
-      "confidence": 0.7999999999999999,
+      "beta_confidence": 0.7778,
+      "confidence": 0.8999999999999999,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 32.9% result",
       "id": "038d0f16d53aac6c",
       "meta_flags": [],
-      "passed": 5,
+      "passed": 6,
       "reference_class": "crossref records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2490,44 +2563,51 @@
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
         "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
         "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
-        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515"
+        "818cfc9817bff8836f60cf86ef55223e437b48480323340668b2e0986a649515",
+        "3fe28a3bbdd5f1db740b7036332a9af72cfa35a75ae5d15f201b7ebc124d897c"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Critical slowing down in momentary affect as early warning signal of impending transitions in depression reports: Based on dynamical systems theory, the current study aimed to investigate if recurrence of depression is systematically preceded by within-person early warning signals (EWS) in positive and negative affect."
     },
     {
-      "beta_confidence": 0.5714,
-      "confidence": 0.4,
-      "failed": 2,
+      "beta_confidence": 0.5,
+      "confidence": 0.5,
+      "failed": 0,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 1 result",
       "id": "109bcc49ec4f2828",
       "meta_flags": [],
-      "passed": 3,
+      "passed": 0,
       "reference_class": "crossref records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
-      "reformulation_count": 0,
+      "reformulation_count": 1,
       "scope": {
         "date": "2026-11-09",
+        "restrictions": [
+          "restricted after failure #1"
+        ],
         "source": "crossref",
         "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
       },
       "source_url": "https://doi.org/10.20944/preprints202611.0867.v1",
-      "status": "survived",
+      "status": "active",
       "tested_against": [
         "4049c8378f0d12a789944b8ac34047d4ee0574c8d80aa309ac84a141deb6bf0e",
         "ae1700d1e9db648c3fab46502a0b47d2cc6c20f97b751b1018176a66834b934a",
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
         "be82c0ea50781a6fefadf43a4e0f895d29751f0448af84266c0dfaa4b9bad433",
-        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29"
+        "e9f752de4fc86fbdf4d4363dbd74c7ba06898e0378d88f428588820da2b3cd29",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235",
+        "97462d326af3e33186e61130bb9ed8066f6287e383492bf1214016acb5f476f2"
       ],
-      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down reports: For heavy-ball SGD on a quadratic in $R^P$ with minibatches of $B$ random features having independent coordinates in the Hessian eigenbasis, coordinate-dependent fourth moments and a common random scale, we give at finite $P$ and $B$ the mean-square threshold via a rank-one secular equation and the exact convergence ra"
+      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Minibatch Heavy-Ball SGD at Finite Dimension: Exact Threshold, Rate and Critical Slowing Down reports: For heavy-ball SGD on a quadratic in $R^P$ with minibatches of $B$ random features having independent coordinates in the Hessian eigenbasis, coordinate-dependent fourth moments and a common random scale, we give at finite $P$ and $B$ the mean-square threshold via a rank-one secular equation and the exact convergence ra (scope narrowed: restricted after failure #1)"
     },
     {
-      "beta_confidence": 0.6667,
-      "confidence": 0.6,
-      "failed": 1,
+      "beta_confidence": 0.625,
+      "confidence": 0.49999999999999994,
+      "failed": 2,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "5e6212d5b3a51c2c",
       "meta_flags": [],
-      "passed": 3,
+      "passed": 4,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2541,7 +2621,9 @@
         "b2b1236f09629fb4d74cd4e48075c7bcd22e7305cecaa6e37690c17c6c00175e",
         "3f831430d141201ad170e6655fb56aabbd1465cde623a3524fabab43fd8ab4af",
         "ee078c9390ce4c772eccd367d4f916b9e129dbc45e2a3b9cdb7edb0e695d179b",
-        "43c0740fd7f55c25ea6192f59e4a475573c6d456001b173b20da0448a2515484"
+        "43c0740fd7f55c25ea6192f59e4a475573c6d456001b173b20da0448a2515484",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Measuring agreement among several raters classifying subjects into one or more (hierarchical) categories: A generalization of Fleiss' kappa reports: Cohen's and Fleiss' kappa are well-known measures of inter-rater agreement, but they restrict each rater to selecting only one category per subject."
     },
@@ -2635,12 +2717,12 @@
     },
     {
       "beta_confidence": 0.6667,
-      "confidence": 0.6,
-      "failed": 1,
+      "confidence": 0.5999999999999999,
+      "failed": 2,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "30d3492fa7335013",
       "meta_flags": [],
-      "passed": 3,
+      "passed": 5,
       "reference_class": "arxiv records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2654,7 +2736,10 @@
         "3f831430d141201ad170e6655fb56aabbd1465cde623a3524fabab43fd8ab4af",
         "7346349930b5cc14a858c0e11c89c13ed073509417c7a3b78faeff1c122bb8ff",
         "38409bf05d368a3cf8e4637ceeef4faec909cdfe495ad62474dd9b39c3ba6db3",
-        "43c0740fd7f55c25ea6192f59e4a475573c6d456001b173b20da0448a2515484"
+        "43c0740fd7f55c25ea6192f59e4a475573c6d456001b173b20da0448a2515484",
+        "6695bcb1a364236a5928946f9b7b1b73628d52b7215c1d8ffa54c1af66bcafff",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0",
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Mixture polarization in inter-rater agreement analysis: a Bayesian nonparametric index reports: In several observational contexts where different raters evaluate a set of items, it is common to assume that all raters draw their scores from the same underlying distribution."
     },
@@ -2704,13 +2789,13 @@
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Applying Inter-rater Reliability and Agreement in Grounded Theory Studies in Software Engineering reports: In recent years, the qualitative research on empirical software engineering that applies Grounded Theory is increasing."
     },
     {
-      "beta_confidence": 0.5,
-      "confidence": 0.4,
+      "beta_confidence": 0.6,
+      "confidence": 0.5,
       "failed": 1,
       "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish",
       "id": "62dcc5116607c94e",
       "meta_flags": [],
-      "passed": 1,
+      "passed": 2,
       "reference_class": "crossref records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
       "reformulation_count": 0,
       "scope": {
@@ -2722,10 +2807,87 @@
       "status": "active",
       "tested_against": [
         "c8877a494ce86dcc6786467c2930ada468f5081b56fc7d2301d0978b22f631c4",
-        "43c0740fd7f55c25ea6192f59e4a475573c6d456001b173b20da0448a2515484"
+        "43c0740fd7f55c25ea6192f59e4a475573c6d456001b173b20da0448a2515484",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
       ],
       "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Rater Agreement \u2013 Weighted Kappa reports: Abstract One of the characteristics of Cohen's kappa (\u03ba) is that any discrepancy between raters is equally weighted as zero."
+    },
+    {
+      "beta_confidence": 0.5,
+      "confidence": 0.5,
+      "failed": 0,
+      "falsification": "An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 95.7% result",
+      "id": "5420ad3e46efbd82",
+      "meta_flags": [],
+      "passed": 0,
+      "reference_class": "crossref records on 'calibration and falsifiability of LLM agents'",
+      "reformulation_count": 1,
+      "scope": {
+        "date": "2026-12-15",
+        "restrictions": [
+          "restricted after failure #1"
+        ],
+        "source": "crossref",
+        "topic": "calibration and falsifiability of LLM agents"
+      },
+      "source_url": "https://doi.org/10.68226/hwgs7m46",
+      "status": "active",
+      "tested_against": [
+        "6b7361540b084cc3e44c62d7bfc96eff9611f9a330d7a91d1a380dd9bc0b2ebe",
+        "12e0eaa2e0b0b36ed7913a9bb9c4be52e0f7b61808ef2ab90b9f85e7a88b8023",
+        "373cb78117f7b44499b1f770ed63a32e45225f164ae0b8be01764574a60889aa",
+        "167ca2798bb19bb6538390b569235e875b0e803d29f717ace295eecd789bbc09",
+        "c6d429af3e9dab232a9fe92b6b728bd7ff0faaa3ec9e874fe9a896e2e0296774",
+        "a5100a796bf1a33ee23c81e43cd75068d40c1157f7af7950d75673e1145f74c9",
+        "6f0d03f14747fa13d07282180353e057b66965809c755ed06ac9b35a3728a1e9"
+      ],
+      "text": "On topic calibration and falsifiability of LLM agents, Uncertainty-Gated Intent Estimation with Calibrated Confidence for Human-Robot Collaboration reports: \u064a\u062a\u0637\u0644\u0628 \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0626\u064a \u0628\u064a\u0646 \u0627\u0644\u0625\u0646\u0633\u0627\u0646 \u0648\u0627\u0644\u0631\u0648\u0628\u0648\u062a \u0623\u0646 \u064a\u0642\u062f\u0651\u0631 \u0627\u0644\u0631\u0648\u0628\u0648\u062a \u0646\u064a\u0629 \u062d\u0631\u0643\u0629 \u0627\u0644\u0634\u0631\u064a\u0643 \u0627\u0644\u0625\u0646\u0633\u0627\u0646\u064a \u0642\u0628\u0644 \u0627\u0643\u062a\u0645\u0627\u0644\u0647\u0627\u060c \u0648\u0623\u0646 \u064a\u0639\u0631\u0641 \u0645\u062a\u0649 \u062a\u0643\u0648\u0646 \u0647\u0630\u0647 \u0627\u0644\u062a\u0642\u062f\u064a\u0631\u0627\u062a \u0645\u0648\u062b\u0648\u0642\u0629 \u0628\u0645\u0627 \u064a\u0643\u0641\u064a \u0644\u0644\u062a\u0635\u0631\u0641 \u0628\u0646\u0627\u0621\u064b \u0639\u0644\u064a\u0647\u0627. (scope narrowed: restricted after failure #1)"
+    },
+    {
+      "beta_confidence": 0.3333,
+      "confidence": 0.3,
+      "failed": 1,
+      "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 23% result",
+      "id": "06f27e401d0781b0",
+      "meta_flags": [],
+      "passed": 0,
+      "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
+      "reformulation_count": 0,
+      "scope": {
+        "date": "2026-01-01",
+        "source": "semantic_scholar",
+        "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+      },
+      "source_url": "https://www.semanticscholar.org/paper/5db9e3b246c8f97c80559d86313422cc727abd41",
+      "status": "active",
+      "tested_against": [
+        "7605589d03826dc374e2315839a08ef33e5b61790e3292bd29b25c00baf86235"
+      ],
+      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estimation reports: Per-token counterfactual credit estimation asks which token in a language-model rollout caused the final answer to be right or wrong: cut the transcript at a pivot, substitute an alternative token, replay continuations, and compare outcomes."
+    },
+    {
+      "beta_confidence": 0.5,
+      "confidence": 0.39999999999999997,
+      "failed": 1,
+      "falsification": "An independent source on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)' reports the opposite effect, or fails to reproduce the stated 806 result",
+      "id": "4b65daf22251ad03",
+      "meta_flags": [],
+      "passed": 1,
+      "reference_class": "semantic_scholar records on 'engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)'",
+      "reformulation_count": 0,
+      "scope": {
+        "date": "2026-01-01",
+        "source": "semantic_scholar",
+        "topic": "engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)"
+      },
+      "source_url": "https://www.semanticscholar.org/paper/4d9d8ccff0e85608c06ad52b6d704dfa9c8b7d50",
+      "status": "active",
+      "tested_against": [
+        "4049c8378f0d12a789944b8ac34047d4ee0574c8d80aa309ac84a141deb6bf0e",
+        "7bafc268a45815c5aaa220335c5d36afd491080a3163b9176f05e6a4d296f7a0"
+      ],
+      "text": "On topic engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08), Single-Defect-Trained PRPD CNN for Multi-Label Diagnosis of Coexisting Partial Discharge Defects in Gas-Insulated Switchgear reports: Phase-resolved partial discharge (PRPD) analysis is widely used to diagnose insulation defects in gas-insulated switchgear (GIS)."
     }
   ],
-  "saved_at": "2026-12-15T01:49:09"
+  "saved_at": "2026-12-21T15:27:16"
 }

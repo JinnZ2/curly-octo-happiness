@@ -1,6 +1,6 @@
 # Hypothesis draft — calibration and falsifiability of LLM agents
 
-_Regenerated 2026-12-15 by `scripts/hypothesis_engine.py`. Node confidence 0.48; 6 surviving / 9 active / 0 refuted claims._
+_Regenerated 2026-12-21 by `scripts/hypothesis_engine.py`. Node confidence 0.47; 6 surviving / 10 active / 0 refuted claims._
 
 Cross-source corroboration is weak evidence — corroboration is not replication. Treat this as a starting point for human review, not a finding. Open questions with methods and falsifiers are in [RESEARCH_GAPS.md](RESEARCH_GAPS.md).
 
@@ -39,45 +39,50 @@ Cross-source corroboration is weak evidence — corroboration is not replication
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://www.semanticscholar.org/paper/42d39b83a9f9f4ee96c62134afffe83cc28699e1
   - reformulated 2x
-- **Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning** — Hallucinations in large language models (LLMs) remain a critical challenge for deploying these systems in high-stakes domains.
-  - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 31% result
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/b5fedbf2b6a850c42776f46973f3474999cd046d
-  - reformulated 2x
 - **Confidence and Calibration of Activation Oracles for Reliable Interpretation of Language Model Internals** — An activation oracle is a language model trained to convert the activations of another model into natural language.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: http://arxiv.org/abs/2605.26045v3
-  - reformulated 1x
-- **Cross-Modal Attention Calibration for LVLM Hallucination Mitigation** — Large vision-language models (LVLMs) have shown remarkable capabilities in visual-language understanding.
-  - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
-  - record: 0 passed / 0 failed, beta-confidence 0.50
-  - source: https://www.semanticscholar.org/paper/d58102f6acc7a1bc354cdd0a5c9f7178329ab6f0
   - reformulated 2x
 - **Portable Crop Recommendation System with Probability Calibration and Abstention** — Problem: Crop advisories issued at soil-testing laboratories and field extension points must remain dependable on low-cost, intermittently connected hardware, yet most data-driven recommenders use only N–P–K and pH, are validated on random splits that leak spatial and seasonal information, and return uncalibrated score
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 96.84% result
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: https://doi.org/10.58346/jowua.2026.i3.183
   - reformulated 2x
+- **Uncertainty-Gated Intent Estimation with Calibrated Confidence for Human-Robot Collaboration** — يتطلب التعاون الفيزيائي بين الإنسان والروبوت أن يقدّر الروبوت نية حركة الشريك الإنساني قبل اكتمالها، وأن يعرف متى تكون هذه التقديرات موثوقة بما يكفي للتصرف بناءً عليها.
+  - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 95.7% result
+  - record: 0 passed / 0 failed, beta-confidence 0.50
+  - source: https://doi.org/10.68226/hwgs7m46
+  - reformulated 1x
 - **VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors** — Vision-language models (VLMs) have achieved impressive performance across a wide range of multimodal tasks.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 0 failed, beta-confidence 0.50
   - source: http://arxiv.org/abs/2604.02486v3
-  - reformulated 1x
+  - reformulated 2x
 - **A measurement substrate for agentic Kubernetes operations: Methodology and a case study in retrieval-compounding falsification** — Empirical claims about autonomous Kubernetes operations agents are largely unfalsifiable.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 19% result
   - record: 1 passed / 2 failed, beta-confidence 0.40
   - source: https://www.semanticscholar.org/paper/08649f99062f1d9624ec0c9017c4666b6ab3e5ad
   - reformulated 2x
-- **MameLoshnLM: Yiddish Language Model and Evaluation Benchmark** — We present MameLoshnLM, the first open-source 8B-parameter language model built specifically for Yiddish.
+- **Calib-Abstain: Uncertainty-Calibrated Self-Checking to Reduce Hallucinations in Llm Reasoning** — Hallucinations in large language models (LLMs) remain a critical challenge for deploying these systems in high-stakes domains.
+  - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 31% result
+  - record: 0 passed / 1 failed, beta-confidence 0.33
+  - source: https://www.semanticscholar.org/paper/b5fedbf2b6a850c42776f46973f3474999cd046d
+  - reformulated 2x
+- **Cross-Modal Attention Calibration for LVLM Hallucination Mitigation** — Large vision-language models (LVLMs) have shown remarkable capabilities in visual-language understanding.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
   - record: 0 passed / 1 failed, beta-confidence 0.33
-  - source: http://arxiv.org/abs/2608.05850v2
+  - source: https://www.semanticscholar.org/paper/d58102f6acc7a1bc354cdd0a5c9f7178329ab6f0
   - reformulated 2x
 - **Large Language Model Evaluation Via Multi AI Agents: Preliminary results** — As Large Language Models (LLMs) have become integral to both research and daily operations, rigorous evaluation is crucial.
   - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the opposite effect, or fails to reproduce the stated 3.5 result
   - record: 0 passed / 2 failed, beta-confidence 0.25
   - source: http://arxiv.org/abs/2404.01023v1
+  - reformulated 2x
+- **MameLoshnLM: Yiddish Language Model and Evaluation Benchmark** — We present MameLoshnLM, the first open-source 8B-parameter language model built specifically for Yiddish.
+  - falsification: An independent source on 'calibration and falsifiability of LLM agents' reports the stated mechanism does not hold under the conditions claimed for it, or obtains it only by assuming what it set out to establish
+  - record: 0 passed / 2 failed, beta-confidence 0.25
+  - source: http://arxiv.org/abs/2608.05850v2
   - reformulated 2x
 
 ## Contradicted/refuted claims
@@ -302,3 +307,5 @@ _none_
   - reformulated 3x without surviving a test
 - [escape-hatch] On topic calibration and falsifiability of LLM agents, Comparative Evaluation of Confidence Calibration and Selective Abstention Across Heterogeneous Security Decision Tasks reports: Abstract Security decision systems increasingly combine machine-learning scores with domain-specific integrity evidence, yet raw confidence values are often used without checking whether they remain reliable under operating variation. (scope narrowed: restricted after failure #1) (scope narrowed: restricted after failure #2) (scope narrowed: restricted after failure #3)
   - reformulated 3x without surviving a test
+- [off-scope] Process Supervision of Confidence Margin for Calibrated LLM Reasoning
+  - retrieved by keyword match but carries no phrase from the topic it was filed under
