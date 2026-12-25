@@ -2,9 +2,10 @@
 """Hypothesis Engine — an autonomous, deterministic research pipeline.
 
 Explores free scholarly APIs, stakes each finding as a falsifiable Claim in the
-repo's epistemic machinery, tests claims by cross-source verification,
-reformulates failures (counting escape hatches), scans for hidden variables in
-the residuals, and consolidates surviving claims into hypothesis drafts.
+repo's epistemic machinery, collects word-count votes on them from other
+sources (a hint, never a test), reformulates claims that a measurement refuted
+(counting escape hatches), scans for hidden variables in the residuals, and
+consolidates the claims into hypothesis drafts.
 
 Stdlib only and no LLM in the loop, so it runs free on a GitHub runner and
 produces the same output for the same inputs. Design doc:
@@ -219,11 +220,26 @@ class Claim(_RepoClaim):
     `id` is derived once from the claim's opening content and then stays put --
     reformulation rewrites the text but must not change the claim's identity,
     or its track record would silently fork.
+
+    Two tallies, kept apart because they are different kinds of evidence:
+
+    `passed` / `failed` hold stage 4's word-count votes: how often another
+    abstract's wording leans for or against this claim. `vote` writes them.
+    They steer `confidence`, `beta_confidence`, the gap register and the
+    hidden-variable scan, and they never decide `status`. The names are the
+    ones the saved tree has always used, so old rows load unchanged.
+
+    `measured_passed` / `measured_failed` hold outcomes of the claim's own
+    falsification condition. `test` writes them, and so does the inherited
+    `evaluate`. Only these move `status`; a claim without any is "untested",
+    whatever its votes say. No stage of the engine measures anything yet.
     """
 
     source_url: Optional[str] = None
     id: str = ""
     tested_against: List[str] = field(default_factory=list)
+    measured_passed: int = 0
+    measured_failed: int = 0
 
     def __post_init__(self) -> None:
         if not self.id:
@@ -234,6 +250,38 @@ class Claim(_RepoClaim):
     def topic(self) -> str:
         return (self.scope or {}).get("topic", "unscoped")
 
+    def vote(self, leans_for: bool) -> bool:
+        """Record one word-count vote: a hint, never a test outcome."""
+        return super().test(leans_for)
+
+    def test(self, outcome: bool) -> bool:
+        """Record one measured outcome of the falsification condition."""
+        if outcome:
+            self.measured_passed += 1
+        else:
+            self.measured_failed += 1
+        return outcome
+
+    @property
+    def measured(self) -> bool:
+        return self.measured_passed + self.measured_failed > 0
+
+    @property
+    def status(self) -> str:
+        """The repo's own status rule, read over measurements alone."""
+        if not self.measured:
+            return "untested"
+        return _RepoClaim(self.text, self.falsification,
+                          passed=self.measured_passed,
+                          failed=self.measured_failed).status
+
+    def reformulate(self, text: Optional[str] = None,
+                    falsification: Optional[str] = None) -> bool:
+        """Restating a claim resets both tallies, as the repo rule does."""
+        self.measured_passed = 0
+        self.measured_failed = 0
+        return super().reformulate(text=text, falsification=falsification)
+
     def to_dict(self) -> dict:
         return {
             "id": self.id,
@@ -242,6 +290,8 @@ class Claim(_RepoClaim):
             "confidence": self.confidence,
             "passed": self.passed,
             "failed": self.failed,
+            "measured_passed": self.measured_passed,
+            "measured_failed": self.measured_failed,
             "scope": self.scope,
             "reference_class": self.reference_class,
             "reformulation_count": self.reformulation_count,
@@ -260,6 +310,8 @@ class Claim(_RepoClaim):
             confidence=row.get("confidence", 0.5),
             passed=row.get("passed", 0),
             failed=row.get("failed", 0),
+            measured_passed=row.get("measured_passed", 0),
+            measured_failed=row.get("measured_failed", 0),
             scope=row.get("scope"),
             reference_class=row.get("reference_class"),
             reformulation_count=row.get("reformulation_count", 0),
@@ -956,6 +1008,8 @@ def stage_rescope(tree: DependencyTree, scope_phrases: Dict[str, set],
             "source": (claim.scope or {}).get("source", ""),
             "url": claim.source_url or "",
             "standing_record": {"passed": claim.passed, "failed": claim.failed,
+                                "measured_passed": claim.measured_passed,
+                                "measured_failed": claim.measured_failed,
                                 "beta_confidence": claim.beta_confidence},
             "logged_at": datetime.now().isoformat(timespec="seconds"),
         })
@@ -1033,12 +1087,14 @@ def stage_claim(findings: List[Finding], tree: DependencyTree,
 # ---------------------------------------------------------------------------
 
 def stage_test(tree: DependencyTree, findings: Sequence) -> Dict[str, int]:
-    """Test staked claims against every *other* source on the same topic.
+    """Collect word-count votes from every *other* source on the same topic.
 
-    With no world to poke, cross-source verification is the only oracle
-    available: an independent record that corroborates raises confidence, one
-    that contradicts lowers it. Each (claim, finding) pair is used once and
-    remembered, so re-running the engine on the same corpus does not
+    With no world to poke, cross-reading abstracts is the only oracle
+    available: one whose wording leans for the claim raises its confidence,
+    one that leans against lowers it. That is a hint about where to look, not
+    a test of the falsification condition, so it goes in through `Claim.vote`
+    and cannot change the claim's status. Each (claim, finding) pair is used
+    once and remembered, so re-running the engine on the same corpus does not
     re-litigate settled evidence.
     """
     rows = [f if isinstance(f, dict) else f.to_dict() for f in findings]
@@ -1065,7 +1121,7 @@ def stage_test(tree: DependencyTree, findings: Sequence) -> Dict[str, int]:
                 stats["skipped"] += 1
                 continue
             claim.tested_against.append(key)
-            claim.test(verdict > 0)
+            claim.vote(verdict > 0)
             stats["passed" if verdict > 0 else "failed"] += 1
     return stats
 
@@ -1080,6 +1136,10 @@ def stage_modify(tree: DependencyTree, unknown_path, reform_path) -> Dict[str, i
     A falsified claim gets one narrowed restatement per run. The third
     reformulation is the tell -- a claim being endlessly patched to survive is
     not being tested -- so it leaves the tree for the unknown journal.
+
+    "Falsified" means measured (see `Claim.status`). Word-count votes used to
+    trigger this stage: three abstracts leaning against a claim reset it, and
+    three resets dropped it, with nothing ever measured.
     """
     stats = {"reformulated": 0, "escape_hatched": 0}
     reform_rows: List[dict] = []
@@ -1932,6 +1992,7 @@ def stage_consolidate(tree: DependencyTree, topics: List[dict], unknown_path,
         surviving = [c for c in claims if c.status == "survived"]
         refuted = [c for c in claims if c.status == "falsified"]
         active = [c for c in claims if c.status == "active"]
+        untested = [c for c in claims if c.status == "untested"]
         topic_unknowns = [u for u in unknowns if u.get("topic") == name]
         topic_hidden = [h for h in hidden if h.get("topic") == name]
         if not (claims or topic_unknowns or topic_hidden):
@@ -1944,7 +2005,7 @@ def stage_consolidate(tree: DependencyTree, topics: List[dict], unknown_path,
 
         path = hypotheses_dir / f"{slugify(name)}.md"
         path.write_text(_hypothesis_markdown(
-            name, confidence, surviving, refuted, active,
+            name, confidence, surviving, refuted, active, untested,
             topic_hidden, topic_unknowns), encoding="utf-8")
         written.append(path)
 
@@ -1963,8 +2024,12 @@ def _claim_lines(claims: List[Claim]) -> List[str]:
         title, body = split_claim_text(claim.text)
         lines.append(f"- **{title}** — {body}" if title else f"- **{body}**")
         lines.append(f"  - falsification: {claim.falsification}")
-        lines.append(f"  - record: {claim.passed} passed / {claim.failed} failed, "
+        lines.append(f"  - word-count votes (a hint): {claim.passed} for / "
+                     f"{claim.failed} against, "
                      f"beta-confidence {claim.beta_confidence:.2f}")
+        if claim.measured:
+            lines.append(f"  - measured: {claim.measured_passed} held / "
+                         f"{claim.measured_failed} failed")
         if claim.source_url:
             lines.append(f"  - source: {claim.source_url}")
         if claim.reformulation_count:
@@ -1976,6 +2041,7 @@ def _claim_lines(claims: List[Claim]) -> List[str]:
 
 def _hypothesis_markdown(topic: str, confidence: float, surviving: List[Claim],
                          refuted: List[Claim], active: List[Claim],
+                         untested: List[Claim],
                          hidden: List[dict], unknowns: List[dict]) -> str:
     stamp = date.today().isoformat()
     lines = [
@@ -1984,7 +2050,7 @@ def _hypothesis_markdown(topic: str, confidence: float, surviving: List[Claim],
         f"_Regenerated {stamp} by `scripts/hypothesis_engine.py`. "
         f"Node confidence {confidence:.2f}; "
         f"{len(surviving)} surviving / {len(active)} active / "
-        f"{len(refuted)} refuted claims._",
+        f"{len(refuted)} refuted / {len(untested)} untested claims._",
         "",
         "Cross-source corroboration is weak evidence — corroboration is not "
         "replication. Treat this as a starting point for human review, not a "
@@ -1997,6 +2063,11 @@ def _hypothesis_markdown(topic: str, confidence: float, surviving: List[Claim],
     lines += _claim_lines(surviving + active)
     lines += ["", "## Contradicted/refuted claims", ""]
     lines += _claim_lines(refuted)
+    lines += ["", "## Untested claims", "",
+              "Nothing here has been measured. The votes count supporting and "
+              "contradicting words in other abstracts; they order this list "
+              "and never change a claim's status.", ""]
+    lines += _claim_lines(untested)
     lines += ["", "## Hidden-variable suspects", ""]
     if hidden:
         for row in hidden:
@@ -2025,16 +2096,17 @@ def write_report(path, stats: Dict[str, Any]) -> str:
         f"- claims staked: {stats['claims']} ({stats['unknown']} routed to the "
         f"unknown journal: {stats.get('off_scope', 0)} off-scope, "
         f"{stats.get('unfalsifiable', stats['unknown'])} unfalsifiable)",
-        f"- tests: {stats['test']['passed']} corroborated / "
-        f"{stats['test']['failed']} contradicted / "
+        f"- word-count votes: {stats['test']['passed']} for / "
+        f"{stats['test']['failed']} against / "
         f"{stats['test']['skipped']} no signal",
         f"- reformulations: {stats['modify']['reformulated']} "
         f"({stats['modify']['escape_hatched']} escape-hatched out of the tree)",
-        # Reformulating resets a claim's track record, so the test counts above
-        # are the run's activity, not the tree's standing evidence. Stating both
-        # keeps a digest from reading as better-supported than it is.
-        f"- claims carrying evidence after reformulation: "
-        f"{stats.get('evidenced', 0)}/{stats.get('tree_size', 0)}",
+        # Votes are the run's activity, not a verdict on any claim. Stating how
+        # many claims have been measured beside them keeps a digest from reading
+        # as better-supported than it is.
+        f"- claims measured: {stats.get('measured', 0)}/"
+        f"{stats.get('tree_size', 0)} (the rest read as untested; "
+        f"{stats.get('evidenced', 0)} carry at least one word-count vote)",
         f"- hidden-variable suggestions: {len(stats['hidden'])}",
         # Silence from the scan means two different things, and the clock is
         # what separates them: a topic that was searched and came back empty,
@@ -2592,7 +2664,8 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     print("4. test")
     test_stats = stage_test(tree, read_jsonl(log_path))
-    print(f"   {test_stats['passed']} corroborated, {test_stats['failed']} contradicted")
+    print(f"   word-count votes: {test_stats['passed']} for, "
+          f"{test_stats['failed']} against")
 
     print("5. modify")
     modify_stats = stage_modify(tree, unknown_path, reform_path)
@@ -2635,6 +2708,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         "render": rendered,
         "clocks": clocks,
         "evidenced": sum(1 for c in tree.claims.values() if c.passed or c.failed),
+        "measured": sum(1 for c in tree.claims.values() if c.measured),
         "tree_size": len(tree.claims),
     })
     print()
