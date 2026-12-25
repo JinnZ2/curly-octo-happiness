@@ -27,10 +27,11 @@ runs free on GitHub runners.
    |              else ------------> DependencyTree (stake)
                         v
    | 4. TEST    cross-source corroboration/contradiction heuristics
-   |            pass -> conf +0.1, fail -> conf -0.2
+   |            word-count votes: for -> conf +0.1, against -> conf -0.2
+   |            a hint only; the claim's status stays "untested"
    |            persist data/claim_tree.json (reload next run)
                         v
-   | 5. MODIFY  failed claims -> reformulate() (narrowed scope)
+   | 5. MODIFY  claims a measurement falsified -> reformulate() (narrowed scope)
    |            reformulation_count >= 3 -> ESCAPE HATCH -> unknown journal
                         v
    | 6. HIDDEN  residual = |beta_confidence - 0.5| per topic
@@ -47,8 +48,8 @@ runs free on GitHub runners.
 | Stage | Repo concept |
 |---|---|
 | 3. claim | **Claim staking** — every finding becomes a `Claim` with an explicit falsification condition, scope, and reference class before entering the tree. |
-| 4. test | **Falsification-first testing** — with no world available, the engine uses cross-source verification as the test oracle: independent corroboration raises confidence, contradiction lowers it. |
-| 5. modify | **Escape hatches** — failed claims are `reformulate()`d with narrower scope; at 3 reformulations the claim exits the tree into the unknown journal rather than being infinitely patched. |
+| 4. test | **Word-count votes** — with no world available, the engine reads other abstracts: wording that leans for a claim raises its confidence, wording that leans against lowers it. A vote is a hint (`Claim.vote`), not a test, and never changes `Claim.status`. |
+| 5. modify | **Escape hatches** — claims that measurements falsified are `reformulate()`d with narrower scope; at 3 reformulations the claim exits the tree into the unknown journal rather than being infinitely patched. |
 | 3/5 | **Unknown journal** — unfalsifiable or escape-hatched content is preserved, flagged, never silently deleted. |
 | 6. hidden | **Hidden-node detection** (mirrors `modules/hnd.py`) — residuals and candidate series are put on one shared `TimeGrid` of equal-*time* buckets (equal-count buckets would make volume constant by construction, and so untestable), each claim placed by the date of the finding it was staked from and weighted by the precision of its own Beta posterior. The candidates are `findings_volume` and `source_diversity`. A candidate must survive: ≥ `MIN_BUCKETS` occupied buckets, ≥ `MIN_STANDING_TESTS` standing test outcomes, mean\|residual\| ≥ 0.1, residual spread ≥ `RESIDUAL_SPREAD_FLOOR`, partial correlation against the clock (collinear candidates are refused outright), and a positive `description_length_gain` in bits over the effective sample size. |
 | 2. log | **Episodic memory** — findings are appended to a persistent memory index (`data/episodic_memory.json`; repo `EpisodicMemory` used when importable). |
@@ -102,7 +103,8 @@ Workflow: `.github/workflows/hypothesis-engine.yml` (Mondays 06:17 UTC, plus
   `chore(engine): weekly research digest <date>`.
 - **Issue on new hypotheses:** if `data/engine_report.md` contains the marker
   `NEW HYPOTHESIS` (≥3 surviving claims on a topic), the workflow opens an
-  issue with the report body.
+  issue with the report body. "Surviving" means measured, so this stays silent
+  until something records measurements.
 
 ## Limitations
 
@@ -113,7 +115,8 @@ Workflow: `.github/workflows/hypothesis-engine.yml` (Mondays 06:17 UTC, plus
 - **No LLM in the loop** — fully deterministic; quality is bounded by keyword
   overlap, negation heuristics, and shallow numeric extraction.
 - **Cross-source "testing" is weak evidence** — corroboration is not
-  replication; hypothesis drafts are starting points for human review.
+  replication, and it is recorded as votes rather than tests (below);
+  hypothesis drafts are starting points for human review.
 - Crossref/abstract availability varies; findings without abstracts produce
   thin claims that tend to route to the unknown journal.
 - **Stage 6 gates on quantities, not conventions.** Large residuals alone are
@@ -213,7 +216,26 @@ Workflow: `.github/workflows/hypothesis-engine.yml` (Mondays 06:17 UTC, plus
   indistinguishable from one that never made any. `retract()` appends a
   withdrawal and `standing_suggestions()` is what downstream consumers read, so
   both states stay recoverable. Same discipline as the reformulation counter.
-- **Reformulation resets the evidence the residual scan reads.** `stage_modify`
+- **Word-count votes are a hint; only a measurement drops a claim.** Stage 4's
+  verdict is a count of marker words in other abstracts. Until 2026-12-25 it was
+  fed to the repo's pass/fail rule, so three abstracts leaning against a claim
+  read "falsified" however many leaned for it, each such reading reset the
+  claim, and the third reset removed it. 38 open `CFA` gaps marked `UNDEFINED`
+  came through that path with nothing measured.
+
+  The engine's `Claim` now keeps two tallies. `vote()` writes `passed`/`failed`
+  (the names the saved tree already uses, so old rows load as votes), and those
+  still drive `confidence`, `beta_confidence`, the gap register and stage 6.
+  `test()` and `evaluate()` write `measured_passed`/`measured_failed`, and
+  `status` reads only those: no measurement means `untested`. The shared
+  `grounding.core.claims.Claim` is unchanged.
+
+  What it costs. No stage measures anything yet, so every claim reads
+  `untested`, none leaves the tree by this route, and the `NEW HYPOTHESIS`
+  marker, which needs surviving claims, stays silent. Votes are no longer wiped
+  by a reset, so more claims stay listed as `contested` or `contradicted` gaps.
+- **Reformulation resets the evidence the residual scan reads.** (History: since
+  the entry above, votes no longer trigger it.) `stage_modify`
   runs before `stage_hidden`, and `Claim.reformulate()` zeroes `passed`/`failed`
   by design — a restated claim does not inherit the old wording's track record.
   In the first live run that left 26 of 35 claims at `beta_confidence` exactly

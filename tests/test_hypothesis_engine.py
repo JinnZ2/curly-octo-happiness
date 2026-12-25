@@ -77,13 +77,102 @@ def test_reformulation_escape_hatch(workspace):
                      scope={"topic": "t"})
     tree.add_claim(claim)
     for i in range(3):
-        claim.failed = 3  # force falsified
+        for _ in range(3):
+            claim.test(False)  # measured failures, not word-count votes
         stats = he.stage_modify(tree, unknown, reform)
     assert stats["escape_hatched"] == 1
     assert claim.reformulation_count == 3
     assert claim.id not in tree.claims
     rows = he.read_jsonl(unknown)
     assert rows[-1]["flag"] == "escape-hatch"
+
+
+VOTE_TOPIC = "calibration and falsifiability of LLM agents"
+VOTE_SUBJECT = "gated intent estimation lowers handover latency for robots"
+
+
+def _voted_claim(tree, against=0, in_favour=0, title="A Paper"):
+    """Stake one claim and let `stage_test` read abstracts that lean on it."""
+    claim = tree.add_claim(he.Claim(
+        text=f"On topic {VOTE_TOPIC}, {title} reports: {VOTE_SUBJECT}.",
+        falsification="replication contradicts", scope={"topic": VOTE_TOPIC},
+        source_url=f"http://source/{title}"))
+    leaning = [("against", f"We show {VOTE_SUBJECT} fails.", against),
+               ("for", f"We confirm {VOTE_SUBJECT}.", in_favour)]
+    rows = [{"topic": VOTE_TOPIC, "url": f"http://{lean}/{title}/{i}",
+             "title": f"{lean} {i}", "abstract": text}
+            for lean, text, count in leaning for i in range(count)]
+    # Unrelated abstracts, so the shared subject carries enough bits to vote.
+    rows += [{"topic": "elsewhere", "url": f"http://pad/{i}", "title": f"pad {i}",
+              "abstract": f"unrelated filler number{i}"} for i in range(60)]
+    he.stage_test(tree, rows)
+    assert (claim.passed, claim.failed) == (in_favour, against)
+    return claim
+
+
+def test_word_count_votes_cannot_drop_a_claim(workspace):
+    """Three abstracts leaning against a claim used to reset it, and three
+    resets removed it, with nothing measured."""
+    unknown = workspace / "data" / "unknown_journal.jsonl"
+    reform = workspace / "data" / "reformulations.jsonl"
+    tree = he.DependencyTree()
+    claim = _voted_claim(tree, against=12)
+    text = claim.text
+    for _ in range(4):
+        stats = he.stage_modify(tree, unknown, reform)
+        assert stats == {"reformulated": 0, "escape_hatched": 0}
+    assert claim.id in tree.claims
+    assert claim.status == "untested"
+    assert claim.text == text and claim.reformulation_count == 0
+    assert claim.failed == 12                    # the hint is kept, not reset
+    assert claim.beta_confidence < 0.1
+    assert not unknown.exists() and not reform.exists()
+
+
+def test_word_count_votes_cannot_confirm_a_claim_either(workspace, topics):
+    tree = he.DependencyTree()
+    for n in range(he.NEW_HYPOTHESIS_MIN_CLAIMS):
+        claim = _voted_claim(tree, in_favour=5, title=f"Paper {n}")
+        assert claim.status == "untested"
+    result = he.stage_consolidate(
+        tree, topics, workspace / "u.jsonl", workspace / "h.jsonl",
+        workspace / "hypotheses")
+    assert result["new_hypotheses"] == []
+    body = Path(result["paths"][0]).read_text(encoding="utf-8")
+    supporting = body.split("## Supporting claims", 1)[1].split("\n## ", 1)[0]
+    untested = body.split("## Untested claims", 1)[1].split("\n## ", 1)[0]
+    assert "Paper 0" not in supporting and "Paper 0" in untested
+    assert "word-count votes (a hint): 5 for / 0 against" in untested
+
+
+def test_a_measurement_decides_against_any_number_of_votes():
+    tree = he.DependencyTree()
+    claim = _voted_claim(tree, in_favour=9)
+    claim.logical_form = {"op": "abs_diff_lt", "args": ["seen", "stated", 0.1]}
+    for _ in range(3):
+        assert claim.evaluate({"seen": 5.0, "stated": 1.0}) is False
+    assert (claim.measured_passed, claim.measured_failed) == (0, 3)
+    assert claim.passed == 9                     # evaluate() casts no vote
+    assert claim.status == "falsified"
+
+
+def test_a_tree_saved_before_the_split_loads_its_tallies_as_votes(tmp_path):
+    path = tmp_path / "claim_tree.json"
+    path.write_text(json.dumps({"claims": [
+        {"id": "old", "text": "a", "falsification": "f", "passed": 4,
+         "failed": 1, "scope": {"topic": "t"}, "status": "survived"}]}))
+    claim = he.load_tree(path).claims["old"]
+    assert (claim.passed, claim.failed) == (4, 1)
+    assert claim.status == "untested"
+    claim.test(True)
+    he.save_tree(he.load_tree(path), path)       # unmeasured round trip
+    assert he.load_tree(path).claims["old"].status == "untested"
+    tree = he.DependencyTree()
+    tree.add_claim(claim)
+    he.save_tree(tree, path)
+    again = he.load_tree(path).claims["old"]
+    assert (again.measured_passed, again.measured_failed) == (1, 0)
+    assert again.status == "active"
 
 
 def dated_topic(tree, evidence, *, topic="t", extra_findings=()):
@@ -408,7 +497,7 @@ def test_consolidation_writes_hypothesis_md(topics, workspace):
     assert files and result["hypothesis_files"] == len(files)
     body = files[0].read_text()
     for section in ("## Supporting claims", "## Contradicted/refuted claims",
-                    "## Hidden-variable suspects", "## Open unknowns"):
+                    "## Untested claims", "## Hidden-variable suspects", "## Open unknowns"):
         assert section in body
 
 
@@ -752,7 +841,7 @@ def test_rescope_retires_legacy_claims_the_current_gate_would_refuse(workspace):
                          f"reports: drug discovery screens molecules.",
                     falsification="f", scope={"topic": topic},
                     source_url="http://leak")
-    leak.test(True); leak.test(True)
+    leak.vote(True); leak.vote(True)
     good = he.Claim(text=f"On topic {topic}, Causal discovery for time series "
                          f"with latent confounders reports: reconstructing "
                          f"causal relationships is fundamental.",
